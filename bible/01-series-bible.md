@@ -49,21 +49,9 @@ The collapse is slow. Its timeline gave humanity decades to respond, which is wh
 
 Grim, epic, and tragic. Gritty survivalism, costly sacrifice, and bittersweet or defiant hope rather than pure despair or pure uplift.
 
-## Structure
-
-- Series: an opening book followed by at least two more. Book One is about 250 pages.
-- Ensemble, multi-perspective, third person. The narrative rotates among key characters on several sides of a large conflict. No single protagonist carries the series.
-- Events are often seen from detached strategic or observational positions while still following personal arcs. The same events are seen from conflicting viewpoints.
-
 ## Themes
 
 - Institutional silence and the cost of hidden truths
 - Belonging to a place you were taken from, and to the people who never left
 - No side holds the full truth
 - Triage: who gets saved, and who decides
-
-## Series Arc
-
-- **Book One, *Salt and Silence*:** The Concordat sends a mission to recover the black box and hide or destroy it. The Homeward and the Stayers each have their own claim on it.
-- **Book Two:** The Concordat and the Homeward move to open conflict over the black box, and the Stayers become a political force.
-- **Book Three:** The war on Mars forces a reckoning, and the question of whether Earth can be reclaimed becomes a question about who decides.
