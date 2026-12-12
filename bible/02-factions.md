@@ -4,9 +4,9 @@
 
 The governing body of the Martian colonies. Pragmatic and institutionally cautious. It has officially written Earth off to focus on Mars's own ecology and population. Some of its leaders are debating in private whether Earth holds resources or knowledge worth reclaiming.
 
-It keeps humanity's Martian origin secret. Its founding story is that Mars is a new world and humanity's clean second chance. The black box, proof that humans destroyed Mars once before, threatens that story and the moral authority built on it.
+Its founding story is that Mars is a new world and humanity's clean second chance. A small, classified circle within it holds the fragment, a buried artifact or inscription found on Mars that hints humans lived there before and sent a record to Earth. It suspects the truth but does not know it.
 
-It wants the black box hidden or destroyed.
+It sends a military mission to Earth to recover the black box, learn what it says before anyone else does, and keep it hidden or destroy it.
 
 ## The Homeward
 

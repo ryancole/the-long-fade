@@ -8,30 +8,31 @@ Pockets of human life still exist on Earth. They are scattered, fragile, and mos
 
 ## Deep History: The Cycle
 
-Humanity did not begin on Earth. When the Lift reached Mars, the colonists found the remains of humans who had lived there thousands of years earlier. What they learned from those remains is that Mars was humanity's first home. Mars became unable to sustain human life, and those people migrated to Earth.
+Humanity did not begin on Earth. Mars was humanity's first home. Thousands of years ago, Mars became unable to sustain human life, and its people migrated to Earth.
 
 The present is the third turn of a cycle:
 
 1. Humans live on Mars. Mars dies.
 2. Humans migrate to Earth. Earth dies (the Long Fade).
-3. Humans return to Mars, and now send military missions back to Earth to recover relics.
+3. Humans return to Mars, not knowing they have been there before. The Concordat sends a military mission back to Earth to recover the black box.
 
 ### What was known, and when
 
 - The humans of the Lift did not know they came from Mars. They fled to Mars as a new world, not a homecoming.
-- The truth about humanity's Martian origin was discovered only after re-colonization, from the remains found on Mars.
-- The Concordat keeps that discovery secret. The public on Mars does not know Mars was humanity's first home.
-- No one on Earth, including the Stayers, knows either.
+- Mars shows almost no trace of its ancient humans. The colonists found no ruins or cities, and nothing about Mars told them they had been there before.
+- After re-colonization, a small, classified Concordat survey team found one anomaly: a single buried artifact or inscription (**the fragment**). It hints that humans were on Mars before, and that a record was sent to Earth. It proves nothing and explains nothing.
+- The Concordat keeps the fragment secret. The public on Mars knows nothing, and no one on Earth, including the Stayers, knows either.
+- Even the Concordat only suspects. The full truth exists only in the black box.
 
-### The "aliens" were Martian humans
+### Why the Concordat goes back to Earth
 
-The aliens that Earth's humans observed over their history were humans from Mars.
+The fragment is why a government that has officially written Earth off sends a military mission back. Its goal is to learn what the black box says before anyone else does, and to make sure no one else ever does. The Concordat is sending soldiers into the unknown to protect a secret it doesn't fully understand.
 
 ### How the truth was lost
 
 The Martian migrants who reached Earth could not record their history in any form that would last for centuries. What they left were paintings on rock and similar marks. Nothing durable enough, or detailed enough, carried the plain fact that they had come from Mars.
 
-As generations passed, the story changed in the retelling, like a game of telephone. "We came from Mars" became visitors from the sky, and eventually the story was that it had been aliens.
+As generations passed, the story changed in the retelling, like a game of telephone, until the Martian origin was forgotten entirely.
 
 ### The black box
 

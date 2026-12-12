@@ -10,20 +10,20 @@ Because humans began on Mars, it is the first source of truth about human histor
 
 ## Why It Matters
 
-It holds the true account of why Mars died: humanity did it. That is what makes it dangerous to the Concordat.
+It holds the true account of why Mars died: humanity did it. It is the only place the full truth exists. The Concordat knows the black box exists only from the fragment found on Mars (see `01-series-bible.md`, Deep History), and it does not know what the box says.
 
-**Why it threatens the Concordat (settled): moral authority.** The Concordat keeps humanity's Martian origin secret, and its founding story is that Mars is a new world and humanity's clean second chance. The black box reveals two things at once: humans came from Mars, and humans destroyed it. It would also expose the Concordat's secrecy. That breaks the founding story and feeds the Homeward's argument against the Concordat.
+**Why it threatens the Concordat (settled): moral authority.** The Concordat's founding story is that Mars is a new world and humanity's clean second chance. The black box would reveal two things at once: humans came from Mars, and humans destroyed it. It would also expose that the Concordat hid the fragment. The Concordat fears what the box might say more than it knows what it does say. That breaks the founding story and feeds the Homeward's argument against the Concordat.
 
-The specific act or corruption is still open (see `06-open-questions.md`, #10).
+The specific act or corruption is still open (see `06-open-questions.md`, #9).
 
 ## Who Wants It
 
-- **The Concordat:** wants it hidden or destroyed, because it breaks the founding story that Mars is a clean second chance.
-- **The Homeward:** use it against the Concordat. It feeds their argument (details open, #11).
-- **The Stayers:** they discovered it and hold it. What it means to them is open (#14).
+- **The Concordat:** sends a military mission to recover it, learn what it says, and keep it hidden or destroy it, because it could break the founding story that Mars is a clean second chance.
+- **The Homeward:** use it against the Concordat. It feeds their argument (details open, #10).
+- **The Stayers:** they discovered it and hold it. What it means to them is open (#13).
 
 No side is purely heroic about it.
 
 ## Physical Form (Open)
 
-Not yet decided. It has to survive thousands of years and still be readable (see `06-open-questions.md`, #15).
+Not yet decided. It has to survive thousands of years and still be readable (see `06-open-questions.md`, #14).
