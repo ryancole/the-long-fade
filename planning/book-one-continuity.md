@@ -1,0 +1,116 @@
+# Book One: Continuity Sheet
+
+The working reference for drafting. Where this sheet adds a detail that isn't in the bible or the plan, it's marked **[draft detail]**: provisional, for the author to approve.
+
+Read with: `bible/` (world lore), `planning/book-one.md` (decisions and arcs), `planning/book-one-outline.md` (chapter beats), and `manuscript/book-one/ch01.md` (voice reference).
+
+---
+
+## Style
+
+- Close third person, past tense, one POV per chapter. Stay inside that character's knowledge and vocabulary.
+- **Length:** Tob and Danek chapters run about 3,000–3,400 words. Senn chapters are short, about 1,200–1,800 words. The Wendell epilogue is about 1,000–1,500 words.
+- **Format:** `# Chapter N: Title`, a blank line, then `POV: Name`. Scene breaks are a line with `---`. No other headings.
+- **Tone:** grim, grounded and specific. Gritty survival, costly sacrifice, and bittersweet or defiant hope. No melodrama, no speeches, no winking. Let objects, weather and bodies carry the feeling. Dialogue is spare and plain.
+- **Voices:**
+  - **Tob:** rural, physical and patient. Thinks in weather, soil, work and his mother. Curious. Unschooled but sharp.
+  - **Danek:** military, tired and practical. Thinks in terrain, people under him, and his career. Dry humor. Earth is physically alien and punishing to him.
+  - **Senn:** cold, precise and bureaucratic. Thinks in risk, leverage and outcomes. Never cruel for pleasure, never sentimental. Short paragraphs.
+  - **Wendell (epilogue):** nerdy, nervous and brilliant. Cluttered workshop. Loves Danek like a brother.
+
+## Hard Rules
+
+- **Never show the core's contents.** Show reactions only. Never state why Mars died, or what "the act" was.
+- **The Martian origin is revealed only through the outer engravings,** via Tob's slow study, chapters 4, 6 and 11, and via Danek's recognition, chapter 15.
+- **No aliens.** No one connects anything to aliens.
+- **The Homeward appears only in the epilogue,** and only as a name Wendell reaches out to. At most, a passing mention by Danek or Senn earlier as a fringe group no one takes seriously.
+- **Mars public opinion:** Earth is dead, and no one wants to go back. The Concordat's founding story is that Mars is a new world and humanity's clean second chance.
+- **No one on Mars,** outside Senn's circle, knows Mars was humanity's first home. No one on Earth knows either.
+
+## Timeline and Setting
+
+- **Present:** more than 200 years after the Lift. No one alive on Mars remembers Earth.
+- **The Stayers' folk memory:** the Lift was when "the sky people took everyone they wanted and left," and the sky people went to **the red star**, Mars as seen in the night sky. **[draft detail]** This matters in chapter 11: the engravings show people coming *from* the red star, the reverse of the story Tob grew up with.
+- **Mission length on Earth:** about five to six weeks from landing to departure. **[draft detail]**
+- **Earth–Mars communication:** light delay of roughly 4–24 minutes each way. No live conversation. Orders go as encrypted packets through a relay satellite the mission places in orbit. Senn's chapters reflect the lag: he sends orders and waits. **[draft detail]**
+
+## Earth, Physically
+
+- **Galleywinter:** a small farming town in a valley among ruins older than the Lift. Its landmarks:
+  - the broken arch over the market road
+  - **the Fingers:** three columns by the well, where town meetings happen
+  - the long wall along the creek
+  - fields of rye, potatoes and kale, long glass houses, and tall grass to the hills on every side
+- **The Commonweal:** a republic of the region's villages. The assembly meets at **Hollin's Ford**, about half a day's walk away, where the healer is. **Brannoch** speaks for Galleywinter.
+- **Air:** breathable but poor in oxygen. The Stayers are used to it. Mars-born soldiers tire fast, and carry small oxygen packs and masks for exertion. **[draft detail]**
+- **Gravity:** Earth's gravity is about 2.6 times Mars's. Mars-born soldiers trained for months in centrifuges and wear light powered **assist frames** (exo-rigs) on their legs and spine on Earth. Even so, they ache, their hearts strain, and falls are dangerous. This is one way Earth costs lives. **[draft detail]**
+- **Weather:** broken. Violent storms, sudden floods, heavy heat, then cold.
+- **The watchers:** the Stayers' name for the Concordat drones, seen for years and increasingly often lately.
+
+## The Mission
+
+- **Ship:** the Concordat transport *Meridian* stays in orbit. A heavy lander, the **dropship**, brings the platoon down and becomes the core of the camp. It holds Lasker's systems bay and lab equipment. **[draft detail]**
+- **Camp:** **Site Kestrel**, a fortified camp on a ridge about twelve kilometers from Galleywinter, built around the dropship among older ruins. **[draft detail]**
+- **Cover story:** data recovery, retrieving pre-Lift scientific archives for Mars's ecology.
+- **Command:**
+  - Director Halvard Senn on Mars, through delayed packets.
+  - Under him on site, Capt. Severin Adeyemi: measured and political, and wants Senn's favor.
+  - Analyst Noor Seline: quiet, always taking notes, secretly reports to Senn on her own encrypted burst channel.
+- **Platoon:** about 30 soldiers in three squads. **[draft detail]**
+  - First Squad: Sgt. Rhee Pell.
+  - Second Squad: **Danek's**.
+  - Third Squad: Sgt. Imani Oyama.
+- **Danek's squad (Second Squad)**, nine including Danek. **[draft detail: names]**
+  - Sgt. Aurel Danek: squad leader, Mars-born, in his 40s.
+  - Cpl. Hollis Grane: steady veteran, Danek's practical second. **Killed in chapter 17.**
+  - Spc. Teo Lasker: tech and pilot, runs the dropship systems bay. Goes with Danek.
+  - Pvt. Cole Breck: young true believer.
+  - Pvt. Jory Tenn: cheerful, a talker. **Killed in chapter 5:** an old ruin floor collapses under him, and the fall, under Earth gravity, kills him.
+  - Pvt. Sela Marsh: sharp-eyed and the squad's best shot. **Killed in chapter 7**, in the Stayer skirmish, shot by an old-style rifle from the grass.
+  - Pvt. Dax Orrin and Pvt. Wren Kotto: young, inseparable. **Both killed in chapter 17**, in the raid.
+  - Pvt. Ibb Sarno: quiet and by the book. Survives and stays loyal to orders.
+
+## The Black Box
+
+- **Size and feel:** longer than a forearm, rounded corners, heavier than a stone twice its size. Dark, with a sheen like wet slate, and ice-cold to the touch. No visible seam, lid or rust.
+- **Engravings:** every surface is covered in rows of unknown script and pictures. Tob makes charcoal rubbings and copies them by hand from chapter 4 on, and keeps them after the box is gone. **[draft detail]**
+- **Key images** **[draft detail]**:
+  - **Top:** a small circle and a larger circle, with a curving arrow from the small one to the large (Mars to Earth).
+  - **A diagram of the sun with its worlds in order.** The fourth world is marked and connected by the arrow to the third. Tob eventually counts the order and realizes the marked world is the red star.
+  - **Figures:** crowds of people, ships, and figures arriving.
+  - **One end:** a single large circle cut deep and densely crosshatched. It is a detailed relief map of **Mars's surface**: a towering volcano, a vast canyon gash across the middle, ice at the poles. Tob sees only a strange round "map." Danek, who is Mars-born, recognizes the geography instantly in chapter 15. **That is the moment he understands.**
+- **Opening it (chapter 19):** Lasker's imaging in the dropship's systems bay finds a hidden join invisible to the eye. The shell opens. Inside is a dense core, smaller than two fists, which the lab equipment can read. Lasker reseals the shell so it looks intact. The core goes into a sealed equipment housing in the ship's systems that only Lasker services. **[draft detail]**
+
+## The Fragment (Chapter 3)
+
+- Ancient human remains with an engraved marker. Their gear shows an advanced, technological people, as advanced as modern Mars.
+- **[draft detail, needs approval; open question #16]** Found about fourteen years ago by a classified deep-survey bore team, beneath the ice and regolith of Mars's northern plains. Kept in a sealed facility under Concordat control. The marker's engraving style matches the box, and it points to a region of Earth.
+
+## Mars
+
+- **Capital** **[draft detail]:** **Concord**, a city of linked habitats. Senn's office is in the Directorate, deep inside it.
+- **Wendell "Dell" Ashby:** Danek's childhood friend, a civilian tinkerer who repairs comms gear in a cramped workshop in Concord's lower rings.
+  - **The channel** **[draft detail]:** as boys, he and Danek rigged a private link on an unused maintenance band. Their ritual opener is **"Still ticking?"**, and the answer is **"Like a cheap clock."** Danek uses it in chapter 2 for small talk, and again in chapter 19 for the broadcast.
+
+## Tob's World
+
+- **Allyson Wend:** Tob's mother, with a lung illness locally called **the gray cough** **[draft detail]**. The healer's bitter brown tincture eases it but can't cure it. Concordat medicine could treat it. She tells old stories, many about Tob's late father.
+- **Neighbors:**
+  - the Cranes, down the road
+  - old Petra Hask, now dead, who said the watchers were "counting" the Stayers
+- **Hiding place:** the gap behind the root-cellar shelf, under the kitchen trapdoor.
+
+## Plot Logic Notes
+
+- **Seline's surveillance (chapter 9)** **[draft detail]:** she has seeded microdrones and listening devices around Galleywinter. She hears Tob's confession at the meeting under the Fingers, in chapter 8.
+- **The medicine offer:** Concordat medication that would treat the gray cough, in exchange for the box. Danek delivers it in chapter 10.
+- **Chapter 16:** the Commonweal decides to hand the box over behind Tob's back. Tob takes the box and flees into the ruins and tall grass.
+- **Chapter 17:** Danek finds Tob before the other squads do and takes the box. Tob doesn't know Danek's intent; that's chapter 18.
+- **Chapters 19–21:**
+  - Danek and Lasker open the core and broadcast it to Wendell.
+  - Lasker reseals the shell, hides the core in the ship's housing, and scrubs the logs.
+  - Danek takes the resealed shell and flees with it so it looks like he stole it, then lets himself be found with it. The story is that he forced Lasker at gunpoint.
+  - The Concordat recovers the "box," which is really the shell, believing it's whole.
+- **Chapter 22:** Tob, from the edge of things, sees Danek brought in under guard and the shell carried to the dropship.
+- **Chapter 23:** Senn, satisfied. The dropship lifts to the *Meridian* for the trip home.
+- **The ending:** Danek in custody aboard the *Meridian*. Lasker free, with the core hidden in the housing. Wendell decoding on Mars and reaching out to the Homeward (epilogue).

@@ -76,11 +76,11 @@ At the ship, Lasker has reached the truth on his own. Together they open the sea
 **20. Senn: "Contained"** *(short)*
 Senn learns there's a defector and the box is in play. He issues orders to contain it. He knows nothing about the core or the broadcast.
 
-**21. Tob: "What Remains"**
-Aftermath in Galleywinter. Tob watches soldiers carry the empty shell to the ship. He still has his notes, his memory of the engravings, and what it cost him. He decides that what he learned will not stay buried.
-
-**22. Danek: "Surrender"**
+**21. Danek: "Surrender"**
 Danek and Lasker put their plan into action. Danek stages it to look as if he forced Lasker. Lasker scrubs the logs and seals the core inside an equipment housing only he touches. Danek lets himself be taken; Breck is among those who take him. The ship lifts for Mars.
+
+**22. Tob: "What Remains"**
+Aftermath in Galleywinter. Tob watches Danek brought in under guard, and soldiers carry the shell to the ship. He still has his notes, his memory of the engravings, and what it cost him. He decides that what he learned will not stay buried.
 
 **23. Senn: "Satisfaction"** *(short)*
 The shell is secured and the defector is in custody. Senn believes he has won. The reader knows the core is in Lasker's housing and the truth is already on Mars.
