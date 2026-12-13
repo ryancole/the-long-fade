@@ -20,10 +20,13 @@ The specific act or corruption is still open (see `06-open-questions.md`, #9).
 
 - **The Concordat:** sends a military mission to recover it, learn what it says, and keep it hidden or destroy it, because it could break the founding story that Mars is a clean second chance.
 - **The Homeward:** use it against the Concordat. It feeds their argument (details open, #10).
-- **The Stayers:** they discovered it and hold it. What it means to them is open (#13).
+- **The Stayers:** one of them discovered it. What it means to them is open (#13).
 
 No side is purely heroic about it.
 
-## Physical Form (Open)
+## Physical Form (Settled: Two Layers)
 
-Not yet decided. It has to survive thousands of years and still be readable (see `06-open-questions.md`, #14).
+- **Outer layer:** a durable engraved surface of text and images that can be read without power, like a far older, larger Rosetta Stone.
+- **Inner core:** a sealed data core inside. It can't be opened with anything on Earth, but modern Concordat technology can open it.
+
+What exactly the engravings say, and exactly what the core holds, are still open (see `06-open-questions.md`, #14).
