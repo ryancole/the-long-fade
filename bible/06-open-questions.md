@@ -16,12 +16,12 @@
 
 9. **The act that killed Mars:** Resolved: the black box shows that corruption, or a specific act by the humans on Mars, caused Mars's death, and it threatens the Concordat's moral authority (its founding story that Mars is a new world and a clean second chance). Still open: what the specific act or corruption was.
 10. **The Homeward's use:** Partly resolved: it breaks the Concordat's clean-second-chance story and feeds the Homeward's argument. Still open: what that argument is exactly (for example, that Mars is not where humanity belongs), and how they would spread it.
-11. ~~**How Mars learned of it:**~~ Resolved: from the fragment, a buried artifact or inscription found by a classified Concordat survey team. See #16.
+11. ~~**How Mars learned of it:**~~ Resolved: from the fragment, ancient human remains with an engraved marker, found by a classified Concordat survey team. See #16.
 12. **Lost on Earth:** Why didn't the black box keep the migrants' history alive on Earth? Was it lost, unreadable, or hidden?
 13. **The Stayers and the black box:** Partly resolved: an ordinary Stayer finds it by chance (Book One detail in `planning/book-one.md`). Still open: can the Stayers read it, and what does it come to mean to them as a people?
 14. **Format:** Partly resolved: two layers, an outer engraved surface readable without power and a sealed inner data core that Concordat technology can open. Still open: the material, what exactly the engravings say, and what exactly the core holds.
 15. **Triage theme:** "Triage: who gets saved, and who decides" came from the retired Selection Record. Keep it (for example, through who was chosen to flee Mars), rework it, or drop it?
-16. **The fragment:** Partly resolved: it points to a region of Earth. Still open: what it is exactly (artifact, inscription, something else), where on Mars and when it was found, and what else it says or shows.
+16. **The fragment:** Partly resolved: it points to a region of Earth, and it is enough for the Concordat circle to conclude that humans lived on Mars before and left a record of something shameful. It is the buried remains of an ancient human with an engraved marker, and their gear shows an advanced, technological people. Still open: where on Mars and when it was found, and what else it says or shows.
 17. **Why Mars shows so little:** Why did the ancient Martians leave almost no trace? Ideas discussed but not adopted: the catastrophe buried the cities; ancient Mars was an engineered world whose atmosphere machinery failed; the ruins lie under polar ice or in regions the colonists never settled; a deeper timeline (tens of thousands of years) for more erosion.
 
 ## Parked Ideas (Not Core Lore)

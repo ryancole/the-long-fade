@@ -22,7 +22,7 @@ The present is the third turn of a cycle:
 
 - The humans of the Lift did not know they came from Mars. They fled to Mars as a new world, not a homecoming.
 - Mars shows almost no trace of its ancient humans. The colonists found no ruins or cities, and nothing about Mars told them they had been there before.
-- After re-colonization, a small, classified Concordat survey team found one anomaly: a single buried artifact or inscription (**the fragment**). It hints that humans were on Mars before, and that a record was sent to Earth. It proves nothing and explains nothing.
+- After re-colonization, a small, classified Concordat survey team found one anomaly: the buried remains of an ancient human, with an engraved marker (**the fragment**). The remains are not primitive: their gear shows a people as technologically advanced as the Martians who found them. It hints that humans were on Mars before, and that a record was sent to Earth. It proves nothing and explains nothing.
 - The Concordat keeps the fragment secret. The public on Mars knows nothing, and no one on Earth, including the Stayers, knows either.
 - Even the Concordat only suspects. The full truth exists only in the black box.
 

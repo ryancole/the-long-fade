@@ -4,7 +4,7 @@
 
 The governing body of the Martian colonies. Pragmatic and institutionally cautious. It has officially written Earth off to focus on Mars's own ecology and population. Some of its leaders are debating in private whether Earth holds resources or knowledge worth reclaiming.
 
-Its founding story is that Mars is a new world and humanity's clean second chance. A small, classified circle within it holds the fragment, a buried artifact or inscription found on Mars that hints humans lived there before and sent a record to Earth. It suspects the truth but does not know it.
+Its founding story is that Mars is a new world and humanity's clean second chance. A small, classified circle within it holds the fragment, the buried remains of a technologically advanced ancient human with an engraved marker, found on Mars. It hints humans lived there before and sent a record to Earth. It suspects the truth but does not know it.
 
 For years it has quietly sent survey drones or teams to the region of Earth the fragment points to. It sends a military mission to Earth to recover the black box, learn what it says before anyone else does, and keep it hidden or destroy it.
 
