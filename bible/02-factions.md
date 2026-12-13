@@ -21,6 +21,6 @@ A grassroots movement, mostly Mars-born, that wants to return to Earth and recla
 
 ## The Stayers
 
-People who never left Earth. Some are descendants of those who refused evacuation and adapted to a changed world. Others were left behind by a rushed Lift. Their communities are small, hard-won, and suspicious of offworlders.
+People who never left Earth. Some are descendants of those who refused evacuation and adapted to a changed world. Others were left behind by a rushed Lift. Their communities are small, hard-won, and suspicious of offworlders. More than 200 years after the Lift, they are a distinct people with their own culture, and their only recent contact with Mars is the Concordat's drones.
 
 A Stayer made the discovery at the center of the series: the black box.

@@ -6,6 +6,8 @@ Earth became unable to sustain human civilization over roughly sixty years. Its 
 
 Pockets of human life still exist on Earth. They are scattered, fragile, and mostly unknown to Mars.
 
+**The present:** more than 200 years after the Lift ended. No one alive on Mars remembers Earth, and to most Martians it is close to legend. The Stayers have become a distinct people over many generations.
+
 ## Deep History: The Cycle
 
 Humanity did not begin on Earth. Mars was humanity's first home. Thousands of years ago, Mars became unable to sustain human life, and its people migrated to Earth.
