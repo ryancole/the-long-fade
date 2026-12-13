@@ -6,7 +6,7 @@ Working decisions for the first book. World lore lives in `bible/`. This file ho
 
 - **Ending:** The truth escapes. By the end, the core's contents have been broadcast beyond the Concordat's control. Danek is in custody, and Lasker is secretly carrying the core home to Mars. Book Two deals with the fallout.
 - **Revelation:** Origin only. Book One reveals that humanity came from Mars. Why Mars died (the act) is held back for later books.
-- **Viewpoint:** Three POV characters.
+- **Viewpoint:** Three POV characters, plus a short epilogue from Wendell Ashby's POV (the one exception).
 - **Setting:** Mostly Earth. The mission lands early. Mars appears only through comms or brief scenes.
 - **POV roles (three):**
   - **Mission soldier: Sgt. Aurel Danek, squad leader.** Mars-born, in his 40s; has never seen Earth and was raised on the Concordat's clean-second-chance story. He wants **advancement**: this mission is his late-career shot at promotion, which makes defecting cost him everything he has worked for. A sergeant-level leader responsible for a handful of soldiers on the Concordat mission, caught between orders and the people under them. He sees the operation from inside and slowly learns what it's really for. **This is the defector** who gets the truth out.
