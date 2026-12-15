@@ -67,3 +67,43 @@ The provisional details in `planning/book-one-continuity.md` (marked **[draft de
 - Odo has a broken leg after chapter 8, so **Hew Bannet** replaces him as pallbearer (chapter 13) and in the handover party (chapter 16).
 - Pim is 14 throughout. Breck is 20 throughout. Danek has 23 years of service throughout.
 - The Act III villager "Old Fen" became **Garret Lyle**, to avoid confusion with the healer.
+
+## Added in the But/Therefore Revision
+
+Introduced while revising scene links (see `planning/book-one-but-therefore-audit.md`). All are for review.
+
+**Timeline**
+- The storm is day 0 and the find is day 1. The landing and its thunder come on day 2, because the drop slipped a day for Tob's storm. Market day is day 7, the new grid squares come on day 8, and the settlement search order comes on day 16.
+- Kotto's collapse moves to day 7, with no stay in the medical rack.
+- Allyson is buried the same afternoon she dies. Danek visits two days later.
+- Chapter 14 takes place on the evening of the refusal, before the rain of chapter 13.
+- The raid was planned for first light. Adeyemi postponed it when the Commonweal's runner promised to hand the box over. A patrol of Pell's met Brannoch's party at the Wend house before dawn, the box wasn't there, and the main raid went in at sunset.
+- Danek switched off his locator at 2012. Wendell receives his interview notice on day 37.
+
+**Mars and the Directorate**
+- A Homeward petition with 4,012 names demands the landing footage. It is routed to an "archive review board."
+- Senn paused the house searches in Galleywinter while waiting for Tob's answer, and Pell resented it.
+- Senn gave Seline a standing instruction: if Danek departs from orders, report it to Senn first, before the captain.
+- After the recovery, Senn cancelled the survey flights and recalled the drones. He left the relay on standby in Earth orbit, so its upstream copy survives.
+- The second vault reported "active, ready to receive." Senn decided to read the record himself, then push the circle to destroy the record and the marker.
+- Wendell's shop is in the **ninth ring**, about 40,000 people. Homeward leaflets turn up there, and Senn notices the overlap and dismisses it. *Check against "lower rings are poorer" and Danek and Wendell growing up in the third ring.*
+- The drone used for the flag is "drone six."
+
+**Mission**
+- Adeyemi's rule: "There is no personal traffic." Danek sends to Wendell anyway.
+- After Breck's collapse, hauling runs ten minutes on, ten off, with masks on every lift. Kestrel is built compact around the dropship.
+- The smoke was sighted on bearing 265, roughly 10–12 km out.
+- Grid square G-9-2. Hail cracked the scanner housing and dented a sensor plate.
+- Adeyemi, after Tenn's death: "No more holes … We ask the people who live here."
+- Danek left Breck's hostage talk out of the squad log.
+- Third Squad stood by at the valley rim on the day of the refusal and drew thermal charges that evening.
+- The drone survey's project code matches the stencil on the containment cradle.
+- The night of the refusal, Adeyemi signals the mast: "Kestrel acknowledges. Hold position. Await key."
+- Danek tells Grane there is "nothing to log" from his visit to the grave.
+
+**Galleywinter**
+- Tob kept a rubbing from the Ford trip and didn't show it. A lean, quick-eyed man runs the eastern family's table.
+- Tob planned to hide the box in the old foundations past the long wall (chapter 8), then in the hill ruins (chapter 16). Both plans failed.
+- Allyson saw the rubbings, including the sun and rings, but never the box.
+- After the burial, Oswin closed the Wends' tally at the common store.
+- Brannoch banned all talk of the box in front of Lin on day 12.

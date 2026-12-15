@@ -10,9 +10,7 @@ He had the shutter down. He had had it down since Tuesday. He had told the noodl
 
 On the bench by his elbow, where it had always been, sat the old handset. He had built it at twelve out of the guts of a broken intercom and a power cell he'd stolen from a maintenance cart. The case was cracked and mended with tape in three places. He had rebuilt the inside of it a dozen times over the years, until there was almost nothing left of the original but the shell and the little brass switch on the side that Aurel had always flicked with his thumbnail, *click-click*, before he spoke.
 
-It had been silent for thirty-six days.
-
----
+It had been silent for thirty-six days, since the night it had spoken.
 
 He had been asleep when it came.
 
@@ -68,11 +66,23 @@ Then he sat down on the floor with his back against the bench, among the screws,
 
 When he got up, it was nearly six. The ring would be waking soon. He could hear the noodle man's shutter going up next door, the clatter of pans.
 
+The licensing terminal by the shutter chimed.
+
+It chimed most mornings: permit renewals, parts recalls, a reminder about the ring's water allowance. He went to it out of habit, wiping his hands on his shirt, and the screen showed a Directorate seal he had never once seen on it in all his years of trade.
+
+*NOTICE OF ROUTINE INTERVIEW. ASHBY, WENDELL. LICENSED, COMMS AND ELECTRONICS REPAIR, NINTH RING. You are required to present for interview on the arrival of the transport* Meridian, *regarding a personal acquaintance. Date to follow. No preparation is required.*
+
+He read it three times. He didn't know the name of any transport. He knew which acquaintance.
+
+They had his name. They had had it, he thought, for a while; you did not get a notice like this the day somebody thought of you. They had his name and Aurel's in the same file, and a ship coming, and when the ship came they would sit him down in a room and ask him about a boy with a soldering iron in his teeth, and then about a band in the third ring that nobody had pulled out, and then, sooner or later, they would come and look at his bench.
+
+*No preparation is required.*
+
 He knew what he could not do.
 
 He could not go to the Directorate, or the ring warden, or anyone with a uniform or a title. The channel alone would put him in a cell. And Aurel had not sent this to the Directorate. Aurel had sent it to *him*, wrapped in a stranger's tricks, hidden in a ship's garbage, and then gone silent. A man did not do that if there was anyone official he trusted. Wendell understood that now in a way he hadn't let himself before. Whatever had happened to Aurel had happened because of this. And whoever had done it would want this back.
 
-He could not keep it, either. Not alone. Not in a slot in the wall between a noodle counter and a boot-sole cutter, with a roll-down shutter you could open with a pry bar.
+He could not keep it, either. Not alone, and not for however many weeks or months he had, with his name on a list and a date to follow. Not in a slot in the wall between a noodle counter and a boot-sole cutter, with a roll-down shutter you could open with a pry bar.
 
 He went to the drawer under the bench, the one with the receipts and the broken things he couldn't bear to throw away, and dug through it until he found the card.
 
