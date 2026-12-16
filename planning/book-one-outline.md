@@ -9,7 +9,7 @@ Built from `planning/book-one.md`. Three acts, 24 chapters plus an epilogue.
 ## Act I: Arrival
 
 **1. Tob: "The Field"**
-A storm tears through Galleywinter overnight. At dawn Tob finds one of his fields ripped open, and something made in the mud: the black box, its surface covered in engravings. His mother Allyson is coughing worse than last week. A drone passes high overhead, as they have for years. He hides the box in the root cellar and tells no one.
+A storm tears through Prinston overnight. At dawn Tob finds one of his fields ripped open, and something made in the mud: the black box, its surface covered in engravings. His mother Allyson is coughing worse than last week. A drone passes high overhead, as they have for years. He hides the box in the root cellar and tells no one.
 
 **2. Danek: "Descent"**
 The mission lands. Danek sees Earth for the first time: open sky, wind, grass taller than a man. Briefing under Capt. Adeyemi: this is data recovery, pre-Lift archives for Mars's ecology. We meet Lasker, Breck, and the quiet Analyst Seline. Danek knows this mission is his last real shot at promotion. That night he sends a short, personal message to Wendell over their old childhood channel. It's a running joke between them, and it plants the channel for the climax.
@@ -18,10 +18,10 @@ The mission lands. Danek sees Earth for the first time: open sky, wind, grass ta
 Mars. Senn in a sealed room with the fragment: ancient human remains with an engraved marker, their gear as advanced as anything Mars has now. The circle's conclusion is that humans lived here before and left a record of something shameful. Outside, the public believes Earth is dead and no one wants to go back. Senn opens a private line to Seline. Patience: this mission is just the latest attempt.
 
 **4. Tob: "Night Work"**
-Tob studies the engravings by lamplight after Allyson sleeps. Images of a red world, of crowds, of ships. He can't read them yet. Galleywinter's daily life: farms in the ruins, the Commonweal's market day, healers who can do nothing more for Allyson. The drones come more often now.
+Tob studies the engravings by lamplight after Allyson sleeps. Images of a red world, of crowds, of ships. He can't read them yet. Prinston's daily life: farms in the ruins, the Commonweal's market day, healers who can do nothing more for Allyson. The drones come more often now.
 
 **5. Danek: "The Sweep"**
-The platoon sweeps the region the fragment pointed to. Earth starts taking its toll: broken weather, an unstable ruin, and **the first loss** in Danek's squad. He writes it off as the cost of the work. First contact with Galleywinter: careful questions about "archives."
+The platoon sweeps the region the fragment pointed to. Earth starts taking its toll: broken weather, an unstable ruin, and **the first loss** in Danek's squad. He writes it off as the cost of the work. First contact with Prinston: careful questions about "archives."
 
 **6. Tob: "Archives"**
 Offworlders in the town square asking about old records. Tob connects them to the drones and knows the box is what they want. That night he finally breaks part of the engravings' logic. A picture sequence shows people leaving the red world and arriving on this one. The first glimpse of the Martian origin.
@@ -30,7 +30,7 @@ Offworlders in the town square asking about old records. Tob connects them to th
 The search gets heavier, and the Stayers push back. A skirmish, and **a second loss**. Breck wants a harder line; Adeyemi is careful and political. Danek is tired but dutiful. He notices Seline taking notes at strange moments.
 
 **8. Tob: "Confession"**
-Soldiers search fields and barns. A neighbor is hurt. Tob can't stay silent, so he confesses to Galleywinter and the Commonweal. They are afraid and just want to be left alone, so they urge him to hand the box over. He asks for time. *(End of Act I.)*
+Soldiers search fields and barns. A neighbor is hurt. Tob can't stay silent, so he confesses to Prinston and the Commonweal. They are afraid and just want to be left alone, so they urge him to hand the box over. He asks for time. *(End of Act I.)*
 
 ---
 
@@ -40,7 +40,7 @@ Soldiers search fields and barns. A neighbor is hurt. Tob can't stay silent, so 
 Seline reports through her surveillance: a farmer has the box, and the Commonweal didn't give him up. From his desk on Mars, Senn sets a price: medicine for the farmer's dying mother. He sends the order to Adeyemi. Danek is to deliver it, and is told only that it's a good deal for them.
 
 **10. Danek: "The Trade"**
-Danek walks into Galleywinter and Tob's home. He meets Allyson, who is clearly dying. He makes the offer sound reasonable because he was told to. Tob asks for one day. Danek leaves unsettled and doesn't know why.
+Danek walks into Prinston and Tob's home. He meets Allyson, who is clearly dying. He makes the offer sound reasonable because he was told to. Tob asks for one day. Danek leaves unsettled and doesn't know why.
 
 **11. Tob: "What It Says"**
 One night to decide. The Commonweal presses him to take the deal. Allyson, in a lucid moment, tells him one of her old stories. He goes back to the engravings and finally understands them: humanity came from the red world. This belongs to everyone, not to him and not to Mars. He refuses.
@@ -55,7 +55,7 @@ Allyson dies. The town blames Tob, quietly. He is grieving and alone, and holds 
 The refusal reaches Mars. Senn doesn't hesitate: seize the box, destroy it if necessary, and silence witnesses. The order goes to Adeyemi. Senn feels the satisfaction of a problem being simplified.
 
 **15. Danek: "The Engravings"**
-Danek goes back to Galleywinter alone and finds Tob at his mother's grave. In grief and anger, Tob shows him what she died for: the engravings. Danek understands them. Humans came from Mars, and he was sent to bury that (**turn step 3**; step 2, the Stayers becoming people, has been building since chapter 10).
+Danek goes back to Prinston alone and finds Tob at his mother's grave. In grief and anger, Tob shows him what she died for: the engravings. Danek understands them. Humans came from Mars, and he was sent to bury that (**turn step 3**; step 2, the Stayers becoming people, has been building since chapter 10).
 
 **16. Tob: "The Commonweal Decides"**
 Two men keeping secrets have recognized something in each other. Then the Commonweal decides to hand the box over behind Tob's back to save the town. Tob runs with it, and the soldiers are already moving. *(End of Act II.)*
@@ -65,10 +65,10 @@ Two men keeping secrets have recognized something in each other. Then the Common
 ## Act III: The Signal
 
 **17. Danek: "The Raid"**
-The raid on Galleywinter. Stayer resistance costs **several more of Danek's soldiers**. Adeyemi relays Senn's full order: destroy and silence. Breck is ready to carry it out. Danek breaks (**turn step 4**). He protects villagers, and gets to the box first.
+The raid on Prinston. Stayer resistance costs **several more of Danek's soldiers**. Adeyemi relays Senn's full order: destroy and silence. Breck is ready to carry it out. Danek breaks (**turn step 4**). He protects villagers, and gets to the box first.
 
 **18. Tob: "Burning"**
-The raid from the Stayers' side. Parts of Galleywinter burn. Tob fights to keep the box and loses it to Danek. He doesn't know whether he's been robbed or saved.
+The raid from the Stayers' side. Parts of Prinston burn. Tob fights to keep the box and loses it to Danek. He doesn't know whether he's been robbed or saved.
 
 **19. Danek: "The Core"**
 At the ship, Lasker has reached the truth on his own. Together they open the sealed core with the ship's equipment. We see Danek's reaction, not the contents. He broadcasts it to Wendell over their childhood channel, the same one from chapter 2.
@@ -80,7 +80,7 @@ Senn learns there's a defector and the box is in play. He issues orders to conta
 Danek and Lasker put their plan into action. Danek stages it to look as if he forced Lasker. Lasker scrubs the logs and seals the core inside an equipment housing only he touches. Danek lets himself be taken; Breck is among those who take him. The ship lifts for Mars.
 
 **22. Tob: "What Remains"**
-Aftermath in Galleywinter. Tob watches Danek brought in under guard, and soldiers carry the shell to the ship. He still has his notes, his memory of the engravings, and what it cost him. He decides that what he learned will not stay buried.
+Aftermath in Prinston. Tob watches Danek brought in under guard, and soldiers carry the shell to the ship. He still has his notes, his memory of the engravings, and what it cost him. He decides that what he learned will not stay buried.
 
 **23. Senn: "Satisfaction"** *(short)*
 The shell is secured and the defector is in custody. Senn believes he has won. The reader knows the core is in Lasker's housing and the truth is already on Mars.

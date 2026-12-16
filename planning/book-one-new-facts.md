@@ -21,7 +21,7 @@ The provisional details in `planning/book-one-continuity.md` (marked **[draft de
   - Seven people were told: two are dead, one has retired under watch, and four remain.
 - **The drone program** has run for 11 years under an unregistered project code.
 - **Stayer folk astronomy:** in Corin Wend's star lore, the sun is "the hearth," followed by "the quick one," the evening star, us, and the red star "out in the cold." The Stayers' grandmothers called Mars "the red star."
-- **Galleywinter burial custom:** the family digs and fills the grave, and each mourner drops in soil from their own field. The body is wrapped in linen with a sprig of rye. The burying ground lies below the long wall.
+- **Prinston burial custom:** the family digs and fills the grave, and each mourner drops in soil from their own field. The body is wrapped in linen with a sprig of rye. The burying ground lies below the long wall.
 
 ## Mission and Military
 
@@ -46,7 +46,7 @@ The provisional details in `planning/book-one-continuity.md` (marked **[draft de
 - An 18-dose regenerative course in a white case stenciled with a lung. The offer's terms are "shown, not given."
 - Danek's uncle took the same treatment after years on the "Tharsis rigs."
 
-## Galleywinter and the Commonweal: People
+## Prinston and the Commonweal: People
 
 - **Corin Wend:** Tob's father, who died of fever when Tob was 11. **Allyson** is 61.
 - **Marrit Fen:** the healer at Hollin's Ford.
@@ -57,7 +57,7 @@ The provisional details in `planning/book-one-continuity.md` (marked **[draft de
   - Pim, 14
 - **Others:** Brannoch (walks with a stick; granddaughter Lin, 6), Oswin Tull (keeps the common store), old Wena Tull, Hew Bannet, Garret Lyle from the mill and "the Lyle boys," the Pellams, Hal Dunmore and his nephews, and Garrow (an assembly member from Hollin's Ford).
 - **Stayer dead in the raid (chapter 17/18):** Wil Crane, Ansel Roe and his wife, Tam Hesketh, an unnamed man from Hollin's Ford, and Bet Dunmore, 9.
-- **Places:** Tarrow Cross and Tolley (other villages), "the Shoulder" (a ridge), and "the hollow" (an old foundation past the end of the long wall).
+- **Places:** Starling Cross and Tolley (other villages), "the Shoulder" (a ridge; the shoulder of Wachusett Mountain, **[draft detail]**), and "the hollow" (an old foundation past the end of the long wall).
 - Tob's rubbings are on the backs of his father's market accounts, seed bills and sacking.
 
 ## Fixes Made in the Consistency Pass
@@ -82,7 +82,7 @@ Introduced while revising scene links (see `planning/book-one-but-therefore-audi
 
 **Mars and the Directorate**
 - A Homeward petition with 4,012 names demands the landing footage. It is routed to an "archive review board."
-- Senn paused the house searches in Galleywinter while waiting for Tob's answer, and Pell resented it.
+- Senn paused the house searches in Prinston while waiting for Tob's answer, and Pell resented it.
 - Senn gave Seline a standing instruction: if Danek departs from orders, report it to Senn first, before the captain.
 - After the recovery, Senn cancelled the survey flights and recalled the drones. He left the relay on standby in Earth orbit, so its upstream copy survives.
 - The second vault reported "active, ready to receive." Senn decided to read the record himself, then push the circle to destroy the record and the marker.
@@ -101,7 +101,7 @@ Introduced while revising scene links (see `planning/book-one-but-therefore-audi
 - The night of the refusal, Adeyemi signals the mast: "Kestrel acknowledges. Hold position. Await key."
 - Danek tells Grane there is "nothing to log" from his visit to the grave.
 
-**Galleywinter**
+**Prinston**
 - Tob kept a rubbing from the Ford trip and didn't show it. A lean, quick-eyed man runs the eastern family's table.
 - Tob planned to hide the box in the old foundations past the long wall (chapter 8), then in the hill ruins (chapter 16). Both plans failed.
 - Allyson saw the rubbings, including the sun and rings, but never the box.

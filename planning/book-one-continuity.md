@@ -38,14 +38,21 @@ Read with: `bible/` (world lore), `planning/book-one.md` (decisions and arcs), `
 
 - **Region:** Massachusetts, in what used to be the United States: the hill country inland from the Atlantic, around the old Worcester and Merrimack Valley area. About 200 km across. It sits on the coastline matched to the fragment's map (chapter 3). The manuscript doesn't name the state, continent or country, and doesn't need to.
 - **The coast:** the old coastal cities, Boston among them, are partly drowned after two centuries of broken climate, and the Stayers live inland. **[draft detail]**
-- **Place names:** old names survive in worn-down form. Which present names (Galleywinter, Hollin's Ford, Tarrow Cross, Tolley) come from which old ones is still open. Sample drift: Worcester → "Wooster," Gloucester → "Gloster," Haverhill → "Havrill," Marlborough → "Marlbur." **[draft detail]**
+- **Place names:** old names survive in worn-down form. Every settlement name comes from an old one unless there's a specific reason to make one up:
+  - **Prinston** ← Princeton, a hill town under Wachusett Mountain
+  - **Hollin's Ford** ← Holden, about 15 km south; "Ford" was added later for the river crossing
+  - **Starling Cross** ← Sterling, east of Prinston; "Starling" is folk etymology
+  - **Tolley** ← Tully, a village in the old Athol and Orange area to the north
+  - **Made up, with reason:** Site Kestrel (Concordat code name). The Fingers, the long wall, the hollow and the market road are local names for landmarks, not inherited place names.
+  - **The Shoulder:** the shoulder of Wachusett Mountain. **[draft detail]**
+- **More drift examples:** Worcester → "Wooster," Gloucester → "Gloster," Haverhill → "Havrill," Marlborough → "Marlbur." **[draft detail]**
 - **Other Stayers:** the Commonweal knows of some semi-local groups beyond its own villages. It assumes there are more farther off but has no practical way to reach them.
-- **Galleywinter:** a small farming town in a valley among ruins older than the Lift. Its landmarks:
+- **Prinston:** a small farming town in a valley among ruins older than the Lift. Its landmarks:
   - the broken arch over the market road
   - **the Fingers:** three columns by the well, where town meetings happen
   - the long wall along the creek
   - fields of rye, potatoes and kale, long glass houses, and tall grass to the hills on every side
-- **The Commonweal:** a republic of the region's villages. The assembly meets at **Hollin's Ford**, about half a day's walk away, where the healer is. **Brannoch** speaks for Galleywinter.
+- **The Commonweal:** a republic of the region's villages. The assembly meets at **Hollin's Ford**, about half a day's walk away, where the healer is. **Brannoch** speaks for Prinston.
 - **Air:** breathable but poor in oxygen. The Stayers are used to it. Mars-born soldiers tire fast, and carry small oxygen packs and masks for exertion. **[draft detail]**
 - **Gravity:** Earth's gravity is about 2.6 times Mars's. Mars-born soldiers trained for months in centrifuges and wear light powered **assist frames** (exo-rigs) on their legs and spine on Earth. Even so, they ache, their hearts strain, and falls are dangerous. This is one way Earth costs lives. **[draft detail]**
 - **Weather:** broken. Violent storms, sudden floods, heavy heat, then cold.
@@ -54,7 +61,7 @@ Read with: `bible/` (world lore), `planning/book-one.md` (decisions and arcs), `
 ## The Mission
 
 - **Ship:** the Concordat transport *Meridian* stays in orbit. A heavy lander, the **dropship**, brings the platoon down and becomes the core of the camp. It holds Lasker's systems bay and lab equipment. **[draft detail]**
-- **Camp:** **Site Kestrel**, a fortified camp on a ridge about twelve kilometers from Galleywinter, built around the dropship among older ruins. **[draft detail]**
+- **Camp:** **Site Kestrel**, a fortified camp on a ridge about twelve kilometers from Prinston, built around the dropship among older ruins. **[draft detail]**
 - **Cover story:** data recovery, retrieving pre-Lift scientific archives for Mars's ecology.
 - **Command:**
   - Director Halvard Senn on Mars, through delayed packets.
@@ -106,7 +113,7 @@ Read with: `bible/` (world lore), `planning/book-one.md` (decisions and arcs), `
 
 ## Plot Logic Notes
 
-- **Seline's surveillance (chapter 9)** **[draft detail]:** she has seeded microdrones and listening devices around Galleywinter. She hears Tob's confession at the meeting under the Fingers, in chapter 8.
+- **Seline's surveillance (chapter 9)** **[draft detail]:** she has seeded microdrones and listening devices around Prinston. She hears Tob's confession at the meeting under the Fingers, in chapter 8.
 - **The medicine offer:** Concordat medication that would treat the gray cough, in exchange for the box. Danek delivers it in chapter 10.
 - **Chapter 16:** the Commonweal decides to hand the box over behind Tob's back. Tob takes the box and flees into the ruins and tall grass.
 - **Chapter 17:** Danek finds Tob before the other squads do and takes the box. Tob doesn't know Danek's intent; that's chapter 18.
