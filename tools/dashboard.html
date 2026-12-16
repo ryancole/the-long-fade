@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Long Fade: Story Dashboard</title>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f6f5f2; --surface: #ffffff; --surface-2: #efeee9; --line: #dddbd3;
+  --text: #191919; --text-2: #5f5f5f; --text-3: #8a8a8a;
+  --accent: #257de0; --accent-ink: #1757ac;
+  --pov-tob: #257de0; --pov-danek: #f47230; --pov-senn: #00b894; --pov-wendell: #f2a600;
+  --heat-1: #cce3fd; --heat-2: #9dc8f7; --heat-3: #6aabf1; --heat-4: #257de0; --heat-5: #1757ac;
+  --good: #0a7d1d; --good-bg: #e3f3e5; --bad: #b42d2e; --bad-bg: #fbe6e6; --warn-bg: #fff4d6;
+  --mars: #c2532f;
+  --map-land: #eef0e8; --map-sea: #dfe9f2;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #121212; --surface: #191919; --surface-2: #232323; --line: #333333;
+    --text: #efefef; --text-2: #a8a8a8; --text-3: #7a7a7a;
+    --accent: #338ced; --accent-ink: #84b9f3;
+    --pov-tob: #338ced; --pov-danek: #e76624; --pov-senn: #00a888; --pov-wendell: #d28e05;
+    --heat-1: #0f4a96; --heat-2: #1b64be; --heat-3: #257de0; --heat-4: #519ced; --heat-5: #9dc8f7;
+    --good: #4cc760; --good-bg: #16301a; --bad: #eb6263; --bad-bg: #3a1a1a; --warn-bg: #352b10;
+    --mars: #e07a55;
+    --map-land: #20231d; --map-sea: #17202a;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.5 system-ui, "Segoe UI", sans-serif; }
+h1, h2, h3, .serif { font-family: Georgia, "Iowan Old Style", serif; font-weight: 600; }
+h1 { font-size: 20px; margin: 0; }
+h2 { font-size: 19px; margin: 28px 0 12px; }
+h3 { font-size: 16px; margin: 0 0 6px; }
+button { font: inherit; cursor: pointer; }
+.muted { color: var(--text-2); }
+.small { font-size: 13px; }
+.tiny { font-size: 12px; color: var(--text-3); }
+
+header { position: sticky; top: 0; z-index: 5; background: var(--surface); border-bottom: 1px solid var(--line); }
+.bar { display: flex; align-items: center; gap: 24px; max-width: 1280px; margin: 0 auto; padding: 12px 24px 0; }
+.bar .sub { font-size: 13px; color: var(--text-2); margin-left: -16px; }
+.bar .grow { flex: 1; }
+nav { display: flex; gap: 4px; max-width: 1280px; margin: 0 auto; padding: 0 20px; }
+nav button { background: none; border: 0; border-bottom: 2px solid transparent; padding: 10px 12px 9px; color: var(--text-2); }
+nav button[aria-selected="true"] { color: var(--text); border-bottom-color: var(--text); font-weight: 600; }
+.badge { display: inline-block; min-width: 20px; padding: 0 6px; margin-left: 6px; border-radius: 10px; background: var(--surface-2); font-size: 12px; text-align: center; color: var(--text-2); font-weight: 600; }
+.badge.hot { background: var(--accent); color: #fff; }
+.btn { border: 1px solid var(--line); background: var(--surface); color: var(--text); border-radius: 6px; padding: 5px 12px; }
+.btn:hover { background: var(--surface-2); }
+.btn.approve { border-color: var(--good); color: var(--good); }
+.btn.approve:hover { background: var(--good-bg); }
+.btn.reject { border-color: var(--bad); color: var(--bad); }
+.btn.reject:hover { background: var(--bad-bg); }
+.btn:disabled { opacity: .5; cursor: default; }
+
+main { max-width: 1280px; margin: 0 auto; padding: 8px 24px 60px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; }
+.grid { display: grid; gap: 12px; }
+.tiles { grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); margin-top: 20px; }
+.tile .num { font-size: 28px; font-weight: 600; font-family: Georgia, serif; }
+.tile .lbl { font-size: 13px; color: var(--text-2); }
+.tile.link { cursor: pointer; } .tile.link:hover { border-color: var(--text-3); }
+.error { background: var(--bad-bg); color: var(--bad); padding: 12px 16px; border-radius: 8px; margin-top: 20px; }
+
+/* chapter strip */
+.legend { display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; color: var(--text-2); margin: 4px 0 10px; }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.acts { display: flex; gap: 2px; font-size: 12px; color: var(--text-2); margin-bottom: 4px; }
+.acts div { border-left: 1px solid var(--line); padding-left: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.strip { display: flex; gap: 2px; align-items: flex-end; }
+.strip .ch { display: flex; flex-direction: column; align-items: center; min-width: 0; cursor: pointer; }
+.strip .ch .b { width: 100%; height: 46px; border-radius: 4px; }
+.strip .ch .n { font-size: 11px; color: var(--text-3); margin-top: 3px; }
+.strip .ch:hover .b, .strip .ch.sel .b { outline: 2px solid var(--text); outline-offset: 1px; }
+.detail { margin-top: 14px; }
+.detail .meta { display: flex; gap: 16px; flex-wrap: wrap; font-size: 13px; color: var(--text-2); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.chip { font-size: 12px; padding: 2px 8px; border-radius: 10px; background: var(--surface-2); color: var(--text-2); border: 0; }
+button.chip[aria-pressed="true"] { background: var(--text); color: var(--surface); }
+.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; vertical-align: 0; }
+
+/* povs table */
+.povs td, .povs th { padding: 4px 12px 4px 0; text-align: left; font-size: 13px; }
+.povs td.r, .povs th.r { text-align: right; }
+.share { display: inline-block; height: 8px; border-radius: 0 4px 4px 0; vertical-align: 0; }
+
+/* arcs */
+.arc { margin-bottom: 14px; }
+.arc .stages { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 8px; margin-top: 10px; }
+.stage { background: var(--surface-2); border-radius: 8px; padding: 10px 12px; font-size: 13px; }
+.stage b { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--text-2); margin-bottom: 4px; }
+.stage p { margin: 0 0 4px; }
+.arc h3 .tiny { font-family: system-ui, sans-serif; font-weight: 400; margin-left: 8px; }
+
+/* outline list */
+.beats .row { display: grid; grid-template-columns: 34px 92px 1fr 70px; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line); font-size: 14px; }
+.beats .row:first-child { border-top: 0; }
+.beats .row .t { font-weight: 600; }
+.beats .row .w { text-align: right; color: var(--text-3); font-size: 13px; }
+.beats .act { font-family: Georgia, serif; font-weight: 600; margin: 18px 0 4px; }
+
+/* matrix */
+.matrix { overflow-x: auto; }
+.matrix table { border-collapse: separate; border-spacing: 2px; font-size: 13px; }
+.matrix th { font-weight: 400; color: var(--text-3); font-size: 11px; padding: 0; }
+.matrix th.pov div { height: 4px; border-radius: 2px; margin-bottom: 2px; }
+.matrix td.name { white-space: nowrap; padding-right: 10px; cursor: pointer; }
+.matrix td.name:hover { text-decoration: underline; }
+.matrix td.c { width: 22px; height: 20px; border-radius: 3px; background: var(--surface-2); position: relative; }
+.matrix td.c.fate::after { content: "✝"; position: absolute; inset: 0; display: grid; place-items: center; font-size: 11px; color: var(--text); }
+.matrix tr.group td { padding-top: 12px; font-family: Georgia, serif; font-weight: 600; }
+.matrix td.tot { color: var(--text-3); font-size: 12px; padding-left: 8px; white-space: nowrap; }
+.scale { display: flex; align-items: center; gap: 2px; font-size: 12px; color: var(--text-3); }
+.scale i { width: 18px; height: 12px; border-radius: 2px; display: inline-block; }
+.layout { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 16px; align-items: start; }
+.side { position: sticky; top: 110px; }
+.field { display: grid; grid-template-columns: 70px 1fr; gap: 8px; font-size: 13px; padding: 3px 0; }
+.field span:first-child { color: var(--text-3); }
+.pending-tag { font-size: 11px; padding: 1px 7px; border-radius: 9px; background: var(--warn-bg); color: var(--text); margin-left: 6px; font-family: system-ui, sans-serif; font-weight: 600; }
+
+/* map */
+.map svg { width: 100%; height: auto; display: block; border-radius: 8px; background: var(--map-land); }
+.map text { font-size: 12px; fill: var(--text); paint-order: stroke; stroke: var(--map-land); stroke-width: 3px; }
+.map text.old { font-size: 10.5px; fill: var(--text-3); font-style: italic; }
+.map .pt { cursor: pointer; }
+.places-grid { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+.strip-mini { display: flex; gap: 1px; margin-top: 8px; }
+.strip-mini i { flex: 1; height: 10px; border-radius: 2px; background: var(--surface-2); }
+
+/* lore */
+.lore { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 16px; align-items: start; }
+.docnav { position: sticky; top: 110px; }
+.docnav button { display: block; width: 100%; text-align: left; background: none; border: 0; padding: 6px 10px; border-radius: 6px; color: var(--text-2); font-size: 14px; }
+.docnav button[aria-current="true"] { background: var(--surface); color: var(--text); font-weight: 600; box-shadow: inset 0 0 0 1px var(--line); }
+.docnav .grp { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--text-3); margin: 14px 10px 4px; }
+.md { max-width: 760px; }
+.md h1 { font-size: 24px; margin: 0 0 14px; }
+.md h2 { font-size: 19px; }
+.md h3 { font-size: 16px; margin-top: 18px; }
+.md ul, .md ol { padding-left: 22px; }
+.md li { margin: 3px 0; }
+.md code { background: var(--surface-2); padding: 1px 5px; border-radius: 4px; font-size: 13px; }
+.md hr { border: 0; border-top: 1px solid var(--line); margin: 18px 0; }
+mark.draft { background: var(--warn-bg); color: inherit; padding: 0 4px; border-radius: 4px; font-size: 12px; font-weight: 600; }
+.qboard { grid-template-columns: repeat(3, 1fr); }
+.qcol h3 { font-family: system-ui, sans-serif; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--text-2); }
+.q { padding: 10px 12px; margin-bottom: 8px; font-size: 13px; }
+.q .qt { font-weight: 600; font-size: 14px; }
+.q .qx { color: var(--text-2); margin-top: 4px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.q.open-q .qx { -webkit-line-clamp: unset; }
+
+/* review */
+.review { max-width: 900px; }
+.item { margin-bottom: 12px; }
+.crumb { font-size: 12px; color: var(--text-3); }
+.crumb code { font-size: 12px; }
+.item .ctx { font-size: 13px; color: var(--text-2); border-left: 3px solid var(--line); padding-left: 10px; margin: 8px 0 0; }
+.item .body { font-size: 15px; margin: 10px 0; }
+.item .body p { margin: 0; }
+.item .why { font-size: 13px; background: var(--warn-bg); border-radius: 6px; padding: 6px 10px; margin-bottom: 10px; }
+.item textarea { width: 100%; min-height: 38px; resize: vertical; font: inherit; font-size: 13px; padding: 6px 8px; border-radius: 6px; border: 1px solid var(--line); background: var(--bg); color: var(--text); }
+.item .acts2 { display: flex; gap: 8px; margin-top: 8px; align-items: center; }
+.item .acts2 .msg { font-size: 13px; color: var(--bad); }
+.empty { text-align: center; padding: 40px 20px; }
+.empty .big { font-size: 34px; }
+.log li.todo { background: var(--bad-bg); border-radius: 4px; padding: 2px 6px; list-style-position: inside; }
+
+#tip { position: fixed; pointer-events: none; z-index: 20; background: var(--text); color: var(--surface); font-size: 12px; padding: 6px 9px; border-radius: 6px; max-width: 280px; opacity: 0; transition: opacity .08s; }
+#tip b { font-weight: 600; }
+@media (max-width: 900px) { .layout, .lore, .qboard { grid-template-columns: 1fr; } .side, .docnav { position: static; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <h1>The Long Fade</h1><span class="sub">Book One · story dashboard</span>
+    <span class="grow"></span>
+    <span class="tiny" id="stamp"></span>
+    <button class="btn" id="reload" title="Re-read the files">Reload</button>
+  </div>
+  <nav role="tablist" id="tabs"></nav>
+</header>
+<main id="main"></main>
+<div id="tip" role="tooltip"></div>
+
+<script>
+const TABS = [
+  ["overview", "Overview"], ["review", "Review"], ["story", "Story"],
+  ["characters", "Characters"], ["places", "Places"], ["lore", "Lore"],
+];
+const POVS = ["Tob", "Danek", "Senn", "Wendell"];
+const SIDES = ["Stayers", "Mission", "Mars"];
+let D = null;
+let tab = (location.hash.slice(1) || "overview");
+let selChapter = null, selCast = null, sideFilter = "All", docPath = null;
+
+// ---------- helpers
+const $ = (s, el = document) => el.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const fmt = n => n.toLocaleString("en-US");
+const povVar = p => POVS.includes(p) ? `var(--pov-${p.toLowerCase()})` : "var(--text-3)";
+const chLabel = c => c.num ? `Ch ${c.num}` : "Epilogue";
+const chShort = c => c.num ? String(c.num) : "E";
+
+function inline(s) {
+  s = esc(s);
+  s = s.replace(/\*\*\[(draft detail[^\]]*)\]\*\*|\[(draft detail[^\]]*)\]/g, (m, a, b) => `<mark class="draft">${a || b}</mark>`);
+  s = s.replace(/`([^`]+)`/g, "<code>$1</code>");
+  s = s.replace(/~~(.+?)~~/g, "<s>$1</s>");
+  s = s.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+  s = s.replace(/(^|[^\w*])\*([^*\s][^*]*?)\*(?!\w)/g, "$1<em>$2</em>");
+  s = s.replace(/(^|\W)_([^_]+)_(?!\w)/g, "$1<em>$2</em>");
+  return s;
+}
+
+// Small Markdown renderer for the notes' subset: headings, nested lists, rules, paragraphs.
+function md(text) {
+  const lines = text.replace(/\r/g, "").split("\n");
+  let out = "", para = [], stack = [];
+  const flushPara = () => { if (para.length) { out += `<p>${inline(para.join(" "))}</p>`; para = []; } };
+  const closeTo = depth => { while (stack.length > depth) out += `</li></${stack.pop().tag}>`; };
+  for (const line of lines) {
+    const h = line.match(/^(#{1,6})\s+(.*)/);
+    const li = line.match(/^(\s*)([-*]|\d+\.)\s+(.*)/);
+    if (h) { flushPara(); closeTo(0); const l = Math.min(h[1].length, 4); out += `<h${l}>${inline(h[2])}</h${l}>`; }
+    else if (/^\s*---+\s*$/.test(line)) { flushPara(); closeTo(0); out += "<hr>"; }
+    else if (li) {
+      flushPara();
+      const ind = li[1].length, tag = /\d/.test(li[2]) ? "ol" : "ul";
+      while (stack.length && ind < stack[stack.length - 1].ind) out += `</li></${stack.pop().tag}>`;
+      if (!stack.length || ind > stack[stack.length - 1].ind) { out += `<${tag}><li>`; stack.push({ ind, tag }); }
+      else out += "</li><li>";
+      out += inline(li[3]);
+    }
+    else if (!line.trim()) { flushPara(); if (!stack.length) continue; }
+    else if (stack.length && /^\s+/.test(line)) out += " " + inline(line.trim());
+    else { closeTo(0); para.push(line.trim()); }
+  }
+  flushPara(); closeTo(0);
+  return out;
+}
+
+const tip = $("#tip");
+function showTip(e, html) {
+  tip.innerHTML = html; tip.style.opacity = 1;
+  const x = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8);
+  const y = e.clientY + 16 + tip.offsetHeight > innerHeight ? e.clientY - tip.offsetHeight - 10 : e.clientY + 16;
+  tip.style.left = x + "px"; tip.style.top = y + "px";
+}
+const hideTip = () => tip.style.opacity = 0;
+document.addEventListener("mousemove", e => {
+  const t = e.target.closest("[data-tip]");
+  t ? showTip(e, t.dataset.tip) : hideTip();
+});
+
+function heat(n, max) {
+  if (!n) return "";
+  const r = Math.log(n + 1) / Math.log(max + 1);
+  return `var(--heat-${Math.max(1, Math.ceil(r * 5))})`;
+}
+const isDead = f => /\b(killed|dies|died|dead)\b/i.test(f || "");
+const deathChapters = f => isDead(f) ? [...(f.match(/chapters? ([\d–\-, and]+)/i)?.[1].matchAll(/\d+/g) || [])].map(m => +m[0]) : [];
+
+// ---------- data
+async function load() {
+  $("#main").setAttribute("aria-busy", "true");
+  try {
+    const r = await fetch("/api/data");
+    const j = await r.json();
+    if (!r.ok) throw new Error(j.error || r.statusText);
+    D = j;
+    $("#stamp").textContent = "Read " + new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+    render();
+  } catch (e) {
+    $("#main").innerHTML = `<div class="error">Couldn't read the story files: ${esc(e.message)}. Is <code>tools/dashboard.py</code> still running?</div>`;
+  }
+  $("#main").removeAttribute("aria-busy");
+}
+
+function render() {
+  $("#tabs").innerHTML = TABS.map(([id, name]) => {
+    let b = "";
+    if (id === "review") b = `<span class="badge ${D.pending.length ? "hot" : ""}">${D.pending.length}</span>`;
+    return `<button role="tab" aria-selected="${tab === id}" data-tab="${id}">${name}${b}</button>`;
+  }).join("");
+  const view = { overview, review, story, characters, places, lore }[tab] || overview;
+  $("#main").innerHTML = view();
+  if (tab === "lore") { const el = $("#doc"); if (el) el.scrollTop = 0; }
+}
+
+// ---------- shared pieces
+function chapterStrip() {
+  const total = D.chapters.reduce((a, c) => a + c.words, 0);
+  const acts = D.outline.acts.map(a => {
+    const w = a.chapters.reduce((s, id) => s + (D.chapters.find(c => c.id === id)?.words || 0), 0);
+    return `<div style="flex:${w}" title="${esc(a.name + ": " + a.title)}">${esc(a.name)}: ${esc(a.title)}</div>`;
+  }).join("");
+  const counts = POVS.map(p => [p, D.chapters.filter(c => c.pov === p).length]);
+  return `
+    <div class="legend">${counts.map(([p, n]) => `<span><i style="background:${povVar(p)}"></i>${p} · ${n}</span>`).join("")}</div>
+    <div class="acts">${acts}</div>
+    <div class="strip" role="list">${D.chapters.map(c => `
+      <div class="ch ${selChapter === c.id ? "sel" : ""}" role="listitem" style="flex:${c.words}" data-ch="${c.id}"
+        data-tip="<b>${esc(chLabel(c))} · ${esc(c.title)}</b><br>${esc(c.pov)} · ${fmt(c.words)} words · ${c.scenes} scene${c.scenes > 1 ? "s" : ""}">
+        <div class="b" style="background:${povVar(c.pov)}"></div><div class="n">${chShort(c)}</div>
+      </div>`).join("")}
+    </div>
+    <div class="tiny" style="margin-top:6px">Bar width is word count (${fmt(total)} words in all). Click a chapter for its beat and cast.</div>
+    ${chapterDetail()}`;
+}
+
+function chapterDetail() {
+  const c = D.chapters.find(x => x.id === selChapter);
+  if (!c) return "";
+  const i = D.chapters.indexOf(c);
+  const beat = D.outline.beats[c.id];
+  const who = D.cast.filter(p => p.mentions?.[i]).sort((a, b) => b.mentions[i] - a.mentions[i]);
+  const where = D.places.filter(p => p.mentions?.[i]).sort((a, b) => b.mentions[i] - a.mentions[i]);
+  return `<div class="card detail">
+    <h3>${esc(c.heading)}</h3>
+    <div class="meta"><span><span class="dot" style="background:${povVar(c.pov)}"></span>POV: ${esc(c.pov)}</span><span>${fmt(c.words)} words</span><span>${c.scenes} scene${c.scenes > 1 ? "s" : ""}</span><span><code>manuscript/book-one/${c.id}.md</code></span></div>
+    ${beat ? `<p class="small">${inline(beat.beat)}</p>` : ""}
+    <div class="tiny">Named in this chapter</div>
+    <div class="chips">${who.map(p => `<span class="chip">${esc(shortName(p.name))} · ${p.mentions[i]}</span>`).join("") || '<span class="tiny">none</span>'}</div>
+    <div class="chips">${where.map(p => `<span class="chip">📍 ${esc(p.name)} · ${p.mentions[i]}</span>`).join("")}</div>
+  </div>`;
+}
+const shortName = n => n.replace(/^(Sgt\.|Spc\.|Cpl\.|Pvt\.|Capt\.|Analyst|Director)\s+/, "");
+
+// ---------- views
+function overview() {
+  const words = D.chapters.reduce((a, c) => a + c.words, 0);
+  const openQ = D.questions.filter(q => q.status !== "resolved").length;
+  const dead = D.cast.filter(c => isDead(c.fields.fate)).length;
+  const povRows = POVS.map(p => {
+    const cs = D.chapters.filter(c => c.pov === p), w = cs.reduce((a, c) => a + c.words, 0);
+    return { p, n: cs.length, w, avg: cs.length ? Math.round(w / cs.length) : 0 };
+  });
+  const maxW = Math.max(...povRows.map(r => r.w));
+  return `
+    <div class="grid tiles">
+      <div class="card tile"><div class="num">${fmt(words)}</div><div class="lbl">words in the manuscript</div></div>
+      <div class="card tile link" data-go="story"><div class="num">${D.chapters.length}</div><div class="lbl">chapters (24 + epilogue)</div></div>
+      <div class="card tile link" data-go="characters"><div class="num">${D.cast.length}</div><div class="lbl">named characters · ${dead} dead</div></div>
+      <div class="card tile link" data-go="places"><div class="num">${D.places.length}</div><div class="lbl">places</div></div>
+      <div class="card tile link" data-go="review"><div class="num">${D.pending.length}</div><div class="lbl">draft details to review</div></div>
+      <div class="card tile link" data-go="lore"><div class="num">${openQ}</div><div class="lbl">open questions (of ${D.questions.length})</div></div>
+    </div>
+    <h2>The book at a glance</h2>
+    <div class="card">${chapterStrip()}</div>
+    <h2>Point of view</h2>
+    <div class="card"><table class="povs">
+      <tr><th>POV</th><th class="r">Chapters</th><th class="r">Words</th><th class="r">Avg / chapter</th><th>Share of words</th></tr>
+      ${povRows.map(r => `<tr><td><span class="dot" style="background:${povVar(r.p)}"></span>${r.p}</td><td class="r">${r.n}</td><td class="r">${fmt(r.w)}</td><td class="r">${fmt(r.avg)}</td>
+        <td><span class="share" style="width:${Math.round(r.w / maxW * 220)}px;background:${povVar(r.p)}"></span> <span class="tiny">${Math.round(r.w / words * 100)}%</span></td></tr>`).join("")}
+    </table></div>`;
+}
+
+function review() {
+  const items = D.pending.map((p, i) => `
+    <div class="card item" data-i="${i}">
+      <div class="crumb"><code>${esc(p.file)}</code> · line ${p.line} · ${p.section.slice(1).map(esc).join(" › ") || esc(p.section[0] || "")}</div>
+      ${p.parent ? `<div class="ctx">${inline(p.parent.replace(/^[-*]\s+|^\d+\.\s+/, ""))}</div>` : ""}
+      <div class="body">${md(p.clean.replace(/^\s+/, ""))}</div>
+      ${p.reason ? `<div class="why">Why it's pending: ${inline(p.reason)}</div>` : ""}
+      <textarea placeholder="Note (optional; worth adding when you reject: what should it be instead?)" aria-label="Note"></textarea>
+      <div class="acts2">
+        <button class="btn approve" data-act="approve">✓ Approve</button>
+        <button class="btn reject" data-act="reject">✕ Reject</button>
+        <span class="tiny">Approve keeps the line and removes the marker. Reject removes the line and logs it for a manuscript check.</span>
+        <span class="msg"></span>
+      </div>
+    </div>`).join("");
+  const empty = `<div class="card empty"><div class="big">✓</div><h3>Nothing waiting for review</h3>
+    <p class="muted small">A detail shows up here when a line in <code>bible/</code> or <code>planning/</code> carries a <mark class="draft">[draft detail]</mark> marker.<br>
+    Ask Claude to mark anything it invents that way, and it will land in this queue.</p></div>`;
+  const todo = (D.log.match(/^- \[ \] /gm) || []).length;
+  const logHtml = D.log ? md(D.log.replace(/^#.*\n/, "")).replace(/<li>\[ \] /g, '<li class="todo">☐ ').replace(/<li>\[x\] /gi, "<li>☑ ") : '<p class="muted small">No decisions yet. They will be logged in <code>planning/review-log.md</code>.</p>';
+  return `<div class="review">
+    <h2>Pending draft details</h2>
+    ${D.pending.length ? items : empty}
+    <h2>Review log ${todo ? `<span class="badge hot">${todo} to check in the manuscript</span>` : ""}</h2>
+    <div class="card md log small">${logHtml}</div>
+    <p class="tiny">Decisions edit the Markdown files directly. Nothing is committed; check the diff in git.</p>
+  </div>`;
+}
+
+function story() {
+  const arcs = D.arcs.map(a => `
+    <div class="card arc">
+      <h3>${esc(a.name)}<span class="tiny">${esc(a.subtitle)}</span></h3>
+      <div class="stages">${a.stages.map(s => `<div class="stage"><b>${esc(s.label)}</b>${md(s.text)}</div>`).join("")}</div>
+    </div>`).join("");
+  const rows = D.outline.acts.map(act => `
+    <div class="act">${esc(act.name)}: ${esc(act.title)}</div>
+    ${act.chapters.map(id => {
+      const c = D.chapters.find(x => x.id === id) || { id, pov: "", words: 0 };
+      const b = D.outline.beats[id];
+      return `<div class="row"><div class="muted">${c.num || "E"}</div>
+        <div><span class="dot" style="background:${povVar(c.pov)}"></span>${esc(c.pov)}</div>
+        <div><span class="t">${esc(c.title || b.title)}</span><div class="small muted">${inline(b.beat)}</div></div>
+        <div class="w">${c.words ? fmt(c.words) : ""}</div></div>`;
+    }).join("")}`).join("");
+  return `
+    <h2>Structure</h2><div class="card">${chapterStrip()}</div>
+    <h2>Arcs</h2>${arcs}
+    <h2>Chapter beats <span class="tiny">from planning/book-one-outline.md; titles from the manuscript</span></h2>
+    <div class="card beats">${rows}</div>`;
+}
+
+function characters() {
+  const list = D.cast.filter(c => sideFilter === "All" || c.fields.side === sideFilter);
+  const max = Math.max(1, ...D.cast.flatMap(c => c.mentions || [0]));
+  const head = `<tr><th></th>${D.chapters.map(c => `<th class="pov" data-tip="<b>${esc(chLabel(c))} · ${esc(c.title)}</b><br>${esc(c.pov)}"><div style="background:${povVar(c.pov)}"></div>${chShort(c)}</th>`).join("")}<th></th></tr>`;
+  const body = SIDES.filter(s => sideFilter === "All" || s === sideFilter).map(side => {
+    const rows = list.filter(c => c.fields.side === side).map(c => {
+      const deaths = deathChapters(c.fields.fate);
+      const m = c.mentions || [];
+      const n = m.filter(Boolean).length;
+      const cells = D.chapters.map((ch, i) => {
+        const v = m[i] || 0, f = deaths.includes(ch.num);
+        return `<td class="c ${f ? "fate" : ""}" style="${v ? `background:${heat(v, max)}` : ""}" data-tip="<b>${esc(shortName(c.name))}</b> · ${esc(chLabel(ch))}<br>${v} mention${v === 1 ? "" : "s"}${f ? "<br>✝ dies here" : ""}"></td>`;
+      }).join("");
+      return `<tr><td class="name" data-cast="${esc(c.name)}">${c.fields.pov ? `<span class="dot" style="background:${povVar(shortName(c.name).split(" ")[0].replace(/^Tobiah$/, "Tob").replace(/^Aurel$/, "Danek").replace(/^Halvard$/, "Senn"))}"></span>` : ""}${esc(shortName(c.name))}${isDead(c.fields.fate) ? " ✝" : ""}${c.pending ? '<span class="pending-tag">pending</span>' : ""}</td>${cells}<td class="tot">${n} ch</td></tr>`;
+    }).join("");
+    return `<tr class="group"><td colspan="${D.chapters.length + 2}">${side}</td></tr>${rows}`;
+  }).join("");
+  const sel = D.cast.find(c => c.name === selCast) || list[0];
+  return `
+    <h2>Who appears where</h2>
+    <div class="chips" style="margin-bottom:12px">${["All", ...SIDES].map(s => `<button class="chip" data-side="${s}" aria-pressed="${sideFilter === s}">${s}${s === "All" ? "" : " · " + D.cast.filter(c => c.fields.side === s).length}</button>`).join("")}</div>
+    <div class="layout">
+      <div class="card matrix">
+        <table>${head}${body}</table>
+        <div class="scale" style="margin-top:12px">Mentions per chapter: fewer
+          ${[1, 2, 3, 4, 5].map(k => `<i style="background:var(--heat-${k})"></i>`).join("")} more · ✝ death · column tint is the chapter's POV</div>
+        <div class="tiny" style="margin-top:4px">Counts the <b>Search</b> words in planning/book-one-cast.md, so pronouns and nicknames not listed there aren't counted.</div>
+      </div>
+      <div class="side">${sel ? castCard(sel) : ""}</div>
+    </div>`;
+}
+
+function castCard(c) {
+  const f = c.fields, first = (c.mentions || []).findIndex(Boolean);
+  const total = (c.mentions || []).reduce((a, b) => a + b, 0);
+  const row = (k, v) => v ? `<div class="field"><span>${k}</span><span>${inline(v)}</span></div>` : "";
+  return `<div class="card">
+    <h3>${esc(c.name)}${c.pending ? '<span class="pending-tag">pending</span>' : ""}</h3>
+    <div class="small muted" style="margin-bottom:8px">${inline(f.role || "")}</div>
+    ${row("Side", f.side)}${row("POV", f.pov ? "Yes" : "")}${row("Home", f.home)}${row("Fate", (isDead(f.fate) ? "✝ " : "") + (f.fate || ""))}
+    ${row("First", first >= 0 ? chLabel(D.chapters[first]) + ": " + D.chapters[first].title : "")}
+    ${row("Mentions", total ? fmt(total) : "")}
+    ${c.description ? `<p class="small">${inline(c.description)}</p>` : ""}
+    <div class="tiny">Edit in <code>planning/book-one-cast.md</code></div>
+  </div>`;
+}
+
+function places() {
+  const earth = D.places.filter(p => p.fields.world === "Earth" && p.fields.coords);
+  const pts = earth.map(p => { const [lat, lon] = p.fields.coords.split(",").map(Number); return { p, lat, lon }; });
+  const W = 900, H = 460, pad = 60;
+  const lats = pts.map(x => x.lat), lons = pts.map(x => x.lon);
+  const midLat = (Math.min(...lats) + Math.max(...lats)) / 2, k = Math.cos(midLat * Math.PI / 180);
+  const spanX = (Math.max(...lons) - Math.min(...lons)) * k, spanY = Math.max(...lats) - Math.min(...lats);
+  const s = Math.min((W - 2 * pad) / spanX, (H - 2 * pad) / spanY);
+  const ox = (W - spanX * s) / 2, oy = (H - spanY * s) / 2;
+  const X = lon => ox + (lon - Math.min(...lons)) * k * s, Y = lat => H - oy - (lat - Math.min(...lats)) * s;
+  const kmPerDeg = 111.32, barKm = 20, barPx = barKm / kmPerDeg * s;
+  const shape = (kind, x, y) => kind === "Camp" ? `<rect x="${x - 6}" y="${y - 6}" width="12" height="12" rx="2"/>`
+    : kind === "Ruin" ? `<path d="M${x - 6} ${y - 6}l12 12M${x + 6} ${y - 6}l-12 12" stroke-width="2.5"/>`
+    : kind === "Landmark" ? `<path d="M${x} ${y - 8}l7 12h-14z"/>` : `<circle cx="${x}" cy="${y}" r="6"/>`;
+  const marks = pts.map(({ p, lat, lon }) => {
+    const x = X(lon), y = Y(lat), m = (p.mentions || []).reduce((a, b) => a + b, 0);
+    const col = p.fields.kind === "Camp" ? "var(--pov-danek)" : p.fields.kind === "Ruin" ? "var(--text-3)" : "var(--accent)";
+    const right = x < W - 140;
+    return `<g class="pt" data-tip="<b>${esc(p.name)}</b>${p.fields["old name"] && p.fields["old name"] !== p.name ? ` ← ${esc(p.fields["old name"])}` : ""}<br>${esc(p.fields.kind)}${m ? ` · ${m} mentions` : " · not named in the manuscript"}${p.pending ? "<br>Position pending review" : ""}">
+      ${p.pending ? `<circle cx="${x}" cy="${y}" r="13" fill="none" stroke="var(--text-2)" stroke-dasharray="3 3"/>` : ""}
+      <g fill="${col}" stroke="${col}">${shape(p.fields.kind, x, y)}</g>
+      <text x="${right ? x + 12 : x - 12}" y="${y + 4}" text-anchor="${right ? "start" : "end"}">${esc(p.name)}</text>
+      ${p.fields["old name"] && p.fields["old name"] !== p.name ? `<text class="old" x="${right ? x + 12 : x - 12}" y="${y + 17}" text-anchor="${right ? "start" : "end"}">${esc(p.fields["old name"])}</text>` : ""}
+    </g>`;
+  }).join("");
+  const kestrel = pts.find(x => x.p.name === "Site Kestrel"), prin = pts.find(x => x.p.name === "Prinston");
+  const link = kestrel && prin ? `<line x1="${X(prin.lon)}" y1="${Y(prin.lat)}" x2="${X(kestrel.lon)}" y2="${Y(kestrel.lat)}" stroke="var(--text-3)" stroke-dasharray="2 4"/>` : "";
+  const cardFor = p => {
+    const m = p.mentions || [], max = Math.max(1, ...D.places.flatMap(x => x.mentions || [0]));
+    return `<div class="card"><h3>${esc(p.name)}${p.pending ? '<span class="pending-tag">pending</span>' : ""}</h3>
+      <div class="tiny">${esc(p.fields.kind || "")}${p.fields.within ? " · in " + esc(p.fields.within) : ""}${p.fields["old name"] ? " · from " + esc(p.fields["old name"]) : ""}</div>
+      <p class="small">${inline(p.description)}</p>
+      ${p.mentions ? `<div class="strip-mini">${m.map((v, i) => `<i style="${v ? `background:${heat(v, max)}` : ""}" data-tip="${esc(chLabel(D.chapters[i]))}: ${v} mention${v === 1 ? "" : "s"}"></i>`).join("")}</div>
+        <div class="tiny" style="margin-top:3px">Named in ${m.filter(Boolean).length} of ${m.length} chapters</div>` : ""}
+    </div>`;
+  };
+  const group = (title, list) => list.length ? `<h2>${title}</h2><div class="grid places-grid">${list.map(cardFor).join("")}</div>` : "";
+  return `
+    <h2>The Stayer country <span class="tiny">old Massachusetts; positions from the old towns' coordinates</span></h2>
+    <div class="card map"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Map of Book One places on Earth">
+      ${link}${marks}
+      <g transform="translate(${W - pad - barPx},${H - 24})"><line x2="${barPx}" stroke="var(--text-2)" stroke-width="2"/><text x="${barPx / 2}" y="-6" text-anchor="middle" class="old">${barKm} km</text></g>
+      <text x="${W - 24}" y="30" text-anchor="end" class="old">N ↑</text>
+    </svg>
+    <div class="legend" style="margin-top:10px"><span><i style="background:var(--accent);border-radius:50%"></i>Settlement</span><span>▲ Landmark</span><span><i style="background:var(--pov-danek)"></i>Mission camp</span><span>✕ Drowned ruin</span><span>◌ dashed ring: position pending review</span></div></div>
+    ${group("Earth", D.places.filter(p => p.fields.world === "Earth"))}
+    ${group("Mars", D.places.filter(p => p.fields.world === "Mars"))}
+    <p class="tiny">Edit in <code>planning/book-one-places.md</code>.</p>`;
+}
+
+function lore() {
+  const docs = D.docs;
+  if (!docPath || !docs.find(d => d.path === docPath)) docPath = "questions";
+  const nav = ["bible", "planning"].map(g => `<div class="grp">${g}</div>` + docs.filter(d => d.path.startsWith(g + "/")).map(d =>
+    `<button data-doc="${esc(d.path)}" aria-current="${docPath === d.path}">${esc(d.title.replace(/^Book One:\s*/, ""))}${/\[draft detail/.test(d.text) ? " •" : ""}</button>`).join("")).join("");
+  let body;
+  if (docPath === "questions") {
+    const col = (st, label, icon) => {
+      const qs = D.questions.filter(q => q.status === st);
+      return `<div class="qcol"><h3>${icon} ${label} · ${qs.length}</h3>${qs.map(q => `<div class="card q ${st === "open" ? "open-q" : ""}"><div class="qt">#${q.num} ${inline(q.title)}</div><div class="qx">${inline(q.text)}</div></div>`).join("")}</div>`;
+    };
+    body = `<div class="md"><h1>Open questions</h1><p class="small muted">From <code>bible/06-open-questions.md</code>. "Partly" means the note says partly or mostly resolved.</p></div>
+      <div class="grid qboard">${col("open", "Open", "○")}${col("partly", "Partly settled", "◐")}${col("resolved", "Resolved", "✓")}</div>`;
+  } else {
+    const d = docs.find(x => x.path === docPath);
+    body = `<div class="tiny" style="margin-bottom:8px"><code>${esc(d.path)}</code></div><div class="card md" id="doc">${md(d.text)}</div>`;
+  }
+  return `<div class="lore" style="margin-top:20px">
+    <div class="docnav"><button data-doc="questions" aria-current="${docPath === "questions"}">Open questions board</button>${nav}</div>
+    <div>${body}</div></div>`;
+}
+
+// ---------- events
+document.addEventListener("click", async e => {
+  const t = e.target.closest("[data-tab],[data-go],[data-ch],[data-cast],[data-side],[data-doc],[data-act],#reload");
+  if (!t) return;
+  if (t.id === "reload") return load();
+  if (t.dataset.tab || t.dataset.go) { tab = t.dataset.tab || t.dataset.go; location.hash = tab; render(); scrollTo(0, 0); return; }
+  if (t.dataset.ch) { selChapter = selChapter === t.dataset.ch ? null : t.dataset.ch; return render(); }
+  if (t.dataset.cast) { selCast = t.dataset.cast; return render(); }
+  if (t.dataset.side) { sideFilter = t.dataset.side; return render(); }
+  if (t.dataset.doc) { docPath = t.dataset.doc; render(); scrollTo(0, 0); return; }
+  if (t.dataset.act) {
+    const card = t.closest(".item"), p = D.pending[+card.dataset.i];
+    card.querySelectorAll("button").forEach(b => b.disabled = true);
+    const r = await fetch("/api/decide", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ action: t.dataset.act, file: p.file, line: p.line, text: p.text, note: $("textarea", card).value }),
+    });
+    if (r.ok) return load();
+    const j = await r.json().catch(() => ({}));
+    $(".msg", card).textContent = j.error || "Couldn't save that.";
+    card.querySelectorAll("button").forEach(b => b.disabled = false);
+  }
+});
+addEventListener("hashchange", () => { const h = location.hash.slice(1); if (h && h !== tab && D) { tab = h; render(); } });
+// Re-read the files when you come back to the tab, unless a note is half-written.
+addEventListener("focus", () => { if (D && ![...document.querySelectorAll(".item textarea")].some(t => t.value.trim())) load(); });
+load();
+</script>
+</body>
+</html>
