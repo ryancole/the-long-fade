@@ -344,7 +344,7 @@ def log_decision(action, file, text, note):
         entry = f"- [ ] **Rejected** in `{file}`: {text}"
     if note:
         entry += f"\n  - Note: {note}"
-    body = body.rstrip("\n") + "\n" + entry + "\n"
+    body = body.rstrip("\n") + ("\n\n" if body.rstrip("\n").endswith(f"## {today}") else "\n") + entry + "\n"
     log.write_text(body, encoding="utf-8")
 
 

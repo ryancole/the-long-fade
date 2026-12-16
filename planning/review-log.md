@@ -5,4 +5,5 @@ Rejected lines were removed from their file; check the manuscript for anything t
 then mark the entry done by changing `[ ]` to `[x]`.
 
 ## 2026-12-16
+
 - **Approved** in `planning/book-one-places.md`: **Coords:** 42.457, -71.732
