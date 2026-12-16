@@ -26,7 +26,7 @@
 
 ## Raised by the Setting
 
-18. **Where Book One's Stayers live:** Mostly resolved: the northeastern part of what used to be the United States, near the Atlantic coast (see `planning/book-one.md`). Old place names survive in worn-down form. Still open: the exact state, and which present-day names come from which old ones.
+18. **Where Book One's Stayers live:** Mostly resolved: Massachusetts, in the hill country inland from the Atlantic coast, around the old Worcester and Merrimack Valley area (see `planning/book-one.md`). Old place names survive in worn-down form. Still open: which present-day names come from which old ones.
 19. **Stayers elsewhere:** Mostly resolved: the Commonweal knows of some semi-local Stayer groups beyond its own villages. It assumes there are more farther away but has no practical way to reach them. Still open: who the known neighbors are, and whether later books visit groups farther off.
 
 ## Parked Ideas (Not Core Lore)
