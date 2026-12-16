@@ -14,6 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "manuscript" / "book-one"
 OUT = ROOT / "exports" / "the-long-fade-book-one-draft.epub"
+COVER = ROOT / "exports" / "cover-ebook.jpg"  # made by tools/build_cover.py; skipped if missing
 TITLE = "The Long Fade: Book One (Draft)"
 # Stable id so readers treat a rebuild as the same book.
 BOOK_ID = "urn:uuid:18be3774-0521-4880-98c1-dc343fca702a"
@@ -24,6 +25,8 @@ p{text-indent:1.5em;margin:0}
 p.pov{text-indent:0;text-align:center;font-style:italic;margin-bottom:2em}
 p.break{text-indent:0;text-align:center;margin:1em 0}
 .title{text-align:center;margin-top:30%}
+body.cover{margin:0;padding:0;text-align:center}
+body.cover img{height:100%;max-width:100%}
 """
 
 HEAD = ('<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE html>\n'
@@ -67,17 +70,25 @@ def main():
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     month = datetime.date.today().strftime("%B %Y")
 
+    cover = COVER.exists()
     opf = ['<?xml version="1.0" encoding="utf-8"?>\n'
            '<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="bookid" xml:lang="en">\n'
            '<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">\n'
            f'<dc:identifier id="bookid">{BOOK_ID}</dc:identifier>\n'
            f"<dc:title>{html.escape(TITLE)}</dc:title>\n<dc:language>en</dc:language>\n"
-           f'<meta property="dcterms:modified">{now}</meta>\n</metadata>\n<manifest>\n'
+           f'<meta property="dcterms:modified">{now}</meta>\n'
+           + ('<meta name="cover" content="cover-image"/>\n' if cover else "")  # EPUB 2 readers, Kindle
+           + '</metadata>\n<manifest>\n'
            '<item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>\n'
            '<item id="css" href="style.css" media-type="text/css"/>\n'
            '<item id="title" href="title.xhtml" media-type="application/xhtml+xml"/>\n']
+    if cover:
+        opf += ['<item id="cover-image" href="cover.jpg" media-type="image/jpeg" properties="cover-image"/>\n',
+                '<item id="cover" href="cover.xhtml" media-type="application/xhtml+xml"/>\n']
     opf += [f'<item id="{c}" href="{c}.xhtml" media-type="application/xhtml+xml"/>\n' for c in ids]
-    opf.append('</manifest>\n<spine>\n<itemref idref="title"/>\n<itemref idref="nav"/>\n')
+    opf.append('</manifest>\n<spine>\n'
+               + ('<itemref idref="cover" linear="yes"/>\n' if cover else "")
+               + '<itemref idref="title"/>\n<itemref idref="nav"/>\n')
     opf += [f'<itemref idref="{c}"/>\n' for c in ids]
     opf.append("</spine>\n</package>\n")
 
@@ -104,9 +115,16 @@ def main():
         z.writestr("OEBPS/nav.xhtml", nav, compress_type=d)
         z.writestr("OEBPS/style.css", CSS, compress_type=d)
         z.writestr("OEBPS/title.xhtml", title_page, compress_type=d)
+        if cover:
+            z.write(COVER, "OEBPS/cover.jpg", compress_type=zipfile.ZIP_STORED)
+            z.writestr("OEBPS/cover.xhtml", HEAD + '<head><title>Cover</title>'
+                       '<link rel="stylesheet" type="text/css" href="style.css"/></head>\n'
+                       '<body class="cover"><section epub:type="cover">'
+                       '<img src="cover.jpg" alt="The Long Fade: Book One"/></section></body></html>',
+                       compress_type=d)
         for c, (_, doc) in zip(ids, chapters):
             z.writestr(f"OEBPS/{c}.xhtml", doc, compress_type=d)
-    print(f"Wrote {OUT} ({len(chapters)} chapters)")
+    print(f"Wrote {OUT} ({len(chapters)} chapters{', with cover' if cover else ', no cover'})")
 
 
 if __name__ == "__main__":

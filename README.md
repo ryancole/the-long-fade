@@ -13,8 +13,9 @@ Status: Book One planned, with a draft chapter outline. Drafting has started. Th
 - `planning/book-one.md`: Book One decisions (kept separate from world lore)
 - `planning/book-one-outline.md`: Book One chapter outline (draft)
 - `manuscript/book-one/`: chapter drafts, one file per chapter (`ch01.md`, `ch02.md`, ...). Each starts with `# Chapter N: Title` and a `POV: Name` line.
-- `tools/build_epub.py`: builds the draft EPUB into `exports/`
-- `tools/build_audiobook.py`: builds a chaptered `.m4b` audiobook into `exports/` with Azure AI Speech (copy `.env.example` to `.env`, which git ignores, and fill in your key and region; needs ffmpeg)
+- `tools/build_cover.py`: renders the cover art (`exports/cover-ebook.jpg`, `exports/cover-audiobook.jpg`) with headless Edge and ffmpeg; run it before the other builds
+- `tools/build_epub.py`: builds the draft EPUB into `exports/` (with the cover, if present)
+- `tools/build_audiobook.py`: builds a chaptered `.m4b` audiobook into `exports/` with Azure AI Speech (copy `.env.example` to `.env`, which git ignores, and fill in your key and region; needs ffmpeg). It embeds the cover by default; `--set-cover` swaps the cover into an existing `.m4b` without re-synthesizing)
 
 ## Conventions
 

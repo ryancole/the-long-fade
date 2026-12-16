@@ -14,6 +14,7 @@ Usage:
     python tools/build_audiobook.py --sample           # short sample MP3 of the current voice
     python tools/build_audiobook.py                    # full book -> .m4b
     python tools/build_audiobook.py --voice NAME --cover cover.jpg --author "Name"
+    python tools/build_audiobook.py --set-cover        # add the cover to the existing .m4b, no Azure calls
 
 Synthesized audio is cached in exports/audiobook-cache/ by content hash, so a
 rerun after an interruption or a small manuscript edit only pays for what changed.
@@ -22,6 +23,7 @@ Needs ffmpeg and ffprobe on PATH.
 import argparse
 import concurrent.futures
 import hashlib
+import http.client
 import json
 import os
 import re
@@ -39,13 +41,14 @@ from build_epub import ROOT, SRC, TITLE  # noqa: E402
 
 OUT = ROOT / "exports" / "the-long-fade-book-one-draft.m4b"
 CACHE = ROOT / "exports" / "audiobook-cache"
+COVER = ROOT / "exports" / "cover-audiobook.jpg"  # made by tools/build_cover.py
 DEFAULT_VOICE = "en-US-AndrewMultilingualNeural"
 AUDIO_FORMAT = "audio-24khz-96kbitrate-mono-mp3"
 MAX_CHARS = 4000          # text per request; keeps each request well under Azure's 10-minute audio cap
 SCENE_BREAK_MS = 2000
 CHAPTER_TITLE_PAUSE_MS = 1500
 CHAPTER_END_PAUSE_MS = 2500
-WORKERS = 4
+WORKERS = 3
 
 
 def load_dotenv(path=ROOT / ".env"):
@@ -157,11 +160,12 @@ def request(url, key, data=None, headers=None, tries=6):
                 continue
             body = e.read().decode("utf-8", "replace")[:500]
             sys.exit(f"Azure returned HTTP {e.code}: {body or e.reason}")
-        except urllib.error.URLError as e:
+        except (urllib.error.URLError, http.client.HTTPException, OSError) as e:
+            # dropped connections, resets mid-download and timeouts: retry with backoff
             if attempt < tries - 1:
                 time.sleep(min(60, 2 ** attempt * 3))
                 continue
-            sys.exit(f"Could not reach Azure: {e.reason}")
+            sys.exit(f"Could not reach Azure: {getattr(e, 'reason', e)}")
 
 
 def synthesize(doc, key, region):
@@ -228,6 +232,20 @@ def assemble(chapter_files, titles, out, cover=None, author=None):
     return t
 
 
+def set_cover(m4b, cover):
+    if not m4b.exists():
+        sys.exit(f"No audiobook at {m4b}; build it first.")
+    if not cover or not cover.exists():
+        sys.exit("No cover image; run tools/build_cover.py or pass --cover.")
+    tmp = m4b.with_suffix(".tmp.m4b")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(m4b), "-i", str(cover),
+                    "-map", "0:a", "-map", "1:v", "-map_metadata", "0", "-map_chapters", "0",
+                    "-c", "copy", "-disposition:v:0", "attached_pic", "-movflags", "+faststart", str(tmp)],
+                   check=True)
+    tmp.replace(m4b)
+    print(f"Set cover of {m4b} to {cover}")
+
+
 # ---------- main ----------
 
 def main():
@@ -236,9 +254,18 @@ def main():
     ap.add_argument("--dry-run", action="store_true", help="count chunks and characters; no Azure calls")
     ap.add_argument("--list-voices", nargs="?", const="en-", metavar="LOCALE", help="list voices (default: en-)")
     ap.add_argument("--sample", action="store_true", help="synthesize a short sample of the current voice")
-    ap.add_argument("--cover", type=Path, help="JPEG or PNG cover image")
+    ap.add_argument("--sample-chapter", type=int, default=1, help="chapter to sample (25 = epilogue)")
+    ap.add_argument("--sample-start", help="start the sample at the paragraph containing this text")
+    ap.add_argument("--sample-paras", type=int, default=4, help="paragraphs in the sample")
+    ap.add_argument("--cover", type=Path, default=COVER if COVER.exists() else None,
+                    help="JPEG or PNG cover image (default: exports/cover-audiobook.jpg if present)")
     ap.add_argument("--author", help="author name for the audiobook metadata")
+    ap.add_argument("--set-cover", action="store_true",
+                    help="replace the cover art in the existing .m4b without rebuilding the audio")
     args = ap.parse_args()
+
+    if args.set_cover:
+        return set_cover(OUT, args.cover)
 
     if args.list_voices:
         return list_voices(args.list_voices)
@@ -256,12 +283,25 @@ def main():
     CACHE.mkdir(parents=True, exist_ok=True)
 
     if args.sample:
-        title, items = book[0]
-        text_items = [i for i in items if i[0] == "p"][:4]
-        doc = ssml(chunk_chapter(title, text_items)[0], args.voice)
-        path, _ = synthesize(doc, key, region)
-        sample = ROOT / "exports" / f"voice-sample-{args.voice}.mp3"
-        sample.write_bytes(path.read_bytes())
+        title, items = book[args.sample_chapter - 1]
+        start = 0
+        if args.sample_start:
+            hits = [i for i, (k, v) in enumerate(items) if k == "p" and args.sample_start in v]
+            if not hits:
+                sys.exit(f"No paragraph in chapter {args.sample_chapter} contains {args.sample_start!r}")
+            start = hits[0]
+        picked, paras = [], 0
+        for item in items[start:]:
+            if paras == args.sample_paras:
+                break
+            picked.append(item)
+            paras += item[0] == "p"
+        docs = [ssml(c, args.voice) for c in chunk_chapter(title, picked)]
+        parts = [synthesize(d, key, region)[0] for d in docs]
+        safe = re.sub(r"[^\w.-]+", "_", args.voice)  # HD voice names contain ':', not allowed on Windows
+        suffix = "" if args.sample_chapter == 1 and not args.sample_start else f"-ch{args.sample_chapter:02d}"
+        sample = ROOT / "exports" / f"voice-sample-{safe}{suffix}.mp3"
+        sample.write_bytes(b"".join(p.read_bytes() for p in parts))  # MP3 frames concatenate cleanly
         print(f"Wrote {sample}")
         return
 
