@@ -13,6 +13,8 @@ Status: Book One planned, with a draft chapter outline. Drafting has started. Th
 - `planning/book-one.md`: Book One decisions (kept separate from world lore)
 - `planning/book-one-outline.md`: Book One chapter outline (draft)
 - `manuscript/book-one/`: chapter drafts, one file per chapter (`ch01.md`, `ch02.md`, ...). Each starts with `# Chapter N: Title` and a `POV: Name` line.
+- `tools/build_epub.py`: builds the draft EPUB into `exports/`
+- `tools/build_audiobook.py`: builds a chaptered `.m4b` audiobook into `exports/` with Azure AI Speech (copy `.env.example` to `.env`, which git ignores, and fill in your key and region; needs ffmpeg)
 
 ## Conventions
 
