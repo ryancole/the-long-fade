@@ -1,8 +1,8 @@
 # Book One: Continuity Sheet
 
-The working reference for drafting. Where this sheet adds a detail that isn't in the bible or the plan, it's marked **[draft detail]**: provisional, for the author to approve.
+The working reference for drafting. Every detail here is approved; world-level facts also live in `bible/03-world.md`.
 
-Read with: `bible/` (world lore), `planning/book-one.md` (decisions and arcs), `planning/book-one-outline.md` (chapter beats), and `manuscript/book-one/ch01.md` (voice reference).
+Read with: `bible/` (world lore, including `03-world.md`), `planning/book-one.md` (decisions and arcs), `planning/book-one-outline.md` (chapter beats), and `manuscript/book-one/ch01.md` (voice reference).
 
 ---
 
@@ -30,22 +30,22 @@ Read with: `bible/` (world lore), `planning/book-one.md` (decisions and arcs), `
 ## Timeline and Setting
 
 - **Present:** more than 200 years after the Lift. No one alive on Mars remembers Earth.
-- **The Stayers' folk memory:** the Lift was when "the sky people took everyone they wanted and left," and the sky people went to **the red star**, Mars as seen in the night sky. **[draft detail]** This matters in chapter 11: the engravings show people coming *from* the red star, the reverse of the story Tob grew up with.
-- **Mission length on Earth:** about five to six weeks from landing to departure. **[draft detail]**
-- **Earth–Mars communication:** light delay of roughly 4–24 minutes each way. No live conversation. Orders go as encrypted packets through a relay satellite the mission places in orbit. Senn's chapters reflect the lag: he sends orders and waits. **[draft detail]**
+- **The Stayers' folk memory:** the Lift was when "the sky people took everyone they wanted and left," and the sky people went to **the red star**, Mars as seen in the night sky. This matters in chapter 11: the engravings show people coming *from* the red star, the reverse of the story Tob grew up with.
+- **Mission length on Earth:** about five to six weeks from landing to departure.
+- **Earth–Mars communication:** light delay of roughly 3–22 minutes each way. No live conversation. Orders go as encrypted packets through a relay satellite the mission places in orbit. Senn's chapters reflect the lag: he sends orders and waits.
 
 ## Earth, Physically
 
 - **Region:** Massachusetts, in what used to be the United States: the hill country inland from the Atlantic, around the old Worcester and Merrimack Valley area. About 200 km across. It sits on the coastline matched to the fragment's map (chapter 3). The manuscript doesn't name the state, continent or country, and doesn't need to.
-- **The coast:** the old coastal cities, Boston among them, are partly drowned after two centuries of broken climate, and the Stayers live inland. **[draft detail]**
+- **The coast:** the old coastal cities, Boston among them, are partly drowned after two centuries of broken climate, and the Stayers live inland.
 - **Place names:** old names survive in worn-down form. Every settlement name comes from an old one unless there's a specific reason to make one up:
   - **Prinston** ← Princeton, a hill town under Wachusett Mountain
   - **Hollin's Ford** ← Holden, about 15 km south; "Ford" was added later for the river crossing
   - **Starling Cross** ← Sterling, east of Prinston; "Starling" is folk etymology
   - **Tolley** ← Tully, a village in the old Athol and Orange area to the north
   - **Made up, with reason:** Site Kestrel (Concordat code name). The Fingers, the long wall, the hollow and the market road are local names for landmarks, not inherited place names.
-  - **The Shoulder:** the shoulder of Wachusett Mountain. **[draft detail]**
-- **More drift examples:** Worcester → "Wooster," Gloucester → "Gloster," Haverhill → "Havrill," Marlborough → "Marlbur." **[draft detail]**
+  - **The Shoulder:** the shoulder of Wachusett Mountain.
+- **More drift examples:** Worcester → "Wooster," Gloucester → "Gloster," Haverhill → "Havrill," Marlborough → "Marlbur."
 - **Other Stayers:** the Commonweal knows of some semi-local groups beyond its own villages. It assumes there are more farther off but has no practical way to reach them.
 - **Prinston:** a small farming town in a valley among ruins older than the Lift. Its landmarks:
   - the broken arch over the market road
@@ -53,25 +53,25 @@ Read with: `bible/` (world lore), `planning/book-one.md` (decisions and arcs), `
   - the long wall along the creek
   - fields of rye, potatoes and kale, long glass houses, and tall grass to the hills on every side
 - **The Commonweal:** a republic of the region's villages. The assembly meets at **Hollin's Ford**, about half a day's walk away, where the healer is. **Brannoch** speaks for Prinston.
-- **Air:** breathable but poor in oxygen. The Stayers are used to it. Mars-born soldiers tire fast, and carry small oxygen packs and masks for exertion. **[draft detail]**
-- **Gravity:** Earth's gravity is about 2.6 times Mars's. Mars-born soldiers trained for months in centrifuges and wear light powered **assist frames** (exo-rigs) on their legs and spine on Earth. Even so, they ache, their hearts strain, and falls are dangerous. This is one way Earth costs lives. **[draft detail]**
+- **Air:** breathable but poor in oxygen. The Stayers are used to it. Mars-born soldiers tire fast, and carry small oxygen packs and masks for exertion.
+- **Gravity:** Earth's gravity is about 2.6 times Mars's. Mars-born soldiers trained for months in centrifuges and wear light powered **assist frames** (exo-rigs) on their legs and spine on Earth. Even so, they ache, their hearts strain, and falls are dangerous. This is one way Earth costs lives.
 - **Weather:** broken. Violent storms, sudden floods, heavy heat, then cold.
 - **The watchers:** the Stayers' name for the Concordat drones, seen for years and increasingly often lately.
 
 ## The Mission
 
-- **Ship:** the Concordat transport *Meridian* stays in orbit. A heavy lander, the **dropship**, brings the platoon down and becomes the core of the camp. It holds Lasker's systems bay and lab equipment. **[draft detail]**
-- **Camp:** **Site Kestrel**, a fortified camp on a ridge about twelve kilometers from Prinston, built around the dropship among older ruins. **[draft detail]**
+- **Ship:** the Concordat transport *Meridian* stays in orbit. A heavy lander, the **dropship**, brings the platoon down and becomes the core of the camp. It holds Lasker's systems bay and lab equipment.
+- **Camp:** **Site Kestrel**, a fortified camp on a ridge about twelve kilometers from Prinston, built around the dropship among older ruins.
 - **Cover story:** data recovery, retrieving pre-Lift scientific archives for Mars's ecology.
 - **Command:**
   - Director Halvard Senn on Mars, through delayed packets.
   - Under him on site, Capt. Severin Adeyemi: measured and political, and wants Senn's favor.
   - Analyst Noor Seline: quiet, always taking notes, secretly reports to Senn on her own encrypted burst channel.
-- **Platoon:** about 30 soldiers in three squads. **[draft detail]**
+- **Platoon:** about 30 soldiers in three squads.
   - First Squad: Sgt. Rhee Pell.
   - Second Squad: **Danek's**.
   - Third Squad: Sgt. Imani Oyama.
-- **Danek's squad (Second Squad)**, nine including Danek. **[draft detail: names]**
+- **Danek's squad (Second Squad)**, nine including Danek.
   - Sgt. Aurel Danek: squad leader, Mars-born, in his 40s.
   - Cpl. Hollis Grane: steady veteran, Danek's practical second. **Killed in chapter 17.**
   - Spc. Teo Lasker: tech and pilot, runs the dropship systems bay. Goes with Danek.
@@ -84,28 +84,28 @@ Read with: `bible/` (world lore), `planning/book-one.md` (decisions and arcs), `
 ## The Black Box
 
 - **Size and feel:** longer than a forearm, rounded corners, heavier than a stone twice its size. Dark, with a sheen like wet slate, and ice-cold to the touch. No visible seam, lid or rust.
-- **Engravings:** every surface is covered in rows of unknown script and pictures. Tob makes charcoal rubbings and copies them by hand from chapter 4 on, and keeps them after the box is gone. **[draft detail]**
-- **Key images** **[draft detail]**:
+- **Engravings:** every surface is covered in rows of unknown script and pictures. Tob makes charcoal rubbings and copies them by hand from chapter 4 on, and keeps them after the box is gone.
+- **Key images**:
   - **Top:** a small circle and a larger circle, with a curving arrow from the small one to the large (Mars to Earth).
   - **A diagram of the sun with its worlds in order.** The fourth world is marked and connected by the arrow to the third. Tob eventually counts the order and realizes the marked world is the red star.
   - **Figures:** crowds of people, ships, and figures arriving.
   - **One end:** a single large circle cut deep and densely crosshatched. It is a detailed relief map of **Mars's surface**: a towering volcano, a vast canyon gash across the middle, ice at the poles. Tob sees only a strange round "map." Danek, who is Mars-born, recognizes the geography instantly in chapter 15. **That is the moment he understands.**
-- **Opening it (chapter 19):** Lasker's imaging in the dropship's systems bay finds a hidden join invisible to the eye. The shell opens. Inside is a dense core, smaller than two fists, which the lab equipment can read. Lasker reseals the shell so it looks intact. The core goes into a sealed equipment housing in the ship's systems that only Lasker services. **[draft detail]**
+- **Opening it (chapter 19):** Lasker's imaging in the dropship's systems bay finds a hidden join invisible to the eye. The shell opens. Inside is a dense core, smaller than two fists, which the lab equipment can read. Lasker reseals the shell so it looks intact. The core goes into a sealed equipment housing in the ship's systems that only Lasker services.
 
 ## The Fragment (Chapter 3)
 
 - Ancient human remains with an engraved marker. Their gear shows an advanced, technological people, as advanced as modern Mars.
-- **[draft detail, needs approval; open question #16]** Found about fourteen years ago by a classified deep-survey bore team, beneath the ice and regolith of Mars's northern plains. Kept in a sealed facility under Concordat control. The marker's engraving style matches the box, and it points to a region of Earth.
+- Found about fourteen years ago, 90 meters down, by a water-survey bore crew, beneath the ice and regolith of Mars's northern plains. Kept in a sealed facility under Concordat control. The marker's engraving style matches the box, and it points to a region of Earth.
 
 ## Mars
 
-- **Capital** **[draft detail]:** **Concord**, a city of linked habitats. Senn's office is in the Directorate, deep inside it.
-- **Wendell "Dell" Ashby:** Danek's childhood friend, a civilian tinkerer who repairs comms gear in a cramped workshop in Concord's lower rings.
-  - **The channel** **[draft detail]:** as boys, he and Danek rigged a private link on an unused maintenance band. Their ritual opener is **"Still ticking?"**, and the answer is **"Like a cheap clock."** Danek uses it in chapter 2 for small talk, and again in chapter 19 for the broadcast.
+- **Capital:** **Concord**, a city of linked habitats. Senn's office is in the Directorate, deep inside it.
+- **Wendell "Dell" Ashby:** Danek's childhood friend, a civilian tinkerer who repairs comms gear in a cramped workshop in Concord's third ring, one of the lower rings.
+  - **The channel:** as boys, he and Danek rigged a private link on an unused maintenance band. Their ritual opener is **"Still ticking?"**, and the answer is **"Like a cheap clock."** Danek uses it in chapter 2 for small talk, and again in chapter 19 for the broadcast.
 
 ## Tob's World
 
-- **Allyson Wend:** Tob's mother, with a lung illness locally called **the gray cough** **[draft detail]**. The healer's bitter brown tincture eases it but can't cure it. Concordat medicine could treat it. She tells old stories, many about Tob's late father.
+- **Allyson Wend:** Tob's mother, with a lung illness locally called **the gray cough**. The healer's bitter brown tincture eases it but can't cure it. Concordat medicine could treat it. She tells old stories, many about Tob's late father.
 - **Neighbors:**
   - the Cranes, down the road
   - old Petra Hask, now dead, who said the watchers were "counting" the Stayers
@@ -113,7 +113,7 @@ Read with: `bible/` (world lore), `planning/book-one.md` (decisions and arcs), `
 
 ## Plot Logic Notes
 
-- **Seline's surveillance (chapter 9)** **[draft detail]:** she has seeded microdrones and listening devices around Prinston. She hears Tob's confession at the meeting under the Fingers, in chapter 8.
+- **Seline's surveillance (chapter 9):** she has seeded microdrones and listening devices around Prinston. She hears Tob's confession at the meeting under the Fingers, in chapter 8.
 - **The medicine offer:** Concordat medication that would treat the gray cough, in exchange for the box. Danek delivers it in chapter 10.
 - **Chapter 16:** the Commonweal decides to hand the box over behind Tob's back. Tob takes the box and flees into the ruins and tall grass.
 - **Chapter 17:** Danek finds Tob before the other squads do and takes the box. Tob doesn't know Danek's intent; that's chapter 18.

@@ -1,27 +1,10 @@
-# Book One Draft: New Facts for Review
+# Book One: Facts Set in the Draft
 
-Details the full draft introduced that aren't yet in the bible or the plan. Approve, change, or cut them; approved world-level facts can then move into `bible/`.
+Details the full draft introduced beyond the bible and the plan. All were approved on 2026-12-15. World-level facts moved to `bible/03-world.md`; the book-specific ones stay here as the record.
 
-The provisional details in `planning/book-one-continuity.md` (marked **[draft detail]**) are also still awaiting approval: assist frames for Earth gravity, light delay, the *Meridian*, Site Kestrel, Concord, the fragment's location, "the gray cough," and the Mars-map engraving.
+## World
 
-## World (Candidates for the Bible)
-
-- **Gravity training:** Mars-born soldiers spend four months in a centrifuge ring under Concord. Their g-readouts are in "Mars standard."
-- **Light delay:** about 16 minutes at landing and about 15 by the end. It drifts as the planets move.
-- **Concord** is a city of numbered rings. Lower rings are poorer; Danek and Wendell grew up in the third ring.
-  - A bronze relief map of Mars spans the main concourse, with the motto **"A New World for a New People."**
-  - Founding Week is a holiday with an official film reel.
-- **Polling:** 91% of Martian adults believe Earth is uninhabitable.
-- **The Homeward:** a few hundred to a few thousand people. They file petitions, print leaflets in the lower rings, and use a blue-circle symbol.
-- **The fragment** (chapter 3):
-  - Found at 90 meters down by a water-survey bore crew, about 14 years ago.
-  - The body wears a gray suit with a helmet seal and carries a sealed, unopened device at its belt.
-  - The marker is a hand-length dark slab showing the sun diagram (fourth world to third) and an Earth coastline that matches a region about 200 km across.
-  - It is kept in "the vault" behind three doors.
-  - Seven people were told: two are dead, one has retired under watch, and four remain.
-- **The drone program** has run for 11 years under an unregistered project code.
-- **Stayer folk astronomy:** in Corin Wend's star lore, the sun is "the hearth," followed by "the quick one," the evening star, us, and the red star "out in the cold." The Stayers' grandmothers called Mars "the red star."
-- **Prinston burial custom:** the family digs and fills the grave, and each mourner drops in soil from their own field. The body is wrapped in linen with a sprig of rye. The burying ground lies below the long wall.
+Moved to `bible/03-world.md`: gravity training, light delay, Concord and its rings, polling, the Homeward, the fragment, the drone program, Stayer star lore, and the Prinston burial custom.
 
 ## Mission and Military
 
@@ -57,7 +40,7 @@ The provisional details in `planning/book-one-continuity.md` (marked **[draft de
   - Pim, 14
 - **Others:** Brannoch (walks with a stick; granddaughter Lin, 6), Oswin Tull (keeps the common store), old Wena Tull, Hew Bannet, Garret Lyle from the mill and "the Lyle boys," the Pellams, Hal Dunmore and his nephews, and Garrow (an assembly member from Hollin's Ford).
 - **Stayer dead in the raid (chapter 17/18):** Wil Crane, Ansel Roe and his wife, Tam Hesketh, an unnamed man from Hollin's Ford, and Bet Dunmore, 9.
-- **Places:** Starling Cross and Tolley (other villages), "the Shoulder" (a ridge; the shoulder of Wachusett Mountain, **[draft detail]**), and "the hollow" (an old foundation past the end of the long wall).
+- **Places:** Starling Cross and Tolley (other villages), "the Shoulder" (a ridge; the shoulder of Wachusett Mountain), and "the hollow" (an old foundation past the end of the long wall).
 - Tob's rubbings are on the backs of his father's market accounts, seed bills and sacking.
 
 ## Fixes Made in the Consistency Pass
@@ -70,7 +53,7 @@ The provisional details in `planning/book-one-continuity.md` (marked **[draft de
 
 ## Added in the But/Therefore Revision
 
-Introduced while revising scene links (see `planning/book-one-but-therefore-audit.md`). All are for review.
+Introduced while revising scene links (see `planning/book-one-but-therefore-audit.md`).
 
 **Timeline**
 - The storm is day 0 and the find is day 1. The landing and its thunder come on day 2, because the drop slipped a day for Tob's storm. Market day is day 7, the new grid squares come on day 8, and the settlement search order comes on day 16.
@@ -86,7 +69,7 @@ Introduced while revising scene links (see `planning/book-one-but-therefore-audi
 - Senn gave Seline a standing instruction: if Danek departs from orders, report it to Senn first, before the captain.
 - After the recovery, Senn cancelled the survey flights and recalled the drones. He left the relay on standby in Earth orbit, so its upstream copy survives.
 - The second vault reported "active, ready to receive." Senn decided to read the record himself, then push the circle to destroy the record and the marker.
-- Wendell's shop is in the **ninth ring**, about 40,000 people. Homeward leaflets turn up there, and Senn notices the overlap and dismisses it. *Check against "lower rings are poorer" and Danek and Wendell growing up in the third ring.*
+- Wendell's shop is in the **third ring**, where he and Danek grew up (about 40,000 people). Homeward leaflets turn up there, and Senn notices the overlap and dismisses it. (The draft first had the ninth ring; changed to keep the low-numbered rings as the poor ones.)
 - The drone used for the flag is "drone six."
 
 **Mission**

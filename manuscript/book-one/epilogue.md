@@ -94,7 +94,7 @@ The licensing terminal by the shutter chimed.
 
 It chimed most mornings: permit renewals, parts recalls, a reminder about the ring's water allowance. He went to it out of habit, wiping his hands on his shirt. The screen showed a Directorate seal he had never once seen on it in all his years of trade.
 
-*NOTICE OF ROUTINE INTERVIEW. ASHBY, WENDELL. LICENSED, COMMS AND ELECTRONICS REPAIR, NINTH RING. You are required to present for interview on the arrival of the transport* Meridian, *regarding a personal acquaintance. Date to follow. No preparation is required.*
+*NOTICE OF ROUTINE INTERVIEW. ASHBY, WENDELL. LICENSED, COMMS AND ELECTRONICS REPAIR, THIRD RING. You are required to present for interview on the arrival of the transport* Meridian, *regarding a personal acquaintance. Date to follow. No preparation is required.*
 
 He read it three times. He didn't know the name of any transport. He knew which acquaintance.
 
