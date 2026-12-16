@@ -52,6 +52,12 @@ The collapse is slow. Its timeline gave humanity decades to respond, which is wh
 
 Grim, epic, and tragic. Gritty survivalism, costly sacrifice, and bittersweet or defiant hope rather than pure despair or pure uplift.
 
+## Prose Style
+
+The base voice is close third person, plain and restrained. Emotion is shown through the body and small objects rather than named. Sentences are mostly full and textured, with images where they earn their place.
+
+At the peaks (deaths, discoveries, panic, moments of decision), the prose shifts toward Gary Paulsen: short paragraphs, fragments and one-line beats, physical sensation in quick order, and one key phrase repeated until it lands. Then it returns to the base voice. The contrast is the point, so the clipped mode stays rare.
+
 ## Themes
 
 - Institutional silence and the cost of hidden truths
