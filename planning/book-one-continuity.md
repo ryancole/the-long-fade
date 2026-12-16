@@ -36,6 +36,9 @@ Read with: `bible/` (world lore), `planning/book-one.md` (decisions and arcs), `
 
 ## Earth, Physically
 
+- **Region:** the northeastern part of what used to be the United States, about 200 km across and near the Atlantic. It sits on the coastline matched to the fragment's map (chapter 3). The manuscript doesn't name the continent or country, and doesn't need to. The exact state is still open.
+- **Place names:** old names survive in worn-down form. Which present names (Galleywinter, Hollin's Ford, Tarrow Cross, Tolley) come from which old ones is still open.
+- **Other Stayers:** the Commonweal knows of some semi-local groups beyond its own villages. It assumes there are more farther off but has no practical way to reach them.
 - **Galleywinter:** a small farming town in a valley among ruins older than the Lift. Its landmarks:
   - the broken arch over the market road
   - **the Fingers:** three columns by the well, where town meetings happen

@@ -24,6 +24,11 @@
 16. **The fragment:** Partly resolved: it points to a region of Earth, and it is enough for the Concordat circle to conclude that humans lived on Mars before and left a record of something shameful. It is the buried remains of an ancient human with an engraved marker, and their gear shows an advanced, technological people. Still open: where on Mars and when it was found, and what else it says or shows.
 17. **Why Mars shows so little:** Why did the ancient Martians leave almost no trace? Ideas discussed but not adopted: the catastrophe buried the cities; ancient Mars was an engineered world whose atmosphere machinery failed; the ruins lie under polar ice or in regions the colonists never settled; a deeper timeline (tens of thousands of years) for more erosion.
 
+## Raised by the Setting
+
+18. **Where Book One's Stayers live:** Mostly resolved: the northeastern part of what used to be the United States, near the Atlantic coast (see `planning/book-one.md`). Old place names survive in worn-down form. Still open: the exact state, and which present-day names come from which old ones.
+19. **Stayers elsewhere:** Mostly resolved: the Commonweal knows of some semi-local Stayer groups beyond its own villages. It assumes there are more farther away but has no practical way to reach them. Still open: who the known neighbors are, and whether later books visit groups farther off.
+
 ## Parked Ideas (Not Core Lore)
 
 - **The "aliens":** The aliens that Earth's humans reported over their history could have been a distorted memory of the Martian migration. Possible subplot for later. Not part of the core lore.
