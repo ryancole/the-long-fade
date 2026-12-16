@@ -86,7 +86,7 @@ A village to the north, in the old Athol and Orange area.
 ## Site Kestrel
 - **World:** Earth
 - **Kind:** Camp
-- **Coords:** 42.457, -71.732 **[draft detail: map position inferred from the text, which gives Prinston about 12 km away on a bearing of 265 from the camp]**
+- **Coords:** 42.457, -71.732
 - **Search:** Kestrel
 
 The mission's fortified camp on a ridge, built compact around the dropship among older ruins.

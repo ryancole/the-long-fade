@@ -161,6 +161,18 @@ mark.draft { background: var(--warn-bg); color: inherit; padding: 0 4px; border-
 .item .ctx { font-size: 13px; color: var(--text-2); border-left: 3px solid var(--line); padding-left: 10px; margin: 8px 0 0; }
 .item .body { font-size: 15px; margin: 10px 0; }
 .item .body p { margin: 0; }
+.item h3.ent { margin: 4px 0 2px; font-size: 18px; }
+.item h3.ent .tiny { font-family: system-ui, sans-serif; font-weight: 400; margin-left: 6px; }
+.item .entd { margin: 0 0 10px; }
+.proposal { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; margin: 10px 0; }
+.proposal .plabel { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--text-2); }
+.proposal .pval { font-size: 17px; font-weight: 600; margin: 2px 0; }
+.proposal .phelp { font-size: 13px; color: var(--text-2); }
+.near { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; margin-top: 10px; }
+.near svg.mini { width: 420px; max-width: 100%; height: auto; background: var(--map-land); border-radius: 6px; }
+.near svg text { font-size: 12px; fill: var(--text); paint-order: stroke; stroke: var(--map-land); stroke-width: 3px; }
+.near svg text.old { font-size: 10.5px; fill: var(--text-3); }
+.near .dists { font-size: 13px; line-height: 1.8; }
 .item .why { font-size: 13px; background: var(--warn-bg); border-radius: 6px; padding: 6px 10px; margin-bottom: 10px; }
 .item textarea { width: 100%; min-height: 38px; resize: vertical; font: inherit; font-size: 13px; padding: 6px 8px; border-radius: 6px; border: 1px solid var(--line); background: var(--bg); color: var(--text); }
 .item .acts2 { display: flex; gap: 8px; margin-top: 8px; align-items: center; }
@@ -360,12 +372,97 @@ function overview() {
     </table></div>`;
 }
 
+// Plain-language names for the labeled fields in the cast and places files.
+const FIELD_INFO = {
+  coords: ["Map position", "Latitude and longitude: where the dashboard pins this place on the Places map. The book itself never gives coordinates."],
+  search: ["Mention search words", "The words the dashboard counts as a mention of this entry in the manuscript."],
+  "old name": ["Old (pre-Lift) name", "The real-world name this place name wore down from."],
+  within: ["Located in", "The larger place this one belongs to."],
+  kind: ["Kind of place", ""], world: ["Planet", ""],
+  side: ["Side", "Which group the character belongs to."], role: ["Role", ""], home: ["Home", ""],
+  fate: ["Fate", "What happens to them by the end of the book."], pov: ["POV character", "Whether they carry chapters of their own."],
+};
+
+// Geography helpers for map positions.
+const parseLL = s => { const m = String(s || "").match(/(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)/); return m ? [+m[1], +m[2]] : null; };
+function distKm([a, b], [c, d]) {
+  const r = Math.PI / 180, x = (d - b) * r * Math.cos((a + c) / 2 * r), y = (c - a) * r;
+  return Math.sqrt(x * x + y * y) * 6371;
+}
+function compass([a, b], [c, d]) {  // direction from the first point to the second
+  const deg = (Math.atan2((d - b) * Math.cos(a * Math.PI / 180), c - a) * 180 / Math.PI + 360) % 360;
+  return ["north", "northeast", "east", "southeast", "south", "southwest", "west", "northwest"][Math.round(deg / 45) % 8];
+}
+const fmtLL = ([lat, lon]) => `${Math.abs(lat).toFixed(3)}° ${lat >= 0 ? "N" : "S"}, ${Math.abs(lon).toFixed(3)}° ${lon >= 0 ? "E" : "W"}`;
+
+function proposalFor(p) {
+  const e = p.entity, [label, help] = FIELD_INFO[p.field] || [null, ""];
+  const value = p.clean.replace(/^\s*[-*]\s+\*\*[^*:]+:\*\*\s*/, "");
+  if (p.field === "coords" && e) {
+    const ll = parseLL(value);
+    if (ll) {
+      const others = D.places.filter(x => x.name !== e.name && parseLL(x.fields.coords))
+        .map(x => ({ x, ll: parseLL(x.fields.coords) })).map(o => ({ ...o, km: distKm(ll, o.ll) }))
+        .sort((a, b) => a.km - b.km);
+      const near = others.slice(0, 4);
+      return `<div class="proposal">
+        <div class="plabel">Proposed: ${esc(label)}</div>
+        <div class="pval">${esc(fmtLL(ll))}</div>
+        <div class="phelp">${esc(help)}</div>
+        <div class="near">${miniMap(e.name, ll, others.slice(0, 3))}
+          <div class="dists"><div class="tiny" style="margin-bottom:4px">That puts ${esc(e.name)}:</div>
+            ${near.map(o => `<div>${o.km.toFixed(1)} km ${compass(o.ll, ll)} of <b>${esc(o.x.name)}</b></div>`).join("")}
+          </div></div>
+      </div>`;
+    }
+  }
+  if (label) return `<div class="proposal"><div class="plabel">Proposed: ${esc(label)}</div><div class="pval">${inline(value)}</div>${help ? `<div class="phelp">${esc(help)}</div>` : ""}</div>`;
+  return `${p.parent ? `<div class="ctx">${inline(p.parent.replace(/^[-*]\s+|^\d+\.\s+/, ""))}</div>` : ""}<div class="body">${md(p.clean.replace(/^\s+/, ""))}</div>`;
+}
+
+function miniMap(name, ll, others) {
+  const W = 420, H = 230, pad = 46, all = [ll, ...others.map(o => o.ll)];
+  const lats = all.map(a => a[0]), lons = all.map(a => a[1]);
+  const k = Math.cos(ll[0] * Math.PI / 180);
+  const spanX = Math.max(0.02, (Math.max(...lons) - Math.min(...lons)) * k), spanY = Math.max(0.02, Math.max(...lats) - Math.min(...lats));
+  const s = Math.min((W - 2 * pad) / spanX, (H - 2 * pad) / spanY);
+  const ox = (W - spanX * s) / 2, oy = (H - spanY * s) / 2;
+  const X = lon => ox + (lon - Math.min(...lons)) * k * s, Y = lat => H - oy - (lat - Math.min(...lats)) * s;
+  const tx = X(ll[1]), ty = Y(ll[0]);
+  const barKm = 5, barPx = barKm / 111.32 * s;
+  const lines = others.slice(0, 2).map(o => {
+    const x = X(o.ll[1]), y = Y(o.ll[0]), long = Math.hypot(x - tx, y - ty) > 70;
+    return `<line x1="${tx}" y1="${ty}" x2="${x}" y2="${y}" stroke="var(--text-3)" stroke-dasharray="3 4"/>
+      ${long ? `<text class="old" x="${(tx + x) / 2}" y="${(ty + y) / 2 - 6}" text-anchor="middle">${o.km.toFixed(1)} km</text>` : ""}`;
+  }).join("");
+  const pts = others.map(o => {
+    const x = X(o.ll[1]), y = Y(o.ll[0]), right = x < W - 110;
+    return `<circle cx="${x}" cy="${y}" r="5" fill="var(--text-3)"/><text x="${right ? x + 9 : x - 9}" y="${y + 4}" text-anchor="${right ? "start" : "end"}">${esc(o.x.name)}</text>`;
+  }).join("");
+  const right = tx < W - 120;
+  return `<svg class="mini" viewBox="0 0 ${W} ${H}" role="img" aria-label="Where ${esc(name)} would sit relative to nearby places">
+    ${lines}${pts}
+    <circle cx="${tx}" cy="${ty}" r="13" fill="none" stroke="var(--accent)" stroke-dasharray="3 3"/>
+    <circle cx="${tx}" cy="${ty}" r="6" fill="var(--accent)"/>
+    <text x="${right ? tx + 17 : tx - 17}" y="${ty + 4}" text-anchor="${right ? "start" : "end"}" style="font-weight:600">${esc(name)}</text>
+    <g transform="translate(${W - 16 - barPx},${H - 14})"><line x2="${barPx}" stroke="var(--text-2)" stroke-width="2"/><text class="old" x="${barPx / 2}" y="-6" text-anchor="middle">${barKm} km</text></g>
+    <text class="old" x="${W - 12}" y="18" text-anchor="end">N ↑</text>
+  </svg>`;
+}
+
 function review() {
-  const items = D.pending.map((p, i) => `
+  const items = D.pending.map((p, i) => {
+    const e = p.entity;
+    const where = `<code>${esc(p.file)}</code>, line ${p.line}`;
+    const head = e
+      ? `<div class="crumb">${e.kind === "place" ? "Places" : "Characters"} · ${where}</div>
+         <h3 class="ent">${esc(e.name)} <span class="tiny">${esc([e.fields.kind || e.fields.role, e.fields.world || e.fields.side].filter(Boolean).join(" · "))}</span></h3>
+         ${e.description ? `<p class="small muted entd">${inline(e.description)}</p>` : ""}`
+      : `<div class="crumb">${p.section.slice(1).map(esc).join(" › ") || esc(p.section[0] || "")} · ${where}</div>`;
+    return `
     <div class="card item" data-i="${i}">
-      <div class="crumb"><code>${esc(p.file)}</code> · line ${p.line} · ${p.section.slice(1).map(esc).join(" › ") || esc(p.section[0] || "")}</div>
-      ${p.parent ? `<div class="ctx">${inline(p.parent.replace(/^[-*]\s+|^\d+\.\s+/, ""))}</div>` : ""}
-      <div class="body">${md(p.clean.replace(/^\s+/, ""))}</div>
+      ${head}
+      ${proposalFor(p)}
       ${p.reason ? `<div class="why">Why it's pending: ${inline(p.reason)}</div>` : ""}
       <textarea placeholder="Note (optional; worth adding when you reject: what should it be instead?)" aria-label="Note"></textarea>
       <div class="acts2">
@@ -374,7 +471,8 @@ function review() {
         <span class="tiny">Approve keeps the line and removes the marker. Reject removes the line and logs it for a manuscript check.</span>
         <span class="msg"></span>
       </div>
-    </div>`).join("");
+    </div>`;
+  }).join("");
   const empty = `<div class="card empty"><div class="big">✓</div><h3>Nothing waiting for review</h3>
     <p class="muted small">A detail shows up here when a line in <code>bible/</code> or <code>planning/</code> carries a <mark class="draft">[draft detail]</mark> marker.<br>
     Ask Claude to mark anything it invents that way, and it will land in this queue.</p></div>`;

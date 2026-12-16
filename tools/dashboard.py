@@ -96,6 +96,7 @@ def pending_items():
                 m = MARKER.search(line)
                 if not m:
                     continue
+                field = re.match(r"\s*[-*]\s+\*\*([^*:]+):\*\*", line)
                 items.append({
                     "file": rel(path),
                     "line": i + 1,
@@ -104,7 +105,18 @@ def pending_items():
                     "reason": (m.group(1) or "").strip(),
                     "section": headings_above(lines, i),
                     "parent": parent_bullet(lines, i),
+                    "field": field.group(1).strip().lower() if field else None,
                 })
+    # Items inside a cast or places entry carry that whole entry, for context.
+    entries = {}
+    for name in ("book-one-cast.md", "book-one-places.md"):
+        for e in parse_sections(ROOT / "planning" / name):
+            entries[("planning/" + name, e["name"])] = e
+    for it in items:
+        e = entries.get((it["file"], it["section"][-1] if it["section"] else None))
+        if e:
+            it["entity"] = {"name": e["name"], "fields": e["fields"], "description": e["description"],
+                            "kind": "place" if "places" in it["file"] else "character"}
     return items
 
 
@@ -353,9 +365,10 @@ class Handler(BaseHTTPRequestHandler):
         self.wfile.write(data)
 
     def do_GET(self):
-        if self.path in ("/", "/index.html"):
+        path = self.path.split("?", 1)[0]
+        if path in ("/", "/index.html"):
             self.send(200, PAGE.read_bytes(), "text/html; charset=utf-8")
-        elif self.path == "/api/data":
+        elif path == "/api/data":
             try:
                 self.send(200, json.dumps(build_data()))
             except Exception as e:  # show parse problems in the page
