@@ -2,51 +2,49 @@
 
 ## Premise
 
-Earth became unable to sustain human civilization over roughly sixty years. Its oceans lost oxygen, its plankton and air production failed, and its weather broke down. The evacuation to Mars, the Lift, began when the decline was clear but still on paper reversible. By the time the last launch windows closed, the food web could not support billions.
+Earth became unable to sustain human civilization over roughly sixty years. Its oceans lost oxygen, its plankton and air production failed, poison gas rose off the seas, and its weather broke down. The evacuation to Mars, the Lift, began when the decline was clear but still on paper reversible. By the time the last launch windows closed, the food web could not support billions.
+
+The collapse was not natural. Humans caused it, and the people who caused it led the Lift. See Cause of the Collapse.
 
 Pockets of human life still exist on Earth. They are scattered, fragile, and mostly unknown to Mars.
 
 **The present:** more than 200 years after the Lift ended. No one alive on Mars remembers Earth, and to most Martians it is close to legend. The Stayers have become a distinct people over many generations.
 
-## Deep History: The Cycle
+## Cause of the Collapse
 
-Humanity did not begin on Earth. Mars was humanity's first home. Thousands of years ago, Mars became unable to sustain human life, and its people migrated to Earth.
+To fight runaway warming, a coalition of governments and corporations released an engineered microbe into the oceans to draw carbon out of the water. It worked at first. Then it outcompeted the natural plankton. Oxygen production fell, the oceans went anoxic, and the bacteria that thrive in oxygen-starved water began releasing **hydrogen sulfide** into the air. Coastal air turned poisonous in waves, the food web failed from the bottom up, and the weather broke.
 
-The present is the third turn of a cycle:
+(Real-world basis: a leading theory of the Permian extinction is anoxic oceans releasing hydrogen sulfide.)
 
-1. Humans live on Mars. Mars dies.
-2. Humans migrate to Earth. Earth dies (the Long Fade).
-3. Humans return to Mars, not knowing they have been there before. The Concordat sends a military mission back to Earth to recover the black box.
+The collapse is slow. Its timeline gave humanity decades to respond, which is why the evacuation was possible and why it was never complete.
 
-### What was known, and when
+### Why Mars, and not a ruined Earth
 
-- The humans of the Lift did not know they came from Mars. They fled to Mars as a new world, not a homecoming.
-- Mars shows almost no trace of its ancient humans. The colonists found no ruins or cities, and nothing about Mars told them they had been there before.
-- After re-colonization, a small, classified Concordat survey team found one anomaly: the buried remains of an ancient human, with an engraved marker (**the fragment**). The remains are not primitive: their gear shows a people as technologically advanced as the Martians who found them. It hints that humans were on Mars before, and that a record was sent to Earth. It proves nothing and explains nothing.
-- The Concordat keeps the fragment secret. The public on Mars knows nothing, and no one on Earth, including the Stayers, knows either.
-- Even the Concordat only suspects. The full truth exists only in the black box.
+Mars is far harsher than even a dying Earth, but Earth's air and water were contaminated and the microbe was everywhere. A sealed Martian habitat was the only environment humans could fully control and keep clean. Mars colonies already existed, built in better years, and the Lift expanded them.
 
-### Why the Concordat goes back to Earth
+### Who went
 
-The fragment is why a government that has officially written Earth off sends a military mission back. Its goal is to learn what the black box says before anyone else does, and to make sure no one else ever does. The Concordat is sending soldiers into the unknown to protect a secret it doesn't fully understand.
+The Lift was selective. It took engineers, scientists, the skilled, and the powerful, because a sealed world needs people who can run it. The Stayers remember it this way: "the sky people took everyone they wanted and left." Triage, and who decided it, is part of the founding crime.
 
-### How the truth was lost
+### How the Stayers survived
 
-The Martian migrants who reached Earth could not record their history in any form that would last for centuries. What they left were paintings on rock and similar marks. Nothing durable enough, or detailed enough, carried the plain fact that they had come from Mars.
+They held on in the highlands and inland country away from the poisoned coasts. Over generations the microbe receded and the gas events ended. Earth remains harsh (thin air, broken weather), but it is livable, and the Stayers are the proof.
 
-As generations passed, the story changed in the retelling, like a game of telephone, until the Martian origin was forgotten entirely.
+## The Founding Lie
 
-### The black box
+The coalition that released the microbe became the core of the **Mars Concordat**. Its leaders called the collapse natural, an unavoidable catastrophe, led the Lift, and founded Mars on the story that it is a new world and humanity's clean second chance.
 
-The first humans who fled Mars for Earth carried a black box: a factual record of why humans had to flee Mars. It shows that the humans on Mars, through corruption or a specific act, caused Mars's death and forced everyone to flee to Earth. It is the relic at the center of the series. See `04-relic-black-box.md`.
+"Earth is uninhabitable" is the Concordat's official position. It is not only a belief. It keeps anyone from going back and finding evidence of what the founders did, or finding the Stayers alive on an Earth that can recover.
+
+## The Black Box
+
+Before the Lift, someone with direct knowledge of the release made a factual record of it: proof that the coalition engineered and released the microbe and then covered it up. The record was sealed in a durable box and buried on Earth. It is the relic at the center of the series. See `04-relic-black-box.md`.
+
+The Concordat has learned that the box exists and roughly where it is. That is why a government that has officially written Earth off sends a military mission back: to recover the box, learn what it holds before anyone else does, and make sure no one else ever does.
 
 ### Author's truth vs. in-world knowledge
 
-This section is the true history. Characters in the story may not know all of it, may know only part of it, or may believe versions of it that are wrong. What each faction and character knows is decided case by case.
-
-## Cause of the Collapse
-
-The collapse is slow. Its timeline gave humanity decades to respond, which is why the evacuation was possible and why it was never complete.
+This document is the true history. Characters in the story may not know all of it, may know only part of it, or may believe versions of it that are wrong. What each faction and character knows is decided case by case.
 
 ## Tone
 

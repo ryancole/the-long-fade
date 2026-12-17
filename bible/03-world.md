@@ -40,18 +40,8 @@ Settled facts about Earth and Mars in the present, more than 200 years after the
 ### The Military
 
 - The **Concordat Defense Force**. Earth missions use tracked **carriers** on the ground, a heavy lander (the **dropship**), and an orbiting transport.
-- The Directorate has flown survey drones over the fragment's region of Earth for eleven years, under a project code that appears in no register.
+- The Directorate has flown survey drones over the region of Earth where the black box is believed to be buried for eleven years, under a project code that appears in no register.
 
 ### The Homeward
 
 - A few hundred to a few thousand people. They file petitions, print leaflets in the lower rings, and use a **blue circle** as their symbol.
-
-## The Fragment
-
-Adds to `01-series-bible.md`, Deep History.
-
-- Found about fourteen years before Book One, 90 meters down beneath the ice and regolith of Mars's northern plains, by a water-survey bore crew.
-- The body wears a gray suit with a helmet seal and carries a sealed, unopened device at its belt.
-- The marker is a hand-length dark slab. Its engraving style matches the black box. It shows a sun diagram with a line from the fourth world to the third, and an Earth coastline matching a region about 200 km across.
-- It is kept in "the vault," a sealed Directorate facility behind three doors.
-- Seven people were told: two are dead, one has retired under watch, and four remain.

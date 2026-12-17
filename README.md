@@ -6,10 +6,10 @@ Status: Book One fully drafted and revised (24 chapters and an epilogue), with d
 
 ## Contents
 
-- `bible/01-series-bible.md`: premise, deep history (the Mars–Earth–Mars cycle), cause of the collapse, tone, themes
+- `bible/01-series-bible.md`: premise, cause of the collapse (the microbe release), the founding lie, tone, themes
 - `bible/02-factions.md`: Mars Concordat, the Homeward, the Stayers
-- `bible/03-world.md`: Earth and Mars in the present (physical conditions, the Stayers, Concord, the Homeward, the fragment)
-- `bible/04-relic-black-box.md`: the relic (the Martian black box) and its stakes
+- `bible/03-world.md`: Earth and Mars in the present (physical conditions, the Stayers, Concord, the Homeward)
+- `bible/04-relic-black-box.md`: the relic (the black box: proof of the microbe release) and its stakes
 - `bible/06-open-questions.md`: decisions still pending
 - `planning/book-one.md`: Book One decisions (kept separate from world lore)
 - `planning/book-one-outline.md`: Book One chapter outline
