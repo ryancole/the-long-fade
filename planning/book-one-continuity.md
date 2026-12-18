@@ -45,7 +45,7 @@ Read with: `bible/` (world lore, including `03-world.md`), `planning/book-one.md
   - Night of day 23: the Commonweal votes; Tob reaches the hollow. Day 24, sunset: the raid; the case is opened and the scans sent that night.
   - Day 25, dawn: Danek tells Tob at the grave and is taken on the road. Day 36: the dropship lifts at 1740 local.
   - About day 40: Tob tells the town and leaves for Hollin's Ford.
-- **Earth–Mars communication:** light delay of roughly 3–22 minutes each way. No live conversation. Orders go as encrypted packets through a relay satellite the mission places in orbit. Senn's chapters reflect the lag: he sends orders and waits.
+- **Earth–Mars communication:** light delay of roughly 3–22 minutes each way; nineteen minutes throughout Book One (it drifts by under a minute in five weeks). No live conversation. Orders go as encrypted packets through a relay satellite the mission places in orbit. Senn's chapters reflect the lag: he sends orders and waits.
 
 ## Earth, Physically
 
@@ -99,7 +99,7 @@ Read with: `bible/` (world lore, including `03-world.md`), `planning/book-one.md
 - **What it is:** a plain, sealed case, shielded like a Faraday cage, holding the coalition's classified documents: printed files and data storage. No engravings, pictures or markings. Nothing on Earth can open it; the ship's equipment can.
 - **The tracking tags:** every file and data store carries a built-in anti-leak tracking tag, a standard coalition safeguard for classified material. The case's shielding blocks them.
 - **The signal:** the storm in chapter 1 cracks the case's shielding, though the case stays sealed, and the tags leak a faint signal. That is why the drones come more often in chapter 4, and why two fly over at once in chapter 5. Once Tob hides the box in his root cellar, the earth over it blocks the signal. The drones caught it only while the box lay in the open field, and it was too faint to fix a spot: only somewhere near Prinston. The mission still needs people to find Tob, which is why Seline's surveillance matters in chapter 9.
-- **Size and feel:** longer than a forearm, rounded corners, heavier than a stone twice its size. Dark and ice-cold to the touch. No visible seam, lid or rust. A crack along one edge from the storm.
+- **Size and feel:** longer than a forearm, rounded corners, about 35 kg, inside the mission's 40 kg return budget. One man can lift it, but it has no handhold and the cold numbs the arms, so nobody carries it far. Dark and ice-cold to the touch. No visible seam, lid or rust. A crack along one edge from the storm.
 - **Danek's recognition (chapter 15):** he knows the type at once, a sealed, shielded case for classified material of the kind the Concordat still uses.
 - **Opening it (chapter 18):** Lasker's imaging in the dropship's systems bay finds a hidden join invisible to the eye, and the ship's equipment opens it. He traces the join by following the tags' leak with a hand probe, then draws eight internal latches with the bench field coil. The lid reseats and relocks with no visible line, so the case looks unopened. About four hundred pages in gray card folders, and a rack of palm-sized data stores. Inside are the printed files and data storage. Danek reads enough to understand. They scan everything; the scans go to Wendell, and Lasker hides a copy in a sealed equipment housing in the ship's systems that only he services. The documents go back in the case.
 - Exactly what the documents say is open (`bible/06-open-questions.md`, question 13).

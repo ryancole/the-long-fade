@@ -147,7 +147,7 @@ Introduced while drafting the rewrite. Unreviewed lines carry a marker.
 
 **Chapters 12–16**
 - The survey drones each carry one receiver tuned to one band.
-- Oyama signed for twelve hand thermal charges at 2100; Senn's order arrived at 2340.
+- Oyama signed for twelve hand thermal charges at 2350; Senn's order arrived at 2340.
 - Marrit leaves a second, dark bottle "for when she's frightened," six drops. Allyson's last words are about the low field.
 - Senn's order has five numbered items, including a cover story for the platoon: a contaminated archive, and a settlement that attacked the recovery party.
 - Danek pulled three Directorate escort details in his twenties, which is how he knows the case. The cold is the lining; couriers wore gloves.
@@ -166,3 +166,17 @@ Introduced while drafting the rewrite. Unreviewed lines carry a marker.
 - The box goes home inside the gray specimen case. The carriers and the wire are left on the ridge.
 - Wendell's shop is one compartment, four meters by three, on the third ring's lower concourse. The message hides in every ninth telemetry reading, keyed to the serial number of a dead pump.
 - The Homeward leaflet gives a meeting time and a compartment near the water plant.
+
+**Added in the read-through fixes (approved 2026-12-18)**
+- The box weighs about 35 kg. (Decided by Ryan.)
+- The survey drones have flown the coast for a century, mapping. The listening receivers and the project code are the eleven-year layer.
+- The Concordat counts mission days from the signal, so its day numbers match the continuity sheet's.
+- The barn at the well, where Wil Crane dies, is the market barn. The Cranes' own barn was pulled down on day 15.
+- Tob calls the carriers "iron wagons."
+- The raid goes in at sunset so that the listed people are indoors.
+- Raid-night clock: a drone sends the search south after a lone farmer at 2105; the carrier enters Kestrel at 2125 and leaves again at 0012; Seline walks aft at 2250 and learns of the carrier at 0140; it is found empty at 0220.
+- Tob gets clear of the hollow by going down the creek in the water. The burying ground had already been searched when Danek finds him there.
+- Danek gives Lasker the pump-serial key from memory before the send.
+- The soldiers take their three dead up to the ship the night of the raid.
+- The Roes are shot in the lane behind their house in the first minutes of the raid.
+- The Homeward's petition (4,012 names) asks for the old survey footage of Earth to be opened.

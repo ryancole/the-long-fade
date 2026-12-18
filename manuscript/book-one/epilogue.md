@@ -2,7 +2,7 @@
 
 POV: Wendell
 
-The light on the handset had been blinking for twelve days, and so Wendell Ashby had not slept properly in eleven.
+The light on the handset had been blinking for twelve days. Wendell Ashby had not slept properly in eleven.
 
 He knew what the first part said. It was two words, and he had read them the night they came.
 
@@ -28,7 +28,7 @@ The shop was a single compartment on the lower concourse of the third ring, four
 
 He had cleared one corner of the bench for a reader he had built himself, and a screen.
 
-He had the scraps laid end to end now. He had found the pattern on the fourth day. Every ninth reading was a true one, and the rest was the message. On the seventh day he had found the key to it. It was their old one, the one they had made up at ten years old out of the serial number of a dead pump. Whoever helped Aurel had not known it. Aurel must have given it to him, digit by digit, from memory.
+He had the scraps laid end to end now. He had found the pattern on the fourth day. Every ninth reading was a false one, and the false ones were the message. On the seventh day he had found the key to it. It was their old one, the one they had made up at ten years old out of the serial number of a dead pump. Whoever helped Aurel had not known it. Aurel must have given it to him, digit by digit, from memory.
 
 Tonight the last block had come clear.
 
@@ -58,7 +58,7 @@ It was a forgery. That was the first thing he thought. Someone had made it to tr
 
 But he fixed things. He knew when a thing was real.
 
-He thought of the schoolroom, two corridors over, and the map with the names in gold. He and Aurel had sat at one desk and been told how the seas had sickened. He had believed it for forty-four years.
+He thought of the schoolroom, two corridors over, and the map with the names in gold. He and Aurel had sat at one desk and been told how the seas had sickened. He had believed it for nearly forty years.
 
 *Aurel. What have you done? What have you sent me?*
 
