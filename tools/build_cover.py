@@ -5,11 +5,11 @@ Writes exports/cover-ebook.jpg (1600x2560, for the EPUB) and
 exports/cover-audiobook.jpg (3000x3000, for the .m4b). The art is an SVG built
 here and rendered with headless Microsoft Edge (or Chrome); ffmpeg makes the JPEGs.
 
-The image: a storm-torn field at dusk, the engraved black box half out of the
-earth, and Mars, small and red, in a break in the clouds.
+The image: a storm-torn field at dusk, the plain black box half out of the
+earth with a crack along one edge, and Mars, small and red, in a break in the
+clouds.
 """
 import os
-import random
 import shutil
 import subprocess
 import sys
@@ -32,43 +32,6 @@ BROWSERS = [
 HORIZON = 1480
 
 
-def engravings():
-    """The slab's face, in a 1000x1000 box: an orbit diagram and rows of glyphs."""
-    rnd = random.Random(7)
-    out = ['<rect x="40" y="40" width="920" height="920" fill="none" stroke-width="5"/>',
-           '<rect x="62" y="62" width="876" height="876" fill="none" stroke-width="2"/>']
-    # Sun, Earth's orbit, Mars's orbit; the path runs from Mars inward to Earth.
-    cx, cy = 500, 255
-    out += [f'<circle cx="{cx}" cy="{cy}" r="16" fill="currentColor" stroke="none"/>',
-            f'<circle cx="{cx}" cy="{cy}" r="95" fill="none" stroke-width="3"/>',
-            f'<circle cx="{cx}" cy="{cy}" r="160" fill="none" stroke-width="3" stroke-dasharray="10 8"/>',
-            f'<circle cx="{cx - 156}" cy="{cy - 36}" r="13" fill="currentColor" stroke="none"/>',
-            f'<circle cx="{cx + 70}" cy="{cy + 65}" r="11" fill="none" stroke-width="4"/>',
-            f'<path d="M{cx - 140} {cy - 20} Q {cx - 30} {cy + 150} {cx + 58} {cy + 70}" '
-            'fill="none" stroke-width="3"/>',
-            f'<path d="M{cx + 40} {cy + 62} L {cx + 60} {cy + 69} L {cx + 50} {cy + 88}" '
-            'fill="none" stroke-width="3"/>']
-    # Rows of invented glyphs: short strokes, ticks, and small arcs.
-    y = 470
-    while y < 900:
-        x = 100
-        while x < 880:
-            w = rnd.choice([18, 22, 26])
-            kind = rnd.random()
-            if kind < 0.35:
-                out.append(f'<path d="M{x} {y} v28 M{x} {y + 14} h{w}" fill="none" stroke-width="3"/>')
-            elif kind < 0.6:
-                out.append(f'<path d="M{x} {y + 28} L{x + w / 2} {y} L{x + w} {y + 28}" fill="none" stroke-width="3"/>')
-            elif kind < 0.8:
-                out.append(f'<path d="M{x} {y + 6} A{w / 2} 12 0 0 0 {x + w} {y + 6} M{x + w / 2} {y + 18} v10" '
-                           'fill="none" stroke-width="3"/>')
-            else:
-                out.append(f'<circle cx="{x + w / 2}" cy="{y + 14}" r="7" fill="none" stroke-width="3"/>')
-            x += w + rnd.choice([10, 14, 14, 30])
-        y += 56
-    return "\n".join(out)
-
-
 def furrows():
     vx, vy = 800, HORIZON - 4
     lines = []
@@ -79,8 +42,6 @@ def furrows():
 
 
 def scene(mars_x, mars_y):
-    # The slab's face is the 1000x1000 engraving box mapped onto a parallelogram.
-    face = "matrix(0.38 -0.06 0.03 0.39 620 1850)"
     return f'''
 <defs>
   <linearGradient id="skyg" x1="0" y1="0" x2="0" y2="{HORIZON}" gradientUnits="userSpaceOnUse">
@@ -139,10 +100,6 @@ def scene(mars_x, mars_y):
   <filter id="mud" x="0" y="0" width="100%" height="100%">
     <feTurbulence type="fractalNoise" baseFrequency="0.012 0.03" numOctaves="4" seed="9"/>
     <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.6 0.95"/>
-  </filter>
-  <filter id="engrave" x="-10%" y="-10%" width="120%" height="120%">
-    <feGaussianBlur stdDeviation="5" result="b"/>
-    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
   </filter>
   <filter id="puddle" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3 1.5"/></filter>
   <filter id="soft"><feGaussianBlur stdDeviation="6"/></filter>
@@ -229,9 +186,11 @@ def scene(mars_x, mars_y):
 <polygon points="1000,1790 1050,1810 1082,2196 1030,2180" fill="#0c0c0e"/>
 <polygon points="620,1850 1000,1790 1030,2180 650,2240" fill="url(#slabface)"/>
 <polygon points="620,1850 1000,1790 1030,2180 650,2240" fill="none" stroke="#6b5a4a" stroke-opacity="0.5" stroke-width="2"/>
-<g transform="{face}" color="#d9a66b" stroke="#d9a66b" stroke-linecap="round" opacity="0.62" filter="url(#engrave)">
-{engravings()}
-</g>
+<!-- the crack along one edge, where the storm broke the shielding -->
+<path d="M1000 1792 L992 1850 L1004 1905 L994 1968 L1009 2030 L1001 2090"
+      fill="none" stroke="#000" stroke-width="7" stroke-linecap="round"/>
+<path d="M1003 1794 L995 1851 L1007 1906 L997 1969 L1012 2031"
+      fill="none" stroke="#b07f52" stroke-opacity="0.35" stroke-width="2"/>
 <!-- mud and water over the slab's buried lower edge -->
 <g filter="url(#ragged)">
 <path d="M600 2160 Q700 2130 800 2150 Q900 2110 1000 2120 Q1060 2110 1110 2140 L1140 2260 Q1000 2320 840 2320
