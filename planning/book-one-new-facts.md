@@ -16,9 +16,9 @@ Moved to `bible/03-world.md`: gravity training, light delay, Concord and its rin
 - **Breck** is 20. **Grane** is 41 and has served with Danek six years. **Tenn** has a sister. **Kotto** has heart trouble.
 - **Pell** and **Oyama** are both women.
 - **The containment case (chapter 12):** a "specimen" case, 60×35×25 cm, with a built-in thermal charge and two keys, the captain's and a remote Directorate key. The return mass budget allows only 40 kg of recovered material.
-- **Senn's orders (chapter 14):** "silence witnesses," plus destruction of all rubbings and copies.
+- **Senn's orders (chapter 14):** "silence witnesses," plus destruction of all copies.
 - **Seline's witness list** has 23 names.
-- **Where the core is hidden:** "COOLANT REGULATOR, AUX. 3," which runs at minus forty and is inspected every 90 days.
+- **Where Lasker hides the copy:** "COOLANT REGULATOR, AUX. 3," which runs at minus forty and is inspected every 90 days.
 - **The cover story for the logs:** Danek forced Lasker to try a scan and coil cycle, and it failed. The real transmission survives in the relay's upstream copy in orbit, a loose thread for Book Two.
 - Danek actually strikes Lasker, at Lasker's request, to sell the coercion.
 - **The trip home** takes about seven months. A second vault next to the room where the theft report is kept is readied for the box.
@@ -41,7 +41,6 @@ Moved to `bible/03-world.md`: gravity training, light delay, Concord and its rin
 - **Others:** Brannoch (walks with a stick; granddaughter Lin, 6), Oswin Tull (keeps the common store), old Wena Tull, Hew Bannet, Garret Lyle from the mill and "the Lyle boys," the Pellams, Hal Dunmore and his nephews, and Garrow (an assembly member from Hollin's Ford).
 - **Stayer dead in the raid (chapter 17/18):** Wil Crane, Ansel Roe and his wife, Tam Hesketh, an unnamed man from Hollin's Ford, and Bet Dunmore, 9.
 - **Places:** Starling Cross and Tolley (other villages), "the Shoulder" (a ridge; the shoulder of Wachusett Mountain), and "the hollow" (an old foundation past the end of the long wall).
-- Tob's rubbings are on the backs of his father's market accounts, seed bills and sacking.
 
 ## Settled in the Consistency Pass
 
@@ -85,8 +84,8 @@ Introduced while tightening scene links in the first draft (the rule is now in `
 - Danek tells Grane there is "nothing to log" from his visit to the grave.
 
 **Prinston**
-- Tob kept a rubbing from the Ford trip and didn't show it. A lean, quick-eyed man runs the eastern family's table.
+- A lean, quick-eyed man runs the eastern family's table.
 - Tob planned to hide the box in the old foundations past the long wall (chapter 8), then in the hill ruins (chapter 16). Both plans failed.
-- Allyson saw the rubbings but never the box.
+- Allyson never saw the box.
 - After the burial, Oswin closed the Wends' tally at the common store.
 - Brannoch banned all talk of the box in front of Lin on day 12.

@@ -14,7 +14,7 @@ Each section is `## Name`, then labeled bullets, then a short description. Label
 - **Fate:** Survives; loses his mother, the box and his standing
 - **Search:** Tob, Tobiah
 
-In his thirties, rural, physical and patient. Thinks in weather, soil, work and his mother. Hides the box, studies the engravings, refuses the medicine trade, and ends the book telling what he learned.
+In his thirties, rural, physical and patient. Thinks in weather, soil, work and his mother. Hides the box, can't open it, refuses the medicine trade, and ends the book telling what Danek told him.
 
 ## Allyson Wend
 - **Side:** Stayers
@@ -23,7 +23,7 @@ In his thirties, rural, physical and patient. Thinks in weather, soil, work and 
 - **Fate:** Dies of the gray cough (chapter 13)
 - **Search:** Allyson, Ma
 
-Sixty-one. Tells the community's old stories, many about Tob's late father. Saw the rubbings but never the box.
+Sixty-one. Tells the community's old stories, many about Tob's late father. Never saw the box.
 
 ## Corin Wend
 - **Side:** Stayers
@@ -32,7 +32,7 @@ Sixty-one. Tells the community's old stories, many about Tob's late father. Saw 
 - **Fate:** Died of fever when Tob was 11
 - **Search:** Corin
 
-His star lore names the red star. Tob's rubbings are on the backs of his old market accounts and seed bills.
+His star lore names the red star.
 
 ## Brannoch
 - **Side:** Stayers
@@ -137,13 +137,13 @@ Said the watchers were "counting" the Stayers.
 - **Fate:** In custody aboard the Meridian
 - **Search:** Danek, Aurel
 
-Forty-four, 23 years in service, twice passed over for staff sergeant. Opens the core with Lasker, broadcasts it to Wendell, and lets himself be taken.
+Forty-four, 23 years in service, twice passed over for staff sergeant. Opens the case with Lasker, broadcasts it to Wendell, and lets himself be taken.
 
 ## Spc. Teo Lasker
 - **Side:** Mission
 - **Role:** Tech and pilot; runs the dropship systems bay
 - **Home:** Concord, fabrication rings
-- **Fate:** Free; carries the core home hidden in a coolant regulator
+- **Fate:** Free; carries a copy of the scans home hidden in a coolant regulator
 - **Search:** Lasker
 
 ## Cpl. Hollis Grane
@@ -236,10 +236,10 @@ A cold pragmatist who escalates from patience to pricing to force.
 
 ## Wendell "Dell" Ashby
 - **Side:** Mars
-- **Role:** Danek's childhood friend; receives the core
+- **Role:** Danek's childhood friend; receives the scans
 - **POV:** yes
 - **Home:** Concord, third ring
-- **Fate:** Decoding the core; flagged for interview
+- **Fate:** Decoding the scans; flagged for interview
 - **Search:** Wendell, Dell
 
 Nerdy, nervous and brilliant. Repairs comms gear. Reaches out to the Homeward in the epilogue.

@@ -52,7 +52,7 @@ An adaptation of Book One as a real-time strategy campaign: hero-led, with small
 - **Tob Wend:** not a fighter.
   - Carries the box. If he is caught with it, the mission is lost.
   - Hides in tall grass and reads the land.
-  - Decodes the engravings between missions; each decoding is a reward screen.
+  - Between missions, guards the box and tries to open it; it never opens.
 - **Brannoch:** speaker for Prinston.
   - *Muster:* calls up militia from the other villages.
   - His loyalty shifts at the start of mission 7, when the Commonweal decides to hand the box over.
@@ -71,14 +71,14 @@ An adaptation of Book One as a real-time strategy campaign: hero-led, with small
 | 3 | **Friction** | Concordat | 7 | Survey four grid squares in grass country while Stayers harass from cover. Bonus objective: don't fire on the farms | Marsh is killed by a single shot nobody saw |
 | 4 | **The Searches** | Stayers | 8, 9 | A shell game: soldiers search barn by barn, and you keep moving the box ahead of them. You can't win a straight fight | You win by confessing under the Fingers. Cutscene: Seline's bug heard it all |
 | 5 | **The Trade** | Concordat | 10–12 | Escort: get Danek's squad 12 km to Prinston with the medicine case before the oxygen runs out | The refusal. On the way back, Lasker shows Danek the specimen case |
-| 6 | **The Grave** | Concordat (Danek alone) | 13–15 | Night stealth: Danek reaches Prinston alone, avoiding Seline's microdrones | Tob shows him the rubbing, and Danek recognizes the map of Mars |
+| 6 | **The Grave** | Concordat (Danek alone) | 13–15 | Night stealth: Danek reaches Prinston alone, avoiding Seline's microdrones | Tob shows him the box, and Danek recognizes the classified case |
 | 7 | **The Raid** | Concordat, then defector | 16–18 | Assault Prinston with all three squads. Wil Crane holds the barn loft | Senn's order lands on its countdown and **Danek defects mid-battle**: your army turns hostile, and you keep only Danek and Lasker, now protecting the villagers. Win by reaching the box first |
 | 8 | **The Signal** | Defector and Stayers | 19–21 | Hold the dropship's systems bay until the transmission to Wendell finishes, while the platoon closes in. Tob's militia makes a distraction outside the wire | Victory is surrendering on your own terms. Ending: the dropship lifts off, Tob watches, and Wendell decodes (chapters 22–24, epilogue) |
 
 ### Why this order works
 
 - The player learns both factions' economies before missions start mixing them.
-- Tob's decoding runs through missions 1, 4 and the briefings, so the player pieces the man-made collapse together the way the reader does.
+- The player, like the reader, learns what's in the box only when Danek opens it.
 - The defection in mission 7 is the set piece: the army you built over five missions turns on you.
 - Mission 8 puts both heroes on the same side for the first time.
 

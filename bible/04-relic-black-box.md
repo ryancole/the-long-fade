@@ -4,7 +4,9 @@ Working name.
 
 ## What It Is (Settled)
 
-The coalition's own record of what happened, like a black box: an official government record documenting the release and what followed, kept during the collapse. Before the Lift, an insider who knew the truth had to be preserved, and had no one to blow the whistle to, stole it and hid it on Earth, away from the coalition, hoping someone else would find it. The thief sealed the record in a shielded enclosure, like a Faraday cage, that blocks any transmission or tracking. The coalition never found it or learned who took it.
+A shielded case holding the coalition's own classified documents on what happened: printed files and data storage recording the release and what followed, kept during the collapse. Before the Lift, an insider who knew the truth had to be preserved, and had no one to blow the whistle to, stole the documents, sealed them in the case and hid it on Earth, away from the coalition, hoping someone else would find it. The coalition never found it or learned who took it.
+
+The documents prove the coalition knew the release was risky, was warned, went ahead anyway, and caused the collapse.
 
 It is proof that the collapse was man-made: the coalition of governments and corporations that became the Concordat engineered and released the ocean microbe that killed Earth's seas, then called the collapse natural and led the Lift. See `01-series-bible.md`, Cause of the Collapse and The Founding Lie.
 
@@ -22,10 +24,11 @@ As far as anyone knows, it is the only surviving proof.
 
 No side is purely heroic about it.
 
-## Physical Form (Carried Over: Two Layers)
+## Physical Form (Settled)
 
-- **Shielded enclosure:** a separate case around the box, not the engraved shell. In Book One, the storm that exposes the box tears the enclosure open after 200 years in the ground, and the record's old tracking signal leaks out faintly for the first time since the theft. Buried again in a root cellar, it goes quiet: the earth blocks the weak signal.
-- **Outer layer:** text and pictures the thief carved into the coalition-made shell before hiding it, so a finder with no technology could still learn the truth. The text is old written English. A Stayer can read it only partly, because the Stayers' English has drifted and many words name things they have never seen. A Martian reads it easily.
-- **Inner core:** a sealed data core inside. It can't be opened with anything on Earth now, but Concordat technology can open it, because the coalition built it and the Concordat inherited the coalition's technology.
+- **The case:** plain and sealed, shielded like a Faraday cage. No engravings, pictures or markings. It can't be opened by hand or with anything on Earth now; Concordat tools can open it. Whoever finds it on Earth can't see what's inside.
+- **The contents:** the coalition's classified documents, printed files and data storage, holding the full record.
+- **The tracking tags:** every file and data store carries a built-in anti-leak tracking tag, a standard coalition safeguard for classified material, so it can be located if it leaves secure hands. This is how the coalition tracked the stolen documents into New England, and how the Concordat's drones find them 200 years later.
+- **The signal in Book One:** the storm that exposes the box cracks the case's shielding, though the case stays sealed, and the tags' signal leaks out faintly for the first time since the theft. Buried again in a root cellar, it goes quiet: the earth blocks the weak signal.
 
-Who the insider was, what exactly the engravings say, and what the core holds are open (see `06-open-questions.md`).
+Who the insider was and exactly what the documents say are open (see `06-open-questions.md`).

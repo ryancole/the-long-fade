@@ -22,9 +22,9 @@ Read with: `bible/` (world lore, including `03-world.md`), `planning/book-one.md
 
 ## Hard Rules
 
-- **Never show the core's contents.** Show reactions only. Never state who released the microbe, what they knew, or which warnings they ignored.
+- **Never show the documents in detail.** Show reactions, and only the core fact that the collapse was man-made. Never state who released the microbe, what they knew, or which warnings they ignored.
 - **The collapse was an accident, not an attack.** The founders knew the release was risky and ignored warnings; they never meant to poison Earth. No character says or implies it was done on purpose.
-- **The man-made collapse is revealed only through the outer engravings,** via Tob's slow study, chapters 4, 6 and 11, and via Danek's recognition, chapter 15.
+- **The man-made collapse is revealed only when Danek reads the documents** in chapter 19. Tob learns it only from Danek, in chapter 21. Until then, no one on Earth knows what's in the box.
 - **No aliens.** No one connects anything to aliens.
 - **The Homeward appears only in the epilogue,** and only as a name Wendell reaches out to. At most, a passing mention by Danek or Senn earlier as a fringe group no one takes seriously.
 - **Mars public opinion:** Earth is dead, and no one wants to go back. The Concordat's founding story is that Mars is a new world and humanity's clean second chance.
@@ -33,7 +33,7 @@ Read with: `bible/` (world lore, including `03-world.md`), `planning/book-one.md
 ## Timeline and Setting
 
 - **Present:** more than 200 years after the Lift. No one alive on Mars remembers Earth.
-- **The Stayers' folk memory:** the Lift was when "the sky people took everyone they wanted and left," and the sky people went to **the red star**, Mars as seen in the night sky. This matters in chapter 11: the engravings show that the people who left caused the collapse before they went, which turns the story Tob grew up with on its head.
+- **The Stayers' folk memory:** the Lift was when "the sky people took everyone they wanted and left," and the sky people went to **the red star**, Mars as seen in the night sky.
 - **Mission length on Earth:** about five to six weeks from landing to departure.
 - **Earth–Mars communication:** light delay of roughly 3–22 minutes each way. No live conversation. Orders go as encrypted packets through a relay satellite the mission places in orbit. Senn's chapters reflect the lag: he sends orders and waits.
 
@@ -86,21 +86,17 @@ Read with: `bible/` (world lore, including `03-world.md`), `planning/book-one.md
 
 ## The Black Box
 
-- **The shield:** the box lay inside a shielded enclosure, like a Faraday cage, that blocked any tracking. The storm in chapter 1 tears it open, and the record's old tracking signal leaks out faintly. That is why the drones come more often in chapter 4, and why two fly over at once in chapter 5. Once Tob hides the box in his root cellar, the earth over it blocks the signal. The drones caught it only while the box lay in the open field, and it was too faint to fix a spot: only somewhere near Prinston. The mission still needs people to find Tob, which is why Seline's surveillance matters in chapter 9.
-- **Size and feel:** longer than a forearm, rounded corners, heavier than a stone twice its size. Dark, with a sheen like wet slate, and ice-cold to the touch. No visible seam, lid or rust.
-- **Engravings:** the thief carved them into the coalition-made shell before hiding it, so a finder with no technology could still learn the truth. Every surface is covered in rows of old written English and pictures. Tob makes charcoal rubbings and copies them by hand from chapter 4 on, and keeps them after the box is gone.
-- **The text:** Tob can read it only partly. The Stayers' English has drifted over 200 years, and many of the words name things no Stayer has ever seen. He knows some words and works out more over the weeks. Danek reads it easily: Mars still uses those words. In chapter 15 he reads what Tob could only half read. **That is the moment he understands.**
-- **The pictures:** **[draft detail]**
-  - ships releasing something into the sea, and the sea dying after it
-  - gray clouds rising off the water over coastal towns
-  - people moving inland, away from the coasts
-  - ships rising toward the red star
-- What exactly the text says is open (`bible/06-open-questions.md`, question 13).
-- **Opening it (chapter 19):** Lasker's imaging in the dropship's systems bay finds a hidden join invisible to the eye. The shell opens. Inside is a dense core, smaller than two fists, which the lab equipment can read. Lasker reseals the shell so it looks intact. The core goes into a sealed equipment housing in the ship's systems that only Lasker services.
+- **What it is:** a plain, sealed case, shielded like a Faraday cage, holding the coalition's classified documents: printed files and data storage. No engravings, pictures or markings. Nothing on Earth can open it; the ship's equipment can.
+- **The tracking tags:** every file and data store carries a built-in anti-leak tracking tag, a standard coalition safeguard for classified material. The case's shielding blocks them.
+- **The signal:** the storm in chapter 1 cracks the case's shielding, though the case stays sealed, and the tags leak a faint signal. That is why the drones come more often in chapter 4, and why two fly over at once in chapter 5. Once Tob hides the box in his root cellar, the earth over it blocks the signal. The drones caught it only while the box lay in the open field, and it was too faint to fix a spot: only somewhere near Prinston. The mission still needs people to find Tob, which is why Seline's surveillance matters in chapter 9.
+- **Size and feel:** longer than a forearm, rounded corners, heavier than a stone twice its size. Dark and ice-cold to the touch. No visible seam, lid or rust. A crack along one edge from the storm.
+- **Danek's recognition (chapter 15):** he knows the type at once, a sealed, shielded case for classified material of the kind the Concordat still uses.
+- **Opening it (chapter 19):** Lasker's imaging in the dropship's systems bay finds a hidden join invisible to the eye, and the ship's equipment opens it. Inside are the printed files and data storage. Danek reads enough to understand. They scan everything; the scans go to Wendell, and Lasker hides a copy in a sealed equipment housing in the ship's systems that only he services. The documents go back in the case.
+- Exactly what the documents say is open (`bible/06-open-questions.md`, question 13).
 
 ## The Theft Report (Chapter 3)
 
-- The coalition's own report on the theft of its record, like a police report: its investigation into who stole the record and where it might be. The coalition tracked the record into New England, where its signal went dark: the thief had sealed it in a shielded enclosure, like a Faraday cage, that blocked any transmission or tracking. The coalition never found the record or learned who stole it.
+- The coalition's own report on the theft of its record, like a police report: its investigation into who stole the record and where it might be. The coalition tracked the record into New England, where the documents' tracking signal went dark: the thief had sealed them in a shielded case, like a Faraday cage. The coalition never found the record or learned who stole it.
 - Found about fourteen years ago in a records audit on Mars. Kept in a sealed facility under Concordat control. It points to a region of Earth, not an exact spot.
 
 ## Mars
@@ -124,10 +120,10 @@ Read with: `bible/` (world lore, including `03-world.md`), `planning/book-one.md
 - **Chapter 16:** the Commonweal decides to hand the box over behind Tob's back. Tob takes the box and flees into the ruins and tall grass.
 - **Chapter 17:** Danek finds Tob before the other squads do and takes the box. Tob doesn't know Danek's intent; that's chapter 18.
 - **Chapters 19–21:**
-  - Danek and Lasker open the core and broadcast it to Wendell.
-  - Lasker reseals the shell, hides the core in the ship's housing, and scrubs the logs.
-  - Danek takes the resealed shell and flees with it so it looks like he stole it, then lets himself be found with it. The story is that he forced Lasker at gunpoint.
-  - The Concordat recovers the "box," which is really the shell, believing it's whole.
-- **Chapter 22:** Tob, from the edge of things, sees Danek brought in under guard and the shell carried to the dropship.
+  - Danek and Lasker open the case, read the documents, scan them and broadcast the scans to Wendell.
+  - Lasker puts the documents back in the case, hides a copy of the scans in the ship's housing, and scrubs the logs.
+  - Danek takes the box and flees with it so it looks like he stole it. Before he is taken, he finds Tob and tells him what the box held. Then he lets himself be found with it. The story is that he forced Lasker at gunpoint.
+  - The Concordat recovers the box, documents and all, believing the truth is contained.
+- **Chapter 22:** Tob, from the edge of things, sees Danek brought in under guard and the box carried to the dropship.
 - **Chapter 23:** Senn, satisfied. The dropship lifts to the *Meridian* for the trip home.
-- **The ending:** Danek in custody aboard the *Meridian*. Lasker free, with the core hidden in the housing. Wendell decoding on Mars and reaching out to the Homeward (epilogue).
+- **The ending:** Danek in custody aboard the *Meridian*. Lasker free, with the copy hidden in the housing. Wendell decoding on Mars and reaching out to the Homeward (epilogue).
