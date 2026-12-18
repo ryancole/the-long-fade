@@ -14,8 +14,7 @@ Status: Book One is being rewritten from scratch to match the revised bible: a m
 - `planning/book-one.md`: Book One decisions (kept separate from world lore)
 - `planning/book-one-outline.md`: Book One chapter outline
 - `planning/book-one-continuity.md`: Book One continuity sheet (style, setting, cast, hard rules)
-- `planning/book-one-new-facts.md`: book-specific facts set in the draft
-- `planning/book-one-but-therefore-audit.md`: scene-link audit
+- `planning/book-one-new-facts.md`: book-specific facts set in the first draft, still canon for the rewrite
 - `planning/book-one-cast.md`: Book One characters, one section each (side, role, fate, search words)
 - `planning/book-one-places.md`: Book One places, with map coordinates for the Earth ones
 - `planning/prequel.md`: idea for a prequel about the coalition, the ignored warnings, and how the black box came to be

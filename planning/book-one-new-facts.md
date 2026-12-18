@@ -1,10 +1,10 @@
 # Book One: Facts Set in the Draft
 
-Details the full draft introduced beyond the bible and the plan. All were approved on 2026-12-15. World-level facts moved to `bible/03-world.md`; the book-specific ones stay here as the record.
+Details the first draft introduced beyond the bible and the plan, approved on 2026-12-15. The first draft was deleted in December 2026, but these details stay canon for the rewrite unless changed. World-level facts moved to `bible/03-world.md`; the book-specific ones stay here.
 
 ## World
 
-Moved to `bible/03-world.md`: gravity training, light delay, Concord and its rings, polling, the Homeward, the fragment, the drone program, Stayer star lore, and the Prinston burial custom.
+Moved to `bible/03-world.md`: gravity training, light delay, Concord and its rings, polling, the Homeward, the drone program, Stayer star lore, and the Prinston burial custom.
 
 ## Mission and Military
 
@@ -43,7 +43,7 @@ Moved to `bible/03-world.md`: gravity training, light delay, Concord and its rin
 - **Places:** Starling Cross and Tolley (other villages), "the Shoulder" (a ridge; the shoulder of Wachusett Mountain), and "the hollow" (an old foundation past the end of the long wall).
 - Tob's rubbings are on the backs of his father's market accounts, seed bills and sacking.
 
-## Fixes Made in the Consistency Pass
+## Settled in the Consistency Pass
 
 - Healer: unified as **Marrit Fen**. Act II had "Maud Ferrin."
 - Cranes: unified as **Odo and Jenny**, with sons Wil and Pim. Act I had "Liss," and Act II had "Ned."
@@ -51,9 +51,9 @@ Moved to `bible/03-world.md`: gravity training, light delay, Concord and its rin
 - Pim is 14 throughout. Breck is 20 throughout. Danek has 23 years of service throughout.
 - The Act III villager "Old Fen" became **Garret Lyle**, to avoid confusion with the healer.
 
-## Added in the But/Therefore Revision
+## Added in the Scene-Link Revision
 
-Introduced while revising scene links (see `planning/book-one-but-therefore-audit.md`).
+Introduced while tightening scene links in the first draft (the rule is now in `book-one-continuity.md`, Style).
 
 **Timeline**
 - The storm is day 0 and the find is day 1. The landing and its thunder come on day 2, because the drop slipped a day for Tob's storm. Market day is day 7, the new grid squares come on day 8, and the settlement search order comes on day 16.
