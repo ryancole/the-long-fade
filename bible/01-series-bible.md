@@ -60,7 +60,7 @@ The coalition that released the microbe became the core of the **Mars Concordat*
 
 ## The Black Box
 
-Before the Lift, someone with direct knowledge of the release made a factual record of it: proof that the coalition engineered and released the microbe and then covered it up. The record was sealed in a durable box and buried on Earth. It is the relic at the center of the series. See `04-relic-black-box.md`.
+Before the Lift, the coalition kept its own record of what had happened: an official government record documenting the release and what followed. It is proof that the coalition released the microbe and then covered it up. An insider who knew the truth had to be preserved had no one to blow the whistle to, so they stole the record and hid it on Earth, away from the coalition, hoping someone else would find it one day. It is the relic at the center of the series. See `04-relic-black-box.md`.
 
 The Concordat has learned that the box exists and roughly where it is. That is why a government that has officially written Earth off sends a military mission back: to recover the box, learn what it holds before anyone else does, and make sure no one else ever does.
 

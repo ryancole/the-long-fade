@@ -15,12 +15,12 @@ Renumbered after the Mars-origin lore was dropped (December 2026). Old numbers c
 
 ## Raised by the Black Box
 
-8. **Who made it:** A whistleblower inside the coalition, a scientist who saw the data, someone left behind? Why bury it on Earth instead of carrying it to Mars?
-9. **How Mars learned of it:** How did the Concordat learn the box exists and roughly where it is? (Replaces the fragment. Ideas: a founder's deleted confession found in the archive, a pre-Lift intercepted message, a deathbed admission.)
+8. **Who hid it:** Partly resolved: the box is the coalition's own official record of what happened. An insider with no one to blow the whistle to stole it and hid it on Earth, away from the coalition, hoping someone would find it. This is the prequel's subject (see `planning/prequel.md`). Still open: who the insider was, how they stole it, why they hid it where they did, and what became of them.
+9. **How Mars learned of it:** How did the Concordat learn the box exists and roughly where it is, about 14 years before Book One? It replaces the fragment and should tie into the prequel. Ideas: the coalition's file on the theft, tracing the insider into New England before the trail went cold, found again in a records audit; a locator tag on the record whose last logged position sits in the Lift-era archives; a coded pointer the insider left for an honest finder, which the Concordat decoded first; an accomplice who went on the Lift and left a journal or a family story.
 10. **The mission to Earth:** Partly resolved: the soldiers are told it is a data-recovery mission for pre-Lift scientific archives (see `planning/book-one.md`). The Directorate has flown survey drones over the region for eleven years (see `03-world.md`). Still open: what happened to the earlier attempts.
 11. **The Homeward's use:** How would they use the box, and how would they spread it?
 12. **The Stayers and the black box:** Partly resolved: an ordinary Stayer finds it by chance. Still open: can the Stayers read it, and what does it come to mean to them as a people?
-13. **Format:** Partly resolved: two layers, an outer engraved surface readable without power and a sealed inner data core that Concordat technology can open. Still open: the material, what exactly the engravings say, and what exactly the core holds.
+13. **Format:** Partly resolved: two layers, an outer engraved surface readable without power and a sealed inner data core that Concordat technology can open. Still open: the material, what exactly the engravings say, whether they came with the coalition's record or the insider added them so a finder could understand it, and what exactly the core holds.
 
 ## Raised by the Setting
 
