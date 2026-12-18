@@ -8,7 +8,7 @@ Renumbered after the Mars-origin lore was dropped (December 2026). Old numbers c
 
 2. **The coalition:** Who made up the coalition that released the microbe, and what was it called? How directly does today's Concordat leadership descend from it (families, institutions, both)?
 3. **The release:** Was the release reckless, a bet that went wrong, or did someone know the risk and go ahead? Was there a warning that was ignored?
-4. **Why the Lift was selective:** Who drew up the lists, and by what criteria? Did the coalition save its own first?
+4. **The Lift's scale and order:** Settled: a global, government-funded evacuation that moved most surviving humans to Mars, and Mars now far outnumbers Earth. Still open: rough numbers (Earth's peak population, deaths in the collapse, how many were lifted, Mars and Earth populations today), how long the Lift ran, who set the order of departure, and whether the coalition saved its own first.
 5. **Earth now:** How far has Earth recovered? Is the microbe gone, dormant, or still present in the deep oceans? Is the Stayers' **gray cough** a lasting effect of the gas years?
 6. **What the Concordat knows:** Does the classified circle know the full truth about the release, or only that the founders hid something the box could prove? Did the founders know Earth would eventually recover?
 7. **Mars now:** How did the pre-Lift colonies grow into Concord? What did the Lift bring, and what did it cost?

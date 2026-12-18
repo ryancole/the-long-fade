@@ -6,7 +6,7 @@ Earth became unable to sustain human civilization over roughly sixty years. Its 
 
 The collapse was not natural. Humans caused it, and the people who caused it led the Lift. See Cause of the Collapse.
 
-Pockets of human life still exist on Earth. They are scattered, fragile, and mostly unknown to Mars.
+The Lift was a global, government-funded evacuation that moved most surviving humans to Mars. Pockets of human life still exist on Earth. They are scattered, fragile, and mostly unknown to Mars.
 
 **The present:** more than 200 years after the Lift ended. No one alive on Mars remembers Earth, and to most Martians it is close to legend. The Stayers have become a distinct people over many generations.
 
@@ -20,11 +20,23 @@ The collapse is slow. Its timeline gave humanity decades to respond, which is wh
 
 ### Why Mars, and not a ruined Earth
 
-Mars is far harsher than even a dying Earth, but Earth's air and water were contaminated and the microbe was everywhere. A sealed Martian habitat was the only environment humans could fully control and keep clean. Mars colonies already existed, built in better years, and the Lift expanded them.
+Mars is far harsher than even a dying Earth, but Earth's air and water were contaminated and the microbe was everywhere. A sealed Martian habitat was the only environment humans could fully control and keep clean. Mars colonies already existed, built in better years, and gave the Lift somewhere to start.
 
 ### Who went
 
-The Lift was selective. It took engineers, scientists, the skilled, and the powerful, because a sealed world needs people who can run it. The Stayers remember it this way: "the sky people took everyone they wanted and left." Triage, and who decided it, is part of the founding crime.
+The Lift was a global evacuation, government-funded and run over decades: the largest project in human history. Most of humanity that survived the collapse went to Mars. Billions more died on Earth before or during the Lift, so the Lift drew on a shrinking population.
+
+Today Mars holds far more people than Earth. Earth's population is a small remnant.
+
+Even a global Lift had to triage. The order in which people flew, and who got the last seats before the final launch windows closed, was decided by the coalition. Triage, and who decided it, is part of the founding crime.
+
+### Who stayed
+
+- People who refused to go: they distrusted the coalition, or would not leave their land and their dead.
+- People too remote, too poor or too sick to reach a launch site in time.
+- People still waiting when the last launch windows closed.
+
+The Stayers remember it this way: "the sky people took everyone they wanted and left." From where they stood, it was true.
 
 ### How the Stayers survived
 
