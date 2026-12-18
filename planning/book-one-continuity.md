@@ -2,14 +2,15 @@
 
 The working reference for drafting. Every detail here is approved; world-level facts also live in `bible/03-world.md`.
 
-Read with: `bible/` (world lore, including `03-world.md`), `planning/book-one.md` (decisions and arcs), `planning/book-one-outline.md` (chapter beats), and `manuscript/book-one/ch01.md` (voice reference).
+Read with: `bible/` (world lore, including `03-world.md`), `planning/book-one.md` (decisions and arcs), `planning/book-one-outline.md` (chapter beats), and the Prose Style section of `bible/01-series-bible.md` (voice reference: Gary Paulsen).
 
 ---
 
 ## Style
 
 - Close third person, past tense, one POV per chapter. Stay inside that character's knowledge and vocabulary.
-- **Length:** Tob and Danek chapters run about 3,000–3,400 words. Senn chapters are short, about 1,200–1,800 words. The Wendell epilogue is about 1,000–1,500 words.
+- **Voice:** Gary Paulsen throughout (see Prose Style in `bible/01-series-bible.md`): short plain sentences, short paragraphs, the body first, tasks shown step by step, emotion understated.
+- **Length:** Tob and Danek chapters run about 2,000–2,500 words. Senn chapters are short, about 800–1,200 words. The Wendell epilogue is about 800–1,200 words.
 - **Format:** `# Chapter N: Title`, a blank line, then `POV: Name`. Scene breaks are a line with `---`. No other headings.
 - **Tone:** grim, grounded and specific. Gritty survival, costly sacrifice, and bittersweet or defiant hope. No melodrama, no speeches, no winking. Let objects, weather and bodies carry the feeling. Dialogue is spare and plain.
 - **Voices:**

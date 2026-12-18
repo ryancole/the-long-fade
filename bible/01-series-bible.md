@@ -78,9 +78,17 @@ Grim, epic, and tragic. Gritty survivalism, costly sacrifice, and bittersweet or
 
 ## Prose Style
 
-The base voice is close third person, plain and restrained. Emotion is shown through the body and small objects rather than named. Sentences are mostly full and textured, with images where they earn their place.
+The whole series is written in the style of Gary Paulsen (*Hatchet*):
 
-At the peaks (deaths, discoveries, panic, moments of decision), the prose shifts toward Gary Paulsen: short paragraphs, fragments and one-line beats, physical sensation in quick order, and one key phrase repeated until it lands. Then it returns to the base voice. The contrast is the point, so the clipped mode stays rare.
+- **Close third person, very tight.** The narration thinks in the POV character's own words and knows only what they know.
+- **Short and plain.** Short declarative sentences, simple words, and short paragraphs. Fragments and one-line paragraphs are common, not saved for the peaks.
+- **Repetition.** A key phrase or thought comes back, sometimes in italics, until it lands.
+- **The body first.** Cold, hunger, pain, fear and exhaustion are described exactly, in the order the character feels them.
+- **Process.** Tasks are shown step by step: how a thing is done, what goes wrong, and what the character learns from it.
+- **Emotion understated.** Shown through action and the body, rarely named. When it breaks through, it is brief.
+- **Spare dialogue.** Long stretches inside one person's head. Memories intrude in fragments.
+- **Little ornament.** Few metaphors, and those come from the character's own world. Danger arrives fast and is told plainly.
+- **Pace.** In panic, sentences can run on with "and." In stillness, they slow and shorten.
 
 ## Themes
 
