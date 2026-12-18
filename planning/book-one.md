@@ -15,10 +15,10 @@ Working decisions for the first book. World lore lives in `bible/`. This file ho
     - **How the community finds out:** as the danger grows, he confesses. Prinston and the Commonweal just want to be left alone and urge him to hand the box over. When he refuses the trade, he does it against his own people's wishes.
     - **What it costs him:** his mother's life. Even so, he still believes the box may be the true path to helping everyone. **How:** see "The medicine offer" below. Danek delivers an offer of medicine for the box. By then Tob has read enough of the engravings to believe it matters to everyone, and he **refuses**. She dies. He chose everyone over her and has to live with it: his own costly sacrifice, matching Danek's.
   - **Tob's home: Prinston.** A small country town surrounded by farmland and tall grass, built among the remnants of the old civilization, like farms growing through the ruins of Rome.
-  - **Where on Earth:** Massachusetts, in the hill country inland from the Atlantic coast, around the old Worcester and Merrimack Valley area (the fragment's map matches a coastline). Its dense pre-Lift research presence (universities, agricultural and ocean science) makes the data-recovery cover story plausible. The text never names the old state or country. Old place names survive in worn-down form, and every settlement name comes from an old one unless there's a specific reason to make one up: Prinston ← Princeton, Hollin's Ford ← Holden, Starling Cross ← Sterling, Tolley ← Tully (full list in `book-one-continuity.md`).
+  - **Where on Earth:** Massachusetts, in the hill country inland from the Atlantic coast, around the old Worcester and Merrimack Valley area (where the coalition's theft report points). Its dense pre-Lift research presence (universities, agricultural and ocean science) makes the data-recovery cover story plausible. The text never names the old state or country. Old place names survive in worn-down form, and every settlement name comes from an old one unless there's a specific reason to make one up: Prinston ← Princeton, Hollin's Ford ← Holden, Starling Cross ← Sterling, Tolley ← Tully (full list in `book-one-continuity.md`).
   - **Other Stayers:** the Commonweal knows of some semi-local Stayer groups beyond its own villages. It assumes there are more farther away but has no practical way to reach them (#19).
   - **Government:** Prinston belongs to **the Commonweal**, a republic of the region's villages. The other villages exist, but the story doesn't need to show them all.
-  - **Concordat insider: Director Halvard Senn, the handler on Mars.** A senior official close to the Concordat's leadership, and a **cold pragmatist**: he doesn't care what's true, only about stability and power. The clearest antagonist. One of the circle that knows about the fragment. He has concluded from it that humans lived on Mars before and left a record of something shameful. That alone is enough to threaten everything, whatever the details. Directs the mission from Mars over comms and knows more than the soldiers. His chapters give the book its Mars scenes.
+  - **Concordat insider: Director Halvard Senn, the handler on Mars.** A senior official close to the Concordat's leadership, and a **cold pragmatist**: he doesn't care what's true, only about stability and power. The clearest antagonist. One of the circle that knows about the theft report. He knows the founders' own record was stolen and hidden on Earth. That alone is enough to threaten everything, whatever the details. Directs the mission from Mars over comms and knows more than the soldiers. His chapters give the book its Mars scenes.
   - The Homeward is not a POV in Book One and has little role in it. It is a minority movement at this point, and enters only at the very end, when Wendell Ashby begins working with it.
 - **The mission on Earth:**
   - **Size:** a platoon-sized force of two or three squads under **Capt. Severin Adeyemi**, the officer on site. Measured and political, he answers to Senn's orders and has his eye on Senn's favor. Danek leads one squad.
@@ -29,7 +29,7 @@ Working decisions for the first book. World lore lives in `bible/`. This file ho
   - **Losses:** Danek loses several soldiers over the book. Earth, the Stayers, and the orders cost lives, and the losses are part of what breaks him.
   - **When he defects:** most of the squad stays loyal. Danek ends up nearly alone. The one who goes with him is Lasker.
 - **The medicine offer (sequence):** Senn's side learns first, and Danek last.
-  1. **The mission lands and searches.** Under the data-recovery cover, Adeyemi's platoon sweeps the region the fragment pointed to and makes cautious contact with the town, asking about "pre-Lift archives." Tob connects the questions to years of drones and realizes the box is what they're after.
+  1. **The mission lands and searches.** Under the data-recovery cover, Adeyemi's platoon sweeps the region the theft report points to and makes cautious contact with the town, asking about "pre-Lift archives." Tob connects the questions to years of drones and realizes the box is what they're after.
   2. **The pressure builds and Tob confesses** to the town and the republic.
   3. **Word reaches the mission, but not Danek.** Seline learns of it through her own surveillance (drones, taps, or informants). The republic does not give Tob up. She reports to Senn. Senn knows before most of the mission does.
   4. **Senn makes the offer, and Danek delivers it.** Senn authorizes medicine for the box. Seline shapes the offer, and Adeyemi sends Danek's squad to Tob's home. Danek is told only to make the trade, a good deal for them.
@@ -37,7 +37,7 @@ Working decisions for the first book. World lore lives in `bible/`. This file ho
   6. **Tob refuses, and his mother dies.** Senn shifts to force: seize the box, destroy it if necessary, silence witnesses. That order later pushes Danek over.
 - **Chapter balance:** The squad leader and the Stayer carry most chapters. The handler gets a few short, sharp chapters, about one in four or five, at key turns. Mars stays the cold, distant place orders come from.
 - **Mood on Mars:** Most of the Martian public believes Earth is uninhabitable and sees no reason to go back. The mission goes to a world that most people think is dead.
-- **Timing:** The Concordat has quietly sent survey drones or teams to Earth for years. The fragment pointed to a region, and this mission is the latest attempt. The Stayer finds the box by chance at the same time the mission arrives: the two stories collide.
+- **Timing:** The Concordat has quietly sent survey drones or teams to Earth for years. The theft report points to a region, and this mission is the latest attempt. It is already in orbit when the storm exposes the box and tears its shielded enclosure open. The record's old tracking signal leaks out faintly, the drones catch it, and the mission lands: the two stories collide because one causes the other.
 - **Why the squad leader turns:** A slow turn built across the book, escalating:
   1. The data-recovery cover story cracks.
   2. Close contact with the Stayer and his community makes it impossible to treat them as obstacles.
@@ -75,7 +75,7 @@ Working decisions for the first book. World lore lives in `bible/`. This file ho
 
 ### Director Halvard Senn: escalation, not change
 
-- **Role:** A cold pragmatist in the fragment circle. To him the truth is a destabilizing variable to be managed.
+- **Role:** A cold pragmatist in the circle that knows about the stolen record. To him the truth is a destabilizing variable to be managed.
 - **Arc:** He escalates rather than changes:
   1. **Patience:** years of quiet surveys, the data-recovery cover story, and Seline watching.
   2. **Pricing:** told by Seline that Tob has the box, he sets a price, medicine for a dying woman, from a desk on Mars.
@@ -92,4 +92,4 @@ Working decisions for the first book. World lore lives in `bible/`. This file ho
 
 ## Still Needed Before Outlining
 
-- Where and when the fragment was found (#16)
+- What exactly the coalition's theft report says (question 9)

@@ -21,7 +21,7 @@ Moved to `bible/03-world.md`: gravity training, light delay, Concord and its rin
 - **Where the core is hidden:** "COOLANT REGULATOR, AUX. 3," which runs at minus forty and is inspected every 90 days.
 - **The cover story for the logs:** Danek forced Lasker to try a scan and coil cycle, and it failed. The real transmission survives in the relay's upstream copy in orbit, a loose thread for Book Two.
 - Danek actually strikes Lasker, at Lasker's request, to sell the coercion.
-- **The trip home** takes about seven months. A second vault next to the fragment's room is readied for the box.
+- **The trip home** takes about seven months. A second vault next to the room where the theft report is kept is readied for the box.
 - Senn flags "Ashby, Wendell" for routine interview when the ship arrives, and approves a favorable note for Lasker.
 
 ## The Medicine

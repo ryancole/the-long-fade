@@ -4,7 +4,7 @@ Working name.
 
 ## What It Is (Settled)
 
-The coalition's own record of what happened, like a black box: an official government record documenting the release and what followed, kept during the collapse. Before the Lift, an insider who knew the truth had to be preserved, and had no one to blow the whistle to, stole it and hid it on Earth, away from the coalition, hoping someone else would find it.
+The coalition's own record of what happened, like a black box: an official government record documenting the release and what followed, kept during the collapse. Before the Lift, an insider who knew the truth had to be preserved, and had no one to blow the whistle to, stole it and hid it on Earth, away from the coalition, hoping someone else would find it. The thief sealed the record in a shielded enclosure, like a Faraday cage, that blocks any transmission or tracking. The coalition never found it or learned who took it.
 
 It is proof that the collapse was man-made: the coalition of governments and corporations that became the Concordat engineered and released the ocean microbe that killed Earth's seas, then called the collapse natural and led the Lift. See `01-series-bible.md`, Cause of the Collapse and The Founding Lie.
 
@@ -24,6 +24,7 @@ No side is purely heroic about it.
 
 ## Physical Form (Carried Over: Two Layers)
 
+- **Shielded enclosure:** a separate case around the box, not the engraved shell. In Book One, the storm that exposes the box tears the enclosure open after 200 years in the ground, and the record's old tracking signal leaks out faintly for the first time since the theft.
 - **Outer layer:** a durable engraved surface of text and images that can be read without power, made to outlast any digital record.
 - **Inner core:** a sealed data core inside. It can't be opened with anything on Earth now, but Concordat technology can open it, because the coalition built it and the Concordat inherited the coalition's technology.
 

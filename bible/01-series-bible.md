@@ -62,7 +62,11 @@ The coalition that released the microbe became the core of the **Mars Concordat*
 
 Before the Lift, the coalition kept its own record of what had happened: an official government record documenting the release and what followed. It is proof that the coalition released the microbe and then covered it up. An insider who knew the truth had to be preserved had no one to blow the whistle to, so they stole the record and hid it on Earth, away from the coalition, hoping someone else would find it one day. It is the relic at the center of the series. See `04-relic-black-box.md`.
 
-The Concordat has learned that the box exists and roughly where it is. That is why a government that has officially written Earth off sends a military mission back: to recover the box, learn what it holds before anyone else does, and make sure no one else ever does.
+The Concordat has learned that the box exists and roughly where it is. About 14 years before Book One, a records audit on Mars turned up the coalition's own report on the theft: its investigation into who stole the record and where it might be. The coalition tracked the record into New England, where its signal went dark: the thief had sealed it in a shielded enclosure, like a Faraday cage, that blocked any transmission or tracking. The trail went cold there. The coalition never found the record or learned who stole it, so the report points only to a region, not an exact spot.
+
+The search finally pays off because the shield fails. After 200 years in the ground, the storm that exposes the box in Book One tears the enclosure open, and the record's old tracking signal leaks out faintly for the first time since the theft. A Concordat mission is already in orbit, and its drones catch the trace. The signal is too weak and patchy to give the exact spot, so the mission still has to search on the ground.
+
+That is why a government that has officially written Earth off sends a military mission back: to recover the box, learn what it holds before anyone else does, and make sure no one else ever does.
 
 ### Author's truth vs. in-world knowledge
 

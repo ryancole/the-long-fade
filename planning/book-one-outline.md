@@ -15,13 +15,13 @@ A storm tears through Prinston overnight. At dawn Tob finds one of his fields ri
 The mission lands. Danek sees Earth for the first time: open sky, wind, grass taller than a man. Briefing under Capt. Adeyemi: this is data recovery, pre-Lift archives for Mars's ecology. We meet Lasker, Breck, and the quiet Analyst Seline. Danek knows this mission is his last real shot at promotion. That night he sends a short, personal message to Wendell over their old childhood channel. It's a running joke between them, and it plants the channel for the climax.
 
 **3. Senn: "The Circle"** *(short)*
-Mars. Senn in a sealed room with the fragment: ancient human remains with an engraved marker, their gear as advanced as anything Mars has now. The circle's conclusion is that humans lived here before and left a record of something shameful. Outside, the public believes Earth is dead and no one wants to go back. Senn opens a private line to Seline. Patience: this mission is just the latest attempt.
+Mars. Senn in a sealed room with the coalition's theft report. The circle knows the founders' own record was stolen and hidden on Earth, but not what it says. Outside, the public believes Earth is dead and no one wants to go back. Senn opens a private line to Seline. Patience: this mission is just the latest attempt.
 
 **4. Tob: "Night Work"**
 Tob studies the engravings by lamplight after Allyson sleeps. Images of the sea, of crowds, of ships. **[draft detail]** He can't read them yet. Prinston's daily life: farms in the ruins, the Commonweal's market day, healers who can do nothing more for Allyson. The drones come more often now.
 
 **5. Danek: "The Sweep"**
-The platoon sweeps the region the fragment pointed to. Earth starts taking its toll: broken weather, an unstable ruin, and **the first loss** in Danek's squad. He writes it off as the cost of the work. First contact with Prinston: careful questions about "archives."
+The platoon sweeps the region the theft report points to. Earth starts taking its toll: broken weather, an unstable ruin, and **the first loss** in Danek's squad. He writes it off as the cost of the work. First contact with Prinston: careful questions about "archives."
 
 **6. Tob: "Archives"**
 Offworlders in the town square asking about old records. Tob connects them to the drones and knows the box is what they want. That night he finally breaks part of the engravings' logic. A picture sequence shows something released into the sea and the sea dying after it. The first glimpse that the collapse was man-made. **[draft detail]**
@@ -96,6 +96,6 @@ Mars. Wendell Ashby at his cluttered bench, decoding what Danek sent. A hint tha
 
 ## Open Points in This Draft
 
-- **Where and when the fragment was found** (needed for chapter 3).
+- **The theft report:** what exactly it says (needed for chapter 3).
 - **Danek's losses:** the outline has one in chapter 5, one in chapter 7, and several in chapter 17. Names and who they are can be set while drafting.
 - **Chapter titles** are working titles.

@@ -37,7 +37,7 @@ Read with: `bible/` (world lore, including `03-world.md`), `planning/book-one.md
 
 ## Earth, Physically
 
-- **Region:** Massachusetts, in what used to be the United States: the hill country inland from the Atlantic, around the old Worcester and Merrimack Valley area. About 200 km across. It sits on the coastline matched to the fragment's map (chapter 3). The manuscript doesn't name the state, continent or country, and doesn't need to.
+- **Region:** Massachusetts, in what used to be the United States: the hill country inland from the Atlantic, around the old Worcester and Merrimack Valley area. About 200 km across. It is the region the coalition's theft report points to (chapter 3). The manuscript doesn't name the state, continent or country, and doesn't need to.
 - **The coast:** the old coastal cities, Boston among them, are partly drowned after two centuries of broken climate, and the Stayers live inland.
 - **Place names:** old names survive in worn-down form. Every settlement name comes from an old one unless there's a specific reason to make one up:
   - **Prinston** ← Princeton, a hill town under Wachusett Mountain
@@ -84,6 +84,7 @@ Read with: `bible/` (world lore, including `03-world.md`), `planning/book-one.md
 
 ## The Black Box
 
+- **The shield:** the box lay inside a shielded enclosure, like a Faraday cage, that blocked any tracking. The storm in chapter 1 tears it open, and the record's old tracking signal leaks out faintly. That is why the drones come more often in chapter 4, and why two fly over at once in chapter 5.
 - **Size and feel:** longer than a forearm, rounded corners, heavier than a stone twice its size. Dark, with a sheen like wet slate, and ice-cold to the touch. No visible seam, lid or rust.
 - **Engravings:** every surface is covered in rows of unknown script and pictures. Tob makes charcoal rubbings and copies them by hand from chapter 4 on, and keeps them after the box is gone.
 - **Key images**:
@@ -93,10 +94,10 @@ Read with: `bible/` (world lore, including `03-world.md`), `planning/book-one.md
   - **One end:** a single large circle cut deep and densely crosshatched. It is a detailed relief map of **Mars's surface**: a towering volcano, a vast canyon gash across the middle, ice at the poles. Tob sees only a strange round "map." Danek, who is Mars-born, recognizes the geography instantly in chapter 15. **That is the moment he understands.**
 - **Opening it (chapter 19):** Lasker's imaging in the dropship's systems bay finds a hidden join invisible to the eye. The shell opens. Inside is a dense core, smaller than two fists, which the lab equipment can read. Lasker reseals the shell so it looks intact. The core goes into a sealed equipment housing in the ship's systems that only Lasker services.
 
-## The Fragment (Chapter 3)
+## The Theft Report (Chapter 3)
 
-- Ancient human remains with an engraved marker. Their gear shows an advanced, technological people, as advanced as modern Mars.
-- Found about fourteen years ago, 90 meters down, by a water-survey bore crew, beneath the ice and regolith of Mars's northern plains. Kept in a sealed facility under Concordat control. The marker's engraving style matches the box, and it points to a region of Earth.
+- The coalition's own report on the theft of its record, like a police report: its investigation into who stole the record and where it might be. The coalition tracked the record into New England, where its signal went dark: the thief had sealed it in a shielded enclosure, like a Faraday cage, that blocked any transmission or tracking. The coalition never found the record or learned who stole it.
+- Found about fourteen years ago in a records audit on Mars. Kept in a sealed facility under Concordat control. It points to a region of Earth, not an exact spot.
 
 ## Mars
 

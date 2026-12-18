@@ -120,7 +120,7 @@ Senn's offices, in Concord's inner ring.
 - **Within:** Concord
 - **Search:** vault
 
-Where the fragment is kept, behind three doors. A second vault beside it is readied for the box.
+Where the theft report is kept, behind three doors. A second vault beside it is readied for the box.
 
 ## The Meridian
 - **World:** Mars

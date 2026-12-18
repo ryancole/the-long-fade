@@ -226,7 +226,7 @@ Seeds microdrones and listening devices around Prinston; reports to Senn before 
 
 ## Director Halvard Senn
 - **Side:** Mars
-- **Role:** The handler; member of the fragment circle
+- **Role:** The handler; member of the circle that knows about the stolen record
 - **POV:** yes
 - **Home:** Concord, the Directorate
 - **Fate:** Believes he has won
