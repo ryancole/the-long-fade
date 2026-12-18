@@ -2,7 +2,7 @@
 
 Working title for a military science fiction series.
 
-Status: Book One fully drafted and revised (24 chapters and an epilogue), with draft EPUB and audiobook builds. The bible covers only the premise and the world's lore.
+Status: Book One is being rewritten from scratch to match the revised bible: a man-made collapse, and the black box as the coalition's own stolen record. The first draft (24 chapters and an epilogue) was built on the dropped Mars-origin lore; it was deleted in December 2026 and remains in git history. The bible covers only the premise and the world's lore.
 
 ## Contents
 
@@ -21,7 +21,7 @@ Status: Book One fully drafted and revised (24 chapters and an epilogue), with d
 - `planning/prequel.md`: idea for a prequel about the coalition, the ignored warnings, and how the black box came to be
 - `planning/game-rts.md`: design notes for adapting Book One as a hero-led RTS campaign
 - `planning/review-log.md`: decisions made in the dashboard (created on first use)
-- `manuscript/book-one/`: chapter drafts, one file per chapter (`ch01.md`, `ch02.md`, ...). Each starts with `# Chapter N: Title` and a `POV: Name` line.
+- `manuscript/book-one/`: chapter drafts (empty until the rewrite starts), one file per chapter (`ch01.md`, `ch02.md`, ...). Each starts with `# Chapter N: Title` and a `POV: Name` line.
 - `tools/dashboard.py`: a local story dashboard (overview, review queue, story structure and arcs, who-appears-where, map of places, lore and open questions). Run `python tools/dashboard.py`; it opens http://127.0.0.1:8765/. Standard library only.
 - `tools/build_cover.py`: renders the cover art (`exports/cover-ebook.jpg`, `exports/cover-audiobook.jpg`) with headless Edge and ffmpeg; run it before the other builds
 - `tools/build_epub.py`: builds the draft EPUB into `exports/` (with the cover, if present)
