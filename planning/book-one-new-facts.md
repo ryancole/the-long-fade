@@ -68,7 +68,7 @@ Introduced while revising scene links (see `planning/book-one-but-therefore-audi
 - Senn paused the house searches in Prinston while waiting for Tob's answer, and Pell resented it.
 - Senn gave Seline a standing instruction: if Danek departs from orders, report it to Senn first, before the captain.
 - After the recovery, Senn cancelled the survey flights and recalled the drones. He left the relay on standby in Earth orbit, so its upstream copy survives.
-- The second vault reported "active, ready to receive." Senn decided to read the record himself, then push the circle to destroy the record and the marker.
+- The second vault reported "active, ready to receive." Senn decided to read the record himself, then push the circle to destroy the record.
 - Wendell's shop is in the **third ring**, where he and Danek grew up (about 40,000 people). Homeward leaflets turn up there, and Senn notices the overlap and dismisses it. (The draft first had the ninth ring; changed to keep the low-numbered rings as the poor ones.)
 - The drone used for the flag is "drone six."
 
@@ -87,6 +87,6 @@ Introduced while revising scene links (see `planning/book-one-but-therefore-audi
 **Prinston**
 - Tob kept a rubbing from the Ford trip and didn't show it. A lean, quick-eyed man runs the eastern family's table.
 - Tob planned to hide the box in the old foundations past the long wall (chapter 8), then in the hill ruins (chapter 16). Both plans failed.
-- Allyson saw the rubbings, including the sun and rings, but never the box.
+- Allyson saw the rubbings but never the box.
 - After the burial, Oswin closed the Wends' tally at the common store.
 - Brannoch banned all talk of the box in front of Lin on day 12.

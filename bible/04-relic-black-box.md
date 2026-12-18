@@ -24,8 +24,8 @@ No side is purely heroic about it.
 
 ## Physical Form (Carried Over: Two Layers)
 
-- **Shielded enclosure:** a separate case around the box, not the engraved shell. In Book One, the storm that exposes the box tears the enclosure open after 200 years in the ground, and the record's old tracking signal leaks out faintly for the first time since the theft.
-- **Outer layer:** a durable engraved surface of text and images that can be read without power, made to outlast any digital record.
+- **Shielded enclosure:** a separate case around the box, not the engraved shell. In Book One, the storm that exposes the box tears the enclosure open after 200 years in the ground, and the record's old tracking signal leaks out faintly for the first time since the theft. Buried again in a root cellar, it goes quiet: the earth blocks the weak signal.
+- **Outer layer:** text and pictures the thief carved into the coalition-made shell before hiding it, so a finder with no technology could still learn the truth. The text is old written English. A Stayer can read it only partly, because the Stayers' English has drifted and many words name things they have never seen. A Martian reads it easily.
 - **Inner core:** a sealed data core inside. It can't be opened with anything on Earth now, but Concordat technology can open it, because the coalition built it and the Concordat inherited the coalition's technology.
 
 Who the insider was, what exactly the engravings say, and what the core holds are open (see `06-open-questions.md`).

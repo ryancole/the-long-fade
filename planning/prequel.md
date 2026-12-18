@@ -8,7 +8,7 @@ The story of the coalition from the inside: the decision to release the microbe,
 
 - **Lead:** someone inside the coalition who is scared of what the release will do.
 - **The black box:** the coalition's own official record of what happened. The insider knows the truth has to be preserved but has no one to blow the whistle to, so they steal the record and hide it on Earth, away from the coalition, hoping someone else will find it.
-- **Arc:** the warnings are raised and ignored, the release goes ahead, the seas start to die, and the insider steals the record and hides it.
+- **Arc:** the warnings are raised and ignored, the release goes ahead, the seas start to die, and the insider steals the record, carves the truth into its shell in words and pictures so anyone could understand it, and hides it.
 - **Link to the series:** the insider seals the record in a shielded enclosure, like a Faraday cage, so it can't be tracked. The coalition investigates the theft and tracks the record into New England, where its signal goes dark. It never finds the record or learns who stole it, and it documents all of this in a report. About 200 years later, a records audit on Mars turns up that report (open question 9).
 
 ## Open Questions It Would Settle

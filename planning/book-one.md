@@ -37,7 +37,7 @@ Working decisions for the first book. World lore lives in `bible/`. This file ho
   6. **Tob refuses, and his mother dies.** Senn shifts to force: seize the box, destroy it if necessary, silence witnesses. That order later pushes Danek over.
 - **Chapter balance:** The squad leader and the Stayer carry most chapters. The handler gets a few short, sharp chapters, about one in four or five, at key turns. Mars stays the cold, distant place orders come from.
 - **Mood on Mars:** Most of the Martian public believes Earth is uninhabitable and sees no reason to go back. The mission goes to a world that most people think is dead.
-- **Timing:** The Concordat has quietly sent survey drones or teams to Earth for years. The theft report points to a region, and this mission is the latest attempt. It is already in orbit when the storm exposes the box and tears its shielded enclosure open. The record's old tracking signal leaks out faintly, the drones catch it, and the mission lands: the two stories collide because one causes the other.
+- **Timing:** The Concordat has quietly sent survey drones or teams to Earth for years. The theft report points to a region, and this mission is the latest attempt. It is already in orbit when the storm exposes the box and tears its shielded enclosure open. The record's old tracking signal leaks out faintly, the drones catch it, and the mission lands: the two stories collide because one causes the other. Once Tob hides the box in his root cellar, the earth over it blocks the signal. The drones caught it only while the box lay in the open field, and it was too faint to fix a spot: only somewhere near Prinston.
 - **Why the squad leader turns:** A slow turn built across the book, escalating:
   1. The data-recovery cover story cracks.
   2. Close contact with the Stayer and his community makes it impossible to treat them as obstacles.
@@ -48,7 +48,7 @@ Working decisions for the first book. World lore lives in `bible/`. This file ho
   - **How it gets through:** an old private channel: an off-book frequency or code the two set up long ago, hidden among routine traffic.
 - **Cover story:** The soldiers are told the mission is data recovery: retrieving pre-Lift scientific archives that could help Mars's ecology.
 - **The black box in Book One:**
-  - **Outer layer:** the engravings reveal that the collapse was man-made. The Stayer studies them, and the reader learns it through him.
+  - **Outer layer:** the thief's engravings reveal that the collapse was man-made. The Stayer can read them only partly and studies them, and the reader learns it through him.
   - **Inner core:** the squad leader opens it near the end. We see his reaction, but the contents are **not shown on the page**. Who did it, what they knew and the warnings they ignored stay hidden until a later book, so "cause only" holds.
   - **The outer shell:** the Concordat takes it back to Mars, believing it's the whole thing and not knowing the core is gone.
   - **At the end:** the core goes to Mars as physical proof. Danek lets himself be captured on purpose. Lasker's part in the defection goes undetected: Danek stages it to look as if he coerced Lasker, and Lasker scrubs the logs and core-opening records, a plan they make together. Lasker hides the core inside the ship's systems, in a sealed equipment housing only the tech touches, and smuggles it home. On Mars, Lasker (free) and the friend will work together while Danek is held (sets up Book Two).

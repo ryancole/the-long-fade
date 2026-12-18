@@ -9,16 +9,16 @@ Built from `planning/book-one.md`. Three acts, 24 chapters plus an epilogue.
 ## Act I: Arrival
 
 **1. Tob: "The Field"**
-A storm tears through Prinston overnight. At dawn Tob finds one of his fields ripped open, and something made in the mud: the black box, its surface covered in engravings. His mother Allyson is coughing worse than last week. A drone passes high overhead, as they have for years. He hides the box in the root cellar and tells no one.
+A storm tears through Prinston overnight. At dawn Tob finds one of his fields ripped open, and something made in the mud: the black box, its surface covered in engravings, lying among the split pieces of a metal casing. **[draft detail]** His mother Allyson is coughing worse than last week. A drone passes high overhead, as they have for years, then another. He hides the box in the root cellar and tells no one. (The broken casing was the shield. While the box lies in the open, its old signal leaks out, and the drones catch it.)
 
 **2. Danek: "Descent"**
-The mission lands. Danek sees Earth for the first time: open sky, wind, grass taller than a man. Briefing under Capt. Adeyemi: this is data recovery, pre-Lift archives for Mars's ecology. We meet Lasker, Breck, and the quiet Analyst Seline. Danek knows this mission is his last real shot at promotion. That night he sends a short, personal message to Wendell over their old childhood channel. It's a running joke between them, and it plants the channel for the climax.
+After a long wait in orbit, the order to land comes suddenly, a day after a storm passes below, with no reason given. **[draft detail]** The mission lands. Danek sees Earth for the first time: open sky, wind, grass taller than a man. Briefing under Capt. Adeyemi: this is data recovery, pre-Lift archives for Mars's ecology. We meet Lasker, Breck, and the quiet Analyst Seline. Danek knows this mission is his last real shot at promotion. That night he sends a short, personal message to Wendell over their old childhood channel. It's a running joke between them, and it plants the channel for the climax.
 
 **3. Senn: "The Circle"** *(short)*
-Mars. Senn in a sealed room with the coalition's theft report. The circle knows the founders' own record was stolen and hidden on Earth, but not what it says. Outside, the public believes Earth is dead and no one wants to go back. Senn opens a private line to Seline. Patience: this mission is just the latest attempt.
+Mars. Senn in a sealed room with the coalition's theft report. The circle knows the founders' own record was stolen and hidden on Earth, but not what it says. Outside, the public believes Earth is dead and no one wants to go back. After eleven years of drone flights with nothing to show, a faint trace: the record's signal, caught for a few hours after a storm, somewhere near a Stayer settlement. It went quiet again, but it was enough. Senn ordered the landing. He opens a private line to Seline: find it.
 
 **4. Tob: "Night Work"**
-Tob studies the engravings by lamplight after Allyson sleeps. Images of the sea, of crowds, of ships. **[draft detail]** He can't read them yet. Prinston's daily life: farms in the ruins, the Commonweal's market day, healers who can do nothing more for Allyson. The drones come more often now.
+Tob studies the engravings by lamplight after Allyson sleeps. Images of the sea, of crowds, of ships. **[draft detail]** He can read only some of the old words. Prinston's daily life: farms in the ruins, the Commonweal's market day, healers who can do nothing more for Allyson. The drones come more often now.
 
 **5. Danek: "The Sweep"**
 The platoon sweeps the region the theft report points to. Earth starts taking its toll: broken weather, an unstable ruin, and **the first loss** in Danek's squad. He writes it off as the cost of the work. First contact with Prinston: careful questions about "archives."
@@ -55,7 +55,7 @@ Allyson dies. The town blames Tob, quietly. He is grieving and alone, and holds 
 The refusal reaches Mars. Senn doesn't hesitate: seize the box, destroy it if necessary, and silence witnesses. The order goes to Adeyemi. Senn feels the satisfaction of a problem being simplified.
 
 **15. Danek: "The Engravings"**
-Danek goes back to Prinston alone and finds Tob at his mother's grave. In grief and anger, Tob shows him what she died for: the engravings. Danek understands them. The collapse was man-made, his own founders caused it, and he was sent to bury that (**turn step 3**; step 2, the Stayers becoming people, has been building since chapter 10).
+Danek goes back to Prinston alone and finds Tob at his mother's grave. In grief and anger, Tob shows him what she died for: the engravings. Danek reads the old words Tob could only half read, and understands them. The collapse was man-made, his own founders caused it, and he was sent to bury that (**turn step 3**; step 2, the Stayers becoming people, has been building since chapter 10).
 
 **16. Tob: "The Commonweal Decides"**
 Two men keeping secrets have recognized something in each other. Then the Commonweal decides to hand the box over behind Tob's back to save the town. Tob runs with it, and the soldiers are already moving. *(End of Act II.)*

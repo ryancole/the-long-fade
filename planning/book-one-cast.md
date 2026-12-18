@@ -23,7 +23,7 @@ In his thirties, rural, physical and patient. Thinks in weather, soil, work and 
 - **Fate:** Dies of the gray cough (chapter 13)
 - **Search:** Allyson, Ma
 
-Sixty-one. Tells the community's old stories, many about Tob's late father. Saw the rubbings, including the sun and rings, but never the box.
+Sixty-one. Tells the community's old stories, many about Tob's late father. Saw the rubbings but never the box.
 
 ## Corin Wend
 - **Side:** Stayers

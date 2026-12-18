@@ -32,7 +32,7 @@ Read with: `bible/` (world lore, including `03-world.md`), `planning/book-one.md
 ## Timeline and Setting
 
 - **Present:** more than 200 years after the Lift. No one alive on Mars remembers Earth.
-- **The Stayers' folk memory:** the Lift was when "the sky people took everyone they wanted and left," and the sky people went to **the red star**, Mars as seen in the night sky. This matters in chapter 11: the engravings show people coming *from* the red star, the reverse of the story Tob grew up with.
+- **The Stayers' folk memory:** the Lift was when "the sky people took everyone they wanted and left," and the sky people went to **the red star**, Mars as seen in the night sky. This matters in chapter 11: the engravings show that the people who left caused the collapse before they went, which turns the story Tob grew up with on its head.
 - **Mission length on Earth:** about five to six weeks from landing to departure.
 - **Earth–Mars communication:** light delay of roughly 3–22 minutes each way. No live conversation. Orders go as encrypted packets through a relay satellite the mission places in orbit. Senn's chapters reflect the lag: he sends orders and waits.
 
@@ -85,14 +85,16 @@ Read with: `bible/` (world lore, including `03-world.md`), `planning/book-one.md
 
 ## The Black Box
 
-- **The shield:** the box lay inside a shielded enclosure, like a Faraday cage, that blocked any tracking. The storm in chapter 1 tears it open, and the record's old tracking signal leaks out faintly. That is why the drones come more often in chapter 4, and why two fly over at once in chapter 5.
+- **The shield:** the box lay inside a shielded enclosure, like a Faraday cage, that blocked any tracking. The storm in chapter 1 tears it open, and the record's old tracking signal leaks out faintly. That is why the drones come more often in chapter 4, and why two fly over at once in chapter 5. Once Tob hides the box in his root cellar, the earth over it blocks the signal. The drones caught it only while the box lay in the open field, and it was too faint to fix a spot: only somewhere near Prinston. The mission still needs people to find Tob, which is why Seline's surveillance matters in chapter 9.
 - **Size and feel:** longer than a forearm, rounded corners, heavier than a stone twice its size. Dark, with a sheen like wet slate, and ice-cold to the touch. No visible seam, lid or rust.
-- **Engravings:** every surface is covered in rows of unknown script and pictures. Tob makes charcoal rubbings and copies them by hand from chapter 4 on, and keeps them after the box is gone.
-- **Key images**:
-  - **Top:** a small circle and a larger circle, with a curving arrow from the small one to the large (Mars to Earth).
-  - **A diagram of the sun with its worlds in order.** The fourth world is marked and connected by the arrow to the third. Tob eventually counts the order and realizes the marked world is the red star.
-  - **Figures:** crowds of people, ships, and figures arriving.
-  - **One end:** a single large circle cut deep and densely crosshatched. It is a detailed relief map of **Mars's surface**: a towering volcano, a vast canyon gash across the middle, ice at the poles. Tob sees only a strange round "map." Danek, who is Mars-born, recognizes the geography instantly in chapter 15. **That is the moment he understands.**
+- **Engravings:** the thief carved them into the coalition-made shell before hiding it, so a finder with no technology could still learn the truth. Every surface is covered in rows of old written English and pictures. Tob makes charcoal rubbings and copies them by hand from chapter 4 on, and keeps them after the box is gone.
+- **The text:** Tob can read it only partly. The Stayers' English has drifted over 200 years, and many of the words name things no Stayer has ever seen. He knows some words and works out more over the weeks. Danek reads it easily: Mars still uses those words. In chapter 15 he reads what Tob could only half read. **That is the moment he understands.**
+- **The pictures:** **[draft detail]**
+  - ships releasing something into the sea, and the sea dying after it
+  - gray clouds rising off the water over coastal towns
+  - people moving inland, away from the coasts
+  - ships rising toward the red star
+- What exactly the text says is open (`bible/06-open-questions.md`, question 13).
 - **Opening it (chapter 19):** Lasker's imaging in the dropship's systems bay finds a hidden join invisible to the eye. The shell opens. Inside is a dense core, smaller than two fists, which the lab equipment can read. Lasker reseals the shell so it looks intact. The core goes into a sealed equipment housing in the ship's systems that only Lasker services.
 
 ## The Theft Report (Chapter 3)
