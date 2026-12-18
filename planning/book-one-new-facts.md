@@ -88,7 +88,7 @@ Introduced while tightening scene links in the first draft (the rule is now in `
 - Tob planned to hide the box in the old foundations past the long wall (chapter 8), then in the hill ruins (chapter 16). Both plans failed.
 - Allyson never saw the box.
 - After the burial, Oswin closed the Wends' tally at the common store.
-- Brannoch banned all talk of the box in front of Lin on day 12.
+- Brannoch banned all talk of the box in front of Lin on day 16, after Tob's confession. (The first draft had day 12; moved because the town first hears of the box on day 16.)
 
 ## Added in the Rewrite
 
@@ -104,66 +104,65 @@ Introduced while drafting the rewrite. Unreviewed lines carry a marker.
 - The root cellar is six steps down; the trapdoor is under the kitchen table and lifts by an iron ring. The gap behind the shelf is where the old wall stones settled and bowed away.
 - Tob carried the box home in a potato sack and left the sack over it in the gap. Allyson was in the yard when he came back, so he set it behind the woodpile first.
 
-**Timeline of the rewrite (chapters 2–23)**
-- Day 9: first contact at the arch and under the Fingers. Day 13: the captain's second visit. Day 15: the skirmish in the Cranes' pasture. Day 16: farm searches, and Tob's confession at dusk. **[draft detail]**
-- Day 17: Danek brings the offer. Day 18: Tob refuses in the morning; Senn's force order goes that evening; rain starts that night. **[draft detail]**
-- Day 21: Allyson dies before dawn and is buried that afternoon. Day 23: Danek's visit to the grave and the cellar. **[draft detail]**
-- Night of day 23 into day 24: the Commonweal votes, Pim warns Tob, Tob reaches the hollow. Day 24, sunset: the raid. Danek is taken at dawn on day 25. **[draft detail]**
-- Day 36: the dropship lifts at 1740 local, about five weeks after landing. Tob tells the town about four days later. **[draft detail]**
-- Conflict to settle: the approved fact "Brannoch banned all talk of the box in front of Lin on day 12" no longer fits, because the town first hears of the box on day 16. **[draft detail: needs a decision]**
+**Timeline of the rewrite (chapters 2–23)** (approved 2026-12-18, with everything below)
+- Day 9: first contact at the arch and under the Fingers. Day 13: the captain's second visit. Day 15: the skirmish in the Cranes' pasture. Day 16: farm searches, and Tob's confession at dusk.
+- Day 17: Danek brings the offer. Day 18: Tob refuses in the morning; Senn's force order goes that evening; rain starts that night.
+- Day 21: Allyson dies before dawn and is buried that afternoon. Day 23: Danek's visit to the grave and the cellar.
+- Night of day 23 into day 24: the Commonweal votes, Pim warns Tob, Tob reaches the hollow. Day 24, sunset: the raid. Danek is taken at dawn on day 25.
+- Day 36: the dropship lifts at 1740 local, about five weeks after landing. Tob tells the town about four days later.
 
 **Chapter 2**
-- The *Meridian* waited nineteen days in orbit. The drop order came at 0410 ship time with ninety minutes' notice and no reason given. **[draft detail]**
-- Wendell modified Danek's gray maintenance handset six years ago. Their band is a service channel for a pump not built in forty years; as boys they strung wire between two hab blocks. **[draft detail]**
-- Breck collapses carrying a crate alone on landing day; that is the source of the ten-on, ten-off rule. **[draft detail]**
-- Adeyemi tells the platoon at the first briefing that survey has long known of "a few hundred" survivors' descendants. **[draft detail]**
+- The *Meridian* waited nineteen days in orbit. The drop order came at 0410 ship time with ninety minutes' notice and no reason given.
+- Wendell modified Danek's gray maintenance handset six years ago. Their band is a service channel for a pump not built in forty years; as boys they strung wire between two hab blocks.
+- Breck collapses carrying a crate alone on landing day; that is the source of the ten-on, ten-off rule.
+- Adeyemi tells the platoon at the first briefing that survey has long known of "a few hundred" survivors' descendants.
 
 **Chapter 3**
-- The theft report is sixty-one pages, kept in a steel drawer in a room that has never touched a network. Its last line: "The material must be presumed intact." **[draft detail]**
-- Four living people carry the vault's third key; they are the circle. Senn inherited the drone program in its third year. **[draft detail]**
-- The trace lasted a little under four hours and could be placed only within an area eight kilometers across. **[draft detail]**
-- Senn's instruction to Seline: watch who goes quiet and who stops looking up. **[draft detail]**
+- The theft report is sixty-one pages, kept in a steel drawer in a room that has never touched a network. Its last line: "The material must be presumed intact."
+- Four living people carry the vault's third key; they are the circle. Senn inherited the drone program in its third year.
+- The trace lasted a little under four hours and could be placed only within an area eight kilometers across.
+- Senn's instruction to Seline: watch who goes quiet and who stops looking up.
 
 **Chapter 4**
-- The box blunts a file and turns the edge of a cold chisel; it takes no mark. **[draft detail]**
-- Allyson's family story of the Lift: the sky tore every few days for years, then stopped. **[draft detail]**
-- Oswin Tull had four spare panes; more come with the Tolley carters in the fall. Tob stakes a new channel with willow at the top bend of the low field. **[draft detail]**
-- Marrit Fen comes up to Prinston every market day, has a bad hip, and listens to chests through a wooden cup. She has strengthened the tincture twice and now gives Allyson one winter. **[draft detail]**
-- The watchers make a thin steady note when low, "like a wet finger on the rim of a cup." **[draft detail]**
+- The box blunts a file and turns the edge of a cold chisel; it takes no mark.
+- Allyson's family story of the Lift: the sky tore every few days for years, then stopped.
+- Oswin Tull had four spare panes; more come with the Tolley carters in the fall. Tob stakes a new channel with willow at the top bend of the low field.
+- Marrit Fen comes up to Prinston every market day, has a bad hip, and listens to chests through a wooden cup. She has strengthened the tincture twice and now gives Allyson one winter.
+- The watchers make a thin steady note when low, "like a wet finger on the rim of a cup."
 
 **Chapters 5–7**
-- Tenn dies in a pre-Lift food cellar, a room of jars, after a fall of about four meters. Seline's squares creep west toward the smoke each day. **[draft detail]**
-- Orrin and Kotto are twenty-two. Kotto's heart trouble is not in his file; Orrin covered for him in the training ring. **[draft detail]**
-- The skirmish: Second Squad sets the scanner in Odo Crane's goat pasture; Breck grabs Odo's arm; one shot from the grass to the north kills Marsh. Blood trail to the creek, no body, no rifle. **[draft detail]**
-- A dead bird is hung on a carrier's tow hook the day before. Three Prinston families still keep an old long gun. **[draft detail]**
+- Tenn dies in a pre-Lift food cellar, a room of jars, after a fall of about four meters. Seline's squares creep west toward the smoke each day.
+- Orrin and Kotto are twenty-two. Kotto's heart trouble is not in his file; Orrin covered for him in the training ring.
+- The skirmish: Second Squad sets the scanner in Odo Crane's goat pasture; Breck grabs Odo's arm; one shot from the grass to the north kills Marsh. Blood trail to the creek, no body, no rifle.
+- A dead bird is hung on a carrier's tow hook the day before. Three Prinston families still keep an old long gun.
 
 **Chapters 8–11**
-- The hollow: a sunken foundation, shoulder deep, with a fallen slab in one corner. **[draft detail]**
-- Pell's First Squad wrecks the Cranes' barn; Odo falls when a soldier takes the loft ladder away. **[draft detail]**
-- Lasker's scanner reads the pocket in the low field's clay and the void under the Wend kitchen; Danek stops the scan because houses are off the list. **[draft detail]**
-- Allyson has had the cough six years. She guesses Tob is hiding something and tells him to confess. Brannoch gives him three days. **[draft detail]**
-- Seline's listener on the Fingers is the size of a seed, placed on the first visit. **[draft detail]**
-- Allyson's story, from Corin's family: a woman walked forty days inland to "the great field at Wooster," was told to wait for the next ship, and was left. Corin's line: "They never did come back for the paper." **[draft detail]**
-- Brannoch refuses to break into a house with a dying woman in it, which is why the council waits. **[draft detail]**
+- The hollow: a sunken foundation, shoulder deep, with a fallen slab in one corner.
+- Pell's First Squad wrecks the Cranes' barn; Odo falls when a soldier takes the loft ladder away.
+- Lasker's scanner reads the pocket in the low field's clay and the void under the Wend kitchen; Danek stops the scan because houses are off the list.
+- Allyson has had the cough six years. She guesses Tob is hiding something and tells him to confess. Brannoch gives him three days.
+- Seline's listener on the Fingers is the size of a seed, placed on the first visit.
+- Allyson's story, from Corin's family: a woman walked forty days inland to "the great field at Wooster," was told to wait for the next ship, and was left. Corin's line: "They never did come back for the paper."
+- Brannoch refuses to break into a house with a dying woman in it, which is why the council waits.
 
 **Chapters 12–16**
-- The survey drones each carry one receiver tuned to one band. **[draft detail]**
-- Oyama signed for twelve hand thermal charges at 2100; Senn's order arrived at 2340. **[draft detail]**
-- Marrit leaves a second, dark bottle "for when she's frightened," six drops. Allyson's last words are about the low field. **[draft detail]**
-- Senn's order has five numbered items, including a cover story for the platoon: a contaminated archive, and a settlement that attacked the recovery party. **[draft detail]**
-- Danek pulled three Directorate escort details in his twenties, which is how he knows the case. The cold is the lining; couriers wore gloves. **[draft detail]**
-- Grane has a wife in the fourth ring and four years to his pension. **[draft detail]**
-- Tob moves the box in Corin's barrow; the wheel splits on the creek path below the burying ground, and the barrow is what points the drone to the hollow. **[draft detail]**
+- The survey drones each carry one receiver tuned to one band.
+- Oyama signed for twelve hand thermal charges at 2100; Senn's order arrived at 2340.
+- Marrit leaves a second, dark bottle "for when she's frightened," six drops. Allyson's last words are about the low field.
+- Senn's order has five numbered items, including a cover story for the platoon: a contaminated archive, and a settlement that attacked the recovery party.
+- Danek pulled three Directorate escort details in his twenties, which is how he knows the case. The cold is the lining; couriers wore gloves.
+- Grane has a wife in the fourth ring and four years to his pension.
+- Tob moves the box in Corin's barrow; the wheel splits on the creek path below the burying ground, and the barrow is what points the drone to the hollow.
 
 **Chapters 17–23 and the epilogue**
-- The carriers break the old arch going in. Tam Hesketh kills Grane with a hay fork; Ansel Roe and his wife were on the list; Bet Dunmore ran back for a kitten. **[draft detail]**
-- Danek steps in front of Breck's rifle to save Garrow, and frees nine listed people at the well, Brannoch among them. **[draft detail]**
-- Opening the case: Lasker finds the join by following the tags' leak with a hand probe, then draws eight internal latches with the bench field coil. The lid reseats and relocks with no visible line. **[draft detail]**
-- Contents: gray card folders, a little over four hundred pages, and a rack of palm-sized data stores. The seal on the cover shares elements with the bronze over Concord's concourse. **[draft detail]**
-- Danek destroys the handset after the send. The transmission takes about an hour, hidden as telemetry. **[draft detail]**
-- Danek tells Tob at Allyson's grave, before dawn; they exchange first names. Danek turns his locator back on as he walks out. **[draft detail]**
-- Breck strikes Danek with his rifle butt when he is taken. **[draft detail]**
-- After the raid: about thirty houses burned; the mill, the common store and the Fingers stand. Nineteen of the twenty-three listed survive. Tob sleeps in the Lyles' mill loft, then builds a sod hut at the low field. **[draft detail]**
-- The box goes home inside the gray specimen case. The carriers and the wire are left on the ridge. **[draft detail]**
-- Wendell's shop is one compartment, four meters by three, on the third ring's lower concourse. The message hides in every ninth telemetry reading, keyed to the serial number of a dead pump. **[draft detail]**
-- The Homeward leaflet gives a meeting time and a compartment near the water plant. **[draft detail]**
+- The carriers break the old arch going in. Tam Hesketh kills Grane with a hay fork; Ansel Roe and his wife were on the list; Bet Dunmore ran back for a kitten.
+- Danek steps in front of Breck's rifle to save Garrow, and frees nine listed people at the well, Brannoch among them.
+- Opening the case: Lasker finds the join by following the tags' leak with a hand probe, then draws eight internal latches with the bench field coil. The lid reseats and relocks with no visible line.
+- Contents: gray card folders, a little over four hundred pages, and a rack of palm-sized data stores. The seal on the cover shares elements with the bronze over Concord's concourse.
+- Danek destroys the handset after the send. The transmission takes about an hour, hidden as telemetry.
+- Danek tells Tob at Allyson's grave, before dawn; they exchange first names. Danek turns his locator back on as he walks out.
+- Breck strikes Danek with his rifle butt when he is taken.
+- After the raid: about thirty houses burned; the mill, the common store and the Fingers stand. Nineteen of the twenty-three listed survive. Tob sleeps in the Lyles' mill loft, then builds a sod hut at the low field.
+- The box goes home inside the gray specimen case. The carriers and the wire are left on the ridge.
+- Wendell's shop is one compartment, four meters by three, on the third ring's lower concourse. The message hides in every ninth telemetry reading, keyed to the serial number of a dead pump.
+- The Homeward leaflet gives a meeting time and a compartment near the water plant.
