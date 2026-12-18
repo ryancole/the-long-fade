@@ -1,8 +1,8 @@
 # Book One: Chapter Outline (Draft)
 
-Built from `planning/book-one.md`. Three acts, 24 chapters plus an epilogue.
+Built from `planning/book-one.md`. Three acts, 23 chapters plus an epilogue.
 
-**POV count:** Tob 10, Danek 9, Senn 5 (about one chapter in five). One POV per chapter. The epilogue is Wendell's, the only exception to the three-POV rule.
+**POV count:** Tob 9, Danek 9, Senn 5 (about one chapter in five). One POV per chapter. The epilogue is Wendell's, the only exception to the three-POV rule.
 
 ---
 
@@ -65,27 +65,24 @@ Two men keeping secrets have recognized something in each other. Then the Common
 ## Act III: The Signal
 
 **17. Danek: "The Raid"**
-The raid on Prinston. Stayer resistance costs **several more of Danek's soldiers**. Adeyemi relays Senn's full order: destroy and silence. Breck is ready to carry it out. Danek breaks (**turn step 4**). He protects villagers, and gets to the box first.
+The raid on Prinston. Stayer resistance costs **several more of Danek's soldiers**. Adeyemi relays Senn's full order: destroy and silence. Breck is ready to carry it out. Danek breaks (**turn step 4**). He protects villagers while parts of Prinston burn. He finds Tob in the hollow before the other squads do and takes the box from him. Tob fights him for it, not knowing whether he is being robbed or saved.
 
-**18. Tob: "Burning"**
-The raid from the Stayers' side. Parts of Prinston burn. Tob fights to keep the box and loses it to Danek. He doesn't know whether he's been robbed or saved.
-
-**19. Danek: "The Documents"**
+**18. Danek: "The Documents"**
 At the ship, Lasker has reached the truth on his own. Together they open the sealed case with the ship's equipment. Inside are the coalition's documents: printed files and data storage. Danek reads enough to understand: the founders knew the release was risky, were warned, went ahead anyway, and caused the collapse. We see his reaction, not the details. They scan the documents, and he broadcasts them to Wendell over their childhood channel, the same one from chapter 2.
 
-**20. Senn: "Contained"** *(short)*
+**19. Senn: "Contained"** *(short)*
 Senn learns there's a defector and the box is in play. He issues orders to contain it. He knows nothing about the broadcast or a copy.
 
-**21. Danek: "Surrender"**
-Danek and Lasker put their plan into action. Danek stages it to look as if he forced Lasker. Lasker scrubs the logs and hides a copy of the scans in an equipment housing only he touches. Danek flees with the box, the documents back inside. Before he is taken, he finds Tob and tells him what the box held. Then he lets himself be taken; Breck is among those who take him. The ship lifts for Mars.
+**20. Danek: "Surrender"**
+Danek and Lasker put their plan into action. Danek stages it to look as if he forced Lasker. Lasker scrubs the logs and hides a copy of the scans in an equipment housing only he touches. Danek flees with the box, the documents back inside. Before he is taken, he finds Tob and tells him what the box held. The chapter ends as he walks out to be taken.
 
-**22. Tob: "What Remains"**
-Aftermath in Prinston. Tob watches Danek brought in under guard, and soldiers carry the box to the ship. He never saw inside it, but he has what Danek told him, and what it cost him. He decides that what he learned will not stay buried.
+**21. Tob: "What Remains"**
+Aftermath in Prinston. Tob watches Danek taken, Breck among the soldiers who take him, and the box carried to the ship. He never saw inside it, but he has what Danek told him, and what it cost him. He decides that what he learned will not stay buried.
 
-**23. Senn: "Satisfaction"** *(short)*
-The box is secured and the defector is in custody. Senn believes he has won. The reader knows a copy is in Lasker's housing and the truth is already on Mars.
+**22. Senn: "Satisfaction"** *(short)*
+The box is secured, the defector is in custody, and the dropship lifts for the *Meridian*. Senn believes he has won. The reader knows a copy is in Lasker's housing and the truth is already on Mars.
 
-**24. Tob: "The Sky"**
+**23. Tob: "The Sky"**
 Tob alone among the ruins and the tall grass, no drone overhead for the first time in years. He has lost his mother, the box, and his standing, and kept the truth. He begins telling it. Earth isn't silent anymore.
 
 **Epilogue: Wendell**
@@ -97,5 +94,4 @@ Mars. Wendell Ashby at his cluttered bench, decoding what Danek sent. A hint tha
 ## Open Points in This Draft
 
 - **The theft report:** what exactly it says (needed for chapter 3).
-- **Danek's losses:** the outline has one in chapter 5, one in chapter 7, and several in chapter 17. Names and who they are can be set while drafting.
 - **Chapter titles** are working titles.

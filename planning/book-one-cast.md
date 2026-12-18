@@ -72,7 +72,7 @@ Husband of Jenny, father of Wil and Pim.
 - **Side:** Stayers
 - **Role:** The Cranes' elder son
 - **Home:** Prinston
-- **Fate:** Killed in the raid when the barn burns (chapters 17–18)
+- **Fate:** Killed in the raid when the barn burns (chapter 17)
 - **Search:** Wil
 
 Seventeen. Kills Orrin and Kotto from the barn loft.

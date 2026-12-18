@@ -16,7 +16,7 @@ Moved to `bible/03-world.md`: gravity training, light delay, Concord and its rin
 - **Breck** is 20. **Grane** is 41 and has served with Danek six years. **Tenn** has a sister. **Kotto** has heart trouble.
 - **Pell** and **Oyama** are both women.
 - **The containment case (chapter 12):** a "specimen" case, 60×35×25 cm, with a built-in thermal charge and two keys, the captain's and a remote Directorate key. The return mass budget allows only 40 kg of recovered material.
-- **Senn's orders (chapter 14):** "silence witnesses," plus destruction of all copies.
+- **Senn's orders (chapter 14):** seize the box, destroy it if necessary, and "silence witnesses."
 - **Seline's witness list** has 23 names.
 - **Where Lasker hides the copy:** "COOLANT REGULATOR, AUX. 3," which runs at minus forty and is inspected every 90 days.
 - **The cover story for the logs:** Danek forced Lasker to try a scan and coil cycle, and it failed. The real transmission survives in the relay's upstream copy in orbit, a loose thread for Book Two.
@@ -39,7 +39,7 @@ Moved to `bible/03-world.md`: gravity training, light delay, Concord and its rin
   - Wil, 17, who kills Orrin and Kotto from the barn loft and dies when the barn burns
   - Pim, 14
 - **Others:** Brannoch (walks with a stick; granddaughter Lin, 6), Oswin Tull (keeps the common store), old Wena Tull, Hew Bannet, Garret Lyle from the mill and "the Lyle boys," the Pellams, Hal Dunmore and his nephews, and Garrow (an assembly member from Hollin's Ford).
-- **Stayer dead in the raid (chapter 17/18):** Wil Crane, Ansel Roe and his wife, Tam Hesketh, an unnamed man from Hollin's Ford, and Bet Dunmore, 9.
+- **Stayer dead in the raid (chapter 17):** Wil Crane, Ansel Roe and his wife, Tam Hesketh, an unnamed man from Hollin's Ford, and Bet Dunmore, 9.
 - **Places:** Starling Cross and Tolley (other villages), "the Shoulder" (a ridge; the shoulder of Wachusett Mountain), and "the hollow" (an old foundation past the end of the long wall).
 
 ## Settled in the Consistency Pass

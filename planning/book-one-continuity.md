@@ -24,7 +24,7 @@ Read with: `bible/` (world lore, including `03-world.md`), `planning/book-one.md
 
 - **Never show the documents in detail.** Show reactions, and only the core fact that the collapse was man-made. Never state who released the microbe, what they knew, or which warnings they ignored.
 - **The collapse was an accident, not an attack.** The founders knew the release was risky and ignored warnings; they never meant to poison Earth. No character says or implies it was done on purpose.
-- **The man-made collapse is revealed only when Danek reads the documents** in chapter 19. Tob learns it only from Danek, in chapter 21. Until then, no one on Earth knows what's in the box.
+- **The man-made collapse is revealed only when Danek reads the documents** in chapter 18. Tob learns it only from Danek, in chapter 20. Until then, no one on Earth knows what's in the box.
 - **No aliens.** No one connects anything to aliens.
 - **The Homeward appears only in the epilogue,** and only as a name Wendell reaches out to. At most, a passing mention by Danek or Senn earlier as a fringe group no one takes seriously.
 - **Mars public opinion:** Earth is dead, and no one wants to go back. The Concordat's founding story is that Mars is a new world and humanity's clean second chance.
@@ -91,7 +91,7 @@ Read with: `bible/` (world lore, including `03-world.md`), `planning/book-one.md
 - **The signal:** the storm in chapter 1 cracks the case's shielding, though the case stays sealed, and the tags leak a faint signal. That is why the drones come more often in chapter 4, and why two fly over at once in chapter 5. Once Tob hides the box in his root cellar, the earth over it blocks the signal. The drones caught it only while the box lay in the open field, and it was too faint to fix a spot: only somewhere near Prinston. The mission still needs people to find Tob, which is why Seline's surveillance matters in chapter 9.
 - **Size and feel:** longer than a forearm, rounded corners, heavier than a stone twice its size. Dark and ice-cold to the touch. No visible seam, lid or rust. A crack along one edge from the storm.
 - **Danek's recognition (chapter 15):** he knows the type at once, a sealed, shielded case for classified material of the kind the Concordat still uses.
-- **Opening it (chapter 19):** Lasker's imaging in the dropship's systems bay finds a hidden join invisible to the eye, and the ship's equipment opens it. Inside are the printed files and data storage. Danek reads enough to understand. They scan everything; the scans go to Wendell, and Lasker hides a copy in a sealed equipment housing in the ship's systems that only he services. The documents go back in the case.
+- **Opening it (chapter 18):** Lasker's imaging in the dropship's systems bay finds a hidden join invisible to the eye, and the ship's equipment opens it. Inside are the printed files and data storage. Danek reads enough to understand. They scan everything; the scans go to Wendell, and Lasker hides a copy in a sealed equipment housing in the ship's systems that only he services. The documents go back in the case.
 - Exactly what the documents say is open (`bible/06-open-questions.md`, question 13).
 
 ## The Theft Report (Chapter 3)
@@ -103,7 +103,7 @@ Read with: `bible/` (world lore, including `03-world.md`), `planning/book-one.md
 
 - **Capital:** **Concord**, a city of linked habitats. Senn's office is in the Directorate, deep inside it.
 - **Wendell "Dell" Ashby:** Danek's childhood friend, a civilian tinkerer who repairs comms gear in a cramped workshop in Concord's third ring, one of the lower rings.
-  - **The channel:** as boys, he and Danek rigged a private link on an unused maintenance band. Their ritual opener is **"Still ticking?"**, and the answer is **"Like a cheap clock."** Danek uses it in chapter 2 for small talk, and again in chapter 19 for the broadcast.
+  - **The channel:** as boys, he and Danek rigged a private link on an unused maintenance band. Their ritual opener is **"Still ticking?"**, and the answer is **"Like a cheap clock."** Danek uses it in chapter 2 for small talk, and again in chapter 18 for the broadcast.
 
 ## Tob's World
 
@@ -118,12 +118,12 @@ Read with: `bible/` (world lore, including `03-world.md`), `planning/book-one.md
 - **Seline's surveillance (chapter 9):** she has seeded microdrones and listening devices around Prinston. She hears Tob's confession at the meeting under the Fingers, in chapter 8.
 - **The medicine offer:** Concordat medication that would treat the gray cough, in exchange for the box. Danek delivers it in chapter 10.
 - **Chapter 16:** the Commonweal decides to hand the box over behind Tob's back. Tob takes the box and flees into the ruins and tall grass.
-- **Chapter 17:** Danek finds Tob before the other squads do and takes the box. Tob doesn't know Danek's intent; that's chapter 18.
-- **Chapters 19–21:**
+- **Chapter 17:** the raid, told once, from Danek's side. Danek finds Tob before the other squads do and takes the box; Tob fights him for it, not knowing his intent.
+- **Chapters 18–20:**
   - Danek and Lasker open the case, read the documents, scan them and broadcast the scans to Wendell.
   - Lasker puts the documents back in the case, hides a copy of the scans in the ship's housing, and scrubs the logs.
   - Danek takes the box and flees with it so it looks like he stole it. Before he is taken, he finds Tob and tells him what the box held. Then he lets himself be found with it. The story is that he forced Lasker at gunpoint.
   - The Concordat recovers the box, documents and all, believing the truth is contained.
-- **Chapter 22:** Tob, from the edge of things, sees Danek brought in under guard and the box carried to the dropship.
-- **Chapter 23:** Senn, satisfied. The dropship lifts to the *Meridian* for the trip home.
+- **Chapter 21:** Tob, from the edge of things, sees Danek brought in under guard and the box carried to the dropship.
+- **Chapter 22:** Senn, satisfied. The dropship lifts to the *Meridian* for the trip home.
 - **The ending:** Danek in custody aboard the *Meridian*. Lasker free, with the copy hidden in the housing. Wendell decoding on Mars and reaching out to the Homeward (epilogue).
