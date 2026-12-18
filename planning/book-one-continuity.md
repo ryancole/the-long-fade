@@ -20,12 +20,13 @@ Read with: `bible/` (world lore, including `03-world.md`), `planning/book-one.md
 
 ## Hard Rules
 
-- **Never show the core's contents.** Show reactions only. Never state why Mars died, or what "the act" was.
-- **The Martian origin is revealed only through the outer engravings,** via Tob's slow study, chapters 4, 6 and 11, and via Danek's recognition, chapter 15.
+- **Never show the core's contents.** Show reactions only. Never state who released the microbe, what they knew, or which warnings they ignored.
+- **The collapse was an accident, not an attack.** The founders knew the release was risky and ignored warnings; they never meant to poison Earth. No character says or implies it was done on purpose.
+- **The man-made collapse is revealed only through the outer engravings,** via Tob's slow study, chapters 4, 6 and 11, and via Danek's recognition, chapter 15.
 - **No aliens.** No one connects anything to aliens.
 - **The Homeward appears only in the epilogue,** and only as a name Wendell reaches out to. At most, a passing mention by Danek or Senn earlier as a fringe group no one takes seriously.
 - **Mars public opinion:** Earth is dead, and no one wants to go back. The Concordat's founding story is that Mars is a new world and humanity's clean second chance.
-- **No one on Mars,** outside Senn's circle, knows Mars was humanity's first home. No one on Earth knows either.
+- **No one on Mars,** outside Senn's circle, knows the collapse was man-made. No one on Earth knows either. How much the circle knows is open (`bible/06-open-questions.md`, question 6).
 
 ## Timeline and Setting
 

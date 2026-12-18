@@ -18,6 +18,7 @@ Status: Book One fully drafted and revised (24 chapters and an epilogue), with d
 - `planning/book-one-but-therefore-audit.md`: scene-link audit
 - `planning/book-one-cast.md`: Book One characters, one section each (side, role, fate, search words)
 - `planning/book-one-places.md`: Book One places, with map coordinates for the Earth ones
+- `planning/prequel.md`: idea for a prequel about the coalition, the ignored warnings, and how the black box came to be
 - `planning/game-rts.md`: design notes for adapting Book One as a hero-led RTS campaign
 - `planning/review-log.md`: decisions made in the dashboard (created on first use)
 - `manuscript/book-one/`: chapter drafts, one file per chapter (`ch01.md`, `ch02.md`, ...). Each starts with `# Chapter N: Title` and a `POV: Name` line.

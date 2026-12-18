@@ -18,13 +18,13 @@ The mission lands. Danek sees Earth for the first time: open sky, wind, grass ta
 Mars. Senn in a sealed room with the fragment: ancient human remains with an engraved marker, their gear as advanced as anything Mars has now. The circle's conclusion is that humans lived here before and left a record of something shameful. Outside, the public believes Earth is dead and no one wants to go back. Senn opens a private line to Seline. Patience: this mission is just the latest attempt.
 
 **4. Tob: "Night Work"**
-Tob studies the engravings by lamplight after Allyson sleeps. Images of a red world, of crowds, of ships. He can't read them yet. Prinston's daily life: farms in the ruins, the Commonweal's market day, healers who can do nothing more for Allyson. The drones come more often now.
+Tob studies the engravings by lamplight after Allyson sleeps. Images of the sea, of crowds, of ships. **[draft detail]** He can't read them yet. Prinston's daily life: farms in the ruins, the Commonweal's market day, healers who can do nothing more for Allyson. The drones come more often now.
 
 **5. Danek: "The Sweep"**
 The platoon sweeps the region the fragment pointed to. Earth starts taking its toll: broken weather, an unstable ruin, and **the first loss** in Danek's squad. He writes it off as the cost of the work. First contact with Prinston: careful questions about "archives."
 
 **6. Tob: "Archives"**
-Offworlders in the town square asking about old records. Tob connects them to the drones and knows the box is what they want. That night he finally breaks part of the engravings' logic. A picture sequence shows people leaving the red world and arriving on this one. The first glimpse of the Martian origin.
+Offworlders in the town square asking about old records. Tob connects them to the drones and knows the box is what they want. That night he finally breaks part of the engravings' logic. A picture sequence shows something released into the sea and the sea dying after it. The first glimpse that the collapse was man-made. **[draft detail]**
 
 **7. Danek: "Friction"**
 The search gets heavier, and the Stayers push back. A skirmish, and **a second loss**. Breck wants a harder line; Adeyemi is careful and political. Danek is tired but dutiful. He notices Seline taking notes at strange moments.
@@ -43,7 +43,7 @@ Seline reports through her surveillance: a farmer has the box, and the Commonwea
 Danek walks into Prinston and Tob's home. He meets Allyson, who is clearly dying. He makes the offer sound reasonable because he was told to. Tob asks for one day. Danek leaves unsettled and doesn't know why.
 
 **11. Tob: "What It Says"**
-One night to decide. The Commonweal presses him to take the deal. Allyson, in a lucid moment, tells him one of her old stories. He goes back to the engravings and finally understands them: humanity came from the red world. This belongs to everyone, not to him and not to Mars. He refuses.
+One night to decide. The Commonweal presses him to take the deal. Allyson, in a lucid moment, tells him one of her old stories. He goes back to the engravings and finally understands them: people caused the collapse. They knew it was risky and were warned, and they went ahead anyway. This belongs to everyone, not to him and not to Mars. He refuses.
 
 **12. Danek: "Cracks"**
 Danek reports the refusal. Lasker quietly shows him that the mission's "data recovery" doesn't add up: equipment and orders built to seize and destroy, not to archive. **The cover story cracks** (Danek's turn, step 1). Danek starts watching Seline and Adeyemi differently.
@@ -55,7 +55,7 @@ Allyson dies. The town blames Tob, quietly. He is grieving and alone, and holds 
 The refusal reaches Mars. Senn doesn't hesitate: seize the box, destroy it if necessary, and silence witnesses. The order goes to Adeyemi. Senn feels the satisfaction of a problem being simplified.
 
 **15. Danek: "The Engravings"**
-Danek goes back to Prinston alone and finds Tob at his mother's grave. In grief and anger, Tob shows him what she died for: the engravings. Danek understands them. Humans came from Mars, and he was sent to bury that (**turn step 3**; step 2, the Stayers becoming people, has been building since chapter 10).
+Danek goes back to Prinston alone and finds Tob at his mother's grave. In grief and anger, Tob shows him what she died for: the engravings. Danek understands them. The collapse was man-made, his own founders caused it, and he was sent to bury that (**turn step 3**; step 2, the Stayers becoming people, has been building since chapter 10).
 
 **16. Tob: "The Commonweal Decides"**
 Two men keeping secrets have recognized something in each other. Then the Commonweal decides to hand the box over behind Tob's back to save the town. Tob runs with it, and the soldiers are already moving. *(End of Act II.)*

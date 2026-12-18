@@ -10,8 +10,8 @@ Renumbered after the Mars-origin lore was dropped (December 2026). Old numbers c
 3. **The release:** Settled: the risk was at least partly known, and warnings were ignored because the coalition believed runaway warming would end the world anyway. Still open: who raised the warnings, how much the coalition knew, and what became of the people who warned.
 4. **The Lift's scale and order:** Settled: a global, government-funded evacuation that moved most surviving humans to Mars, and Mars now far outnumbers Earth. Still open: rough numbers (Earth's peak population, deaths in the collapse, how many were lifted, Mars and Earth populations today), how long the Lift ran, who set the order of departure, and whether the coalition saved its own first.
 5. **Earth now:** How far has Earth recovered? Is the microbe gone, dormant, or still present in the deep oceans? Is the Stayers' **gray cough** a lasting effect of the gas years?
-6. **What the Concordat knows:** Does the classified circle know the full truth about the release, or only that the founders hid something the box could prove? Did the founders know Earth would eventually recover?
-7. **Mars now:** How did the pre-Lift colonies grow into Concord? What did the Lift bring, and what did it cost?
+6. **What the Concordat knows:** Does the classified circle know the full truth about the release, or only that the founders hid something the box could prove? Did the founders know Earth would eventually recover? Could sealed habitats or an ocean cleanup have worked on Earth, and did the coalition reject them?
+7. **Mars now:** Partly resolved: various governments colonized parts of Mars before the coalition era, and the Lift expanded those colonies. Mars is chosen publicly because it is sterile and privately because it serves the coalition (see `01-series-bible.md`, Why Mars). Still open: which governments built the colonies, how large they were before the Lift, how they grew into Concord, and what the Lift brought and cost.
 
 ## Raised by the Black Box
 

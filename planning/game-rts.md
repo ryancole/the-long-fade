@@ -78,7 +78,7 @@ An adaptation of Book One as a real-time strategy campaign: hero-led, with small
 ### Why this order works
 
 - The player learns both factions' economies before missions start mixing them.
-- Tob's decoding runs through missions 1, 4 and the briefings, so the player pieces the Martian origin together the way the reader does.
+- Tob's decoding runs through missions 1, 4 and the briefings, so the player pieces the man-made collapse together the way the reader does.
 - The defection in mission 7 is the set piece: the army you built over five missions turns on you.
 - Mission 8 puts both heroes on the same side for the first time.
 

@@ -24,7 +24,13 @@ The collapse is slow. Its timeline gave humanity decades to respond, which is wh
 
 ### Why Mars, and not a ruined Earth
 
-Mars is far harsher than even a dying Earth, but Earth's air and water were contaminated and the microbe was everywhere. A sealed Martian habitat was the only environment humans could fully control and keep clean. Mars colonies already existed, built in better years, and gave the Lift somewhere to start.
+Mars is far harsher than even a dying Earth, but Earth's air and water were contaminated and the microbe was everywhere.
+
+**The public reason: Mars is sterile.** On Earth, every seal failure, filter breach or contaminated shipment let the microbe and the gas back in, and the broken weather and gas waves kept testing every seal. Sealed habitats on Earth kept failing. On Mars the outside is deadly but clean: nothing there can infect anyone. A sealed Martian habitat was the only environment humans could fully control and keep clean.
+
+**Mars was not empty.** Before the coalition era, various governments had already colonized parts of Mars. Those colonies had habitats, power, life support and supply lines ready to host people. The Lift expanded working settlements; it did not start from nothing on a barren world. That made Mars a practical choice, not only a desperate one.
+
+**The hidden truth: Mars served the coalition.** Leaving Earth buried the evidence of the release, put the survivors in habitats the coalition controlled, and supported the story of a clean second chance on a new world. Whether Earth could have been saved mattered less to the coalition than leaving it behind.
 
 ### Who went
 

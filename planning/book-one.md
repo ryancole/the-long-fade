@@ -5,7 +5,7 @@ Working decisions for the first book. World lore lives in `bible/`. This file ho
 ## Decided
 
 - **Ending:** The truth escapes. By the end, the core's contents have been broadcast beyond the Concordat's control. Danek is in custody, and Lasker is secretly carrying the core home to Mars. Book Two deals with the fallout.
-- **Revelation:** Origin only. Book One reveals that humanity came from Mars. Why Mars died (the act) is held back for later books.
+- **Revelation:** Cause only. Book One reveals that the collapse was man-made: people released something into the sea that killed it. It was an accident, not an attack, but they knew it was risky, they were warned, and they ignored the warnings. Who did it, what exactly they knew and the warnings they ignored are held back for later books.
 - **Viewpoint:** Three POV characters, plus a short epilogue from Wendell Ashby's POV (the one exception).
 - **Setting:** Mostly Earth. The mission lands early. Mars appears only through comms or brief scenes.
 - **POV roles (three):**
@@ -41,15 +41,15 @@ Working decisions for the first book. World lore lives in `bible/`. This file ho
 - **Why the squad leader turns:** A slow turn built across the book, escalating:
   1. The data-recovery cover story cracks.
   2. Close contact with the Stayer and his community makes it impossible to treat them as obstacles.
-  3. He sees the box's engraved outer layer and understands that humans came from Mars, and that the Concordat sent him to bury it.
+  3. He sees the box's engraved outer layer and understands that the collapse was man-made, that the people who founded his world caused it, and that the Concordat sent him to bury it.
   4. An order to destroy the box and silence witnesses pushes him over.
 - **How the truth escapes:** Using technology on the mission's ship or base, the squad leader opens the sealed inner core. He realizes how important its contents are and broadcasts them back to Mars, not publicly but privately, to a trusted friend. The truth is out of the Concordat's control without being public yet.
   - **The trusted friend: Wendell "Dell" Ashby.** A lifelong friend Danek has known since childhood. Not family, but close as family. A nerdy civilian tinkerer, not military and not powerful: a gadget-and-comms genius, a bit like Q to James Bond. He built the private channel. By the end of Book One he has started decoding the core's contents (a final hint that he understands, and is horrified; the reader still doesn't see them), and he begins working with the Homeward. This is where the Homeward enters the story. By sending it, the squad leader puts someone he loves in danger.
   - **How it gets through:** an old private channel: an off-book frequency or code the two set up long ago, hidden among routine traffic.
 - **Cover story:** The soldiers are told the mission is data recovery: retrieving pre-Lift scientific archives that could help Mars's ecology.
 - **The black box in Book One:**
-  - **Outer layer:** the engravings reveal the Martian origin. The Stayer studies them, and the reader learns the origin through him.
-  - **Inner core:** the squad leader opens it near the end. We see his reaction, but the contents are **not shown on the page**. Why Mars died stays hidden until a later book, so "origin only" holds.
+  - **Outer layer:** the engravings reveal that the collapse was man-made. The Stayer studies them, and the reader learns it through him.
+  - **Inner core:** the squad leader opens it near the end. We see his reaction, but the contents are **not shown on the page**. Who did it, what they knew and the warnings they ignored stay hidden until a later book, so "cause only" holds.
   - **The outer shell:** the Concordat takes it back to Mars, believing it's the whole thing and not knowing the core is gone.
   - **At the end:** the core goes to Mars as physical proof. Danek lets himself be captured on purpose. Lasker's part in the defection goes undetected: Danek stages it to look as if he coerced Lasker, and Lasker scrubs the logs and core-opening records, a plan they make together. Lasker hides the core inside the ship's systems, in a sealed equipment housing only the tech touches, and smuggles it home. On Mars, Lasker (free) and the friend will work together while Danek is held (sets up Book Two).
 
@@ -59,7 +59,7 @@ Working decisions for the first book. World lore lives in `bible/`. This file ho
 
 - **Start:** A Mars-born veteran sergeant in his 40s, passed over before. This mission is his last real shot at promotion. He is competent and a little cynical about command, but he believes in the order of things and wants a better place in it. He wants Adeyemi's good report and Senn's notice.
 - **Early:** Earth is alien to him: the sky, the open air, the grass. The data-recovery job looks routine. He loses soldiers to the planet and to the people on it, and puts it down to the cost of the work.
-- **Middle:** He is sent to deliver the medicine offer and meets Tob and his dying mother. He makes the trade sound reasonable because he's told to. Tob refuses, Allyson dies, and Danek can't stop thinking about it. Lasker notices the "data recovery" doesn't add up. Danek sees the engravings and understands what they show: humans came from Mars, and he was sent to bury it.
+- **Middle:** He is sent to deliver the medicine offer and meets Tob and his dying mother. He makes the trade sound reasonable because he's told to. Tob refuses, Allyson dies, and Danek can't stop thinking about it. Lasker notices the "data recovery" doesn't add up. Danek sees the engravings and understands what they show: the collapse was man-made, his founders caused it, and he was sent to bury it.
 - **Turn:** The order comes to seize the box, destroy it if necessary, and silence witnesses. Danek breaks. With Lasker, he opens the core and broadcasts it to Wendell over their childhood channel. They stage it to look as if he coerced Lasker, and he lets himself be captured.
 - **End:** In custody, his career gone. The man who could have promoted him is the man he betrayed. He chose truth over his place in the system, and he knows more than anyone what that truth is.
 - **Flaw to growth:** He wanted a better seat inside the order. He ends up choosing to break it.
@@ -67,7 +67,7 @@ Working decisions for the first book. World lore lives in `bible/`. This file ho
 ### Tobiah "Tob" Wend: from private wonder to public conviction
 
 - **Start:** A farmer in his 30s in Prinston, caring for his sick mother, Allyson, whose old stories gave him a habit of wonder. His life is steady, hard, and small.
-- **Early:** A storm tears open a field and exposes the box. He hides it and studies the engravings at night, slowly piecing together what they show. The reader learns the Martian origin through him. He has seen the drones for years, and when offworlders arrive asking about "archives," he knows what they want.
+- **Early:** A storm tears open a field and exposes the box. He hides it and studies the engravings at night, slowly piecing together what they show. The reader learns through him that the collapse was man-made. He has seen the drones for years, and when offworlders arrive asking about "archives," he knows what they want.
 - **Middle:** The danger grows, so he confesses. Prinston and the Commonweal want to be left alone and urge him to hand it over. Danek brings the offer of medicine for the box. Tob refuses, against his people and against his own heart. Allyson dies.
 - **Turn:** Grieving and isolated, he holds to the belief that the truth belongs to everyone. If he gave that up, her death would mean nothing.
 - **End:** The Concordat takes the shell. He has lost the box, his mother, and his standing, but not what he learned. He believes this may still be the path to helping everyone.
