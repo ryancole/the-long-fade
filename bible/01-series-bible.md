@@ -12,7 +12,11 @@ The Lift was a global, government-funded evacuation that moved most surviving hu
 
 ## Cause of the Collapse
 
-To fight runaway warming, a coalition of governments and corporations released an engineered microbe into the oceans to draw carbon out of the water. It worked at first. Then it outcompeted the natural plankton. Oxygen production fell, the oceans went anoxic, and the bacteria that thrive in oxygen-starved water began releasing **hydrogen sulfide** into the air. Coastal air turned poisonous in waves, the food web failed from the bottom up, and the weather broke.
+To fight runaway warming, a coalition of governments and corporations released an engineered microbe into the oceans to draw carbon out of the water.
+
+The risk was known, at least in part. Warnings were raised before the release and ignored. The coalition believed runaway warming would end the world anyway, so a known risk looked better than certain catastrophe.
+
+It worked at first. Then it outcompeted the natural plankton. Oxygen production fell, the oceans went anoxic, and the bacteria that thrive in oxygen-starved water began releasing **hydrogen sulfide** into the air. Coastal air turned poisonous in waves, the food web failed from the bottom up, and the weather broke.
 
 (Real-world basis: a leading theory of the Permian extinction is anoxic oceans releasing hydrogen sulfide.)
 
