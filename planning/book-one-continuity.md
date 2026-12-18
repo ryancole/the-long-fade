@@ -34,7 +34,17 @@ Read with: `bible/` (world lore, including `03-world.md`), `planning/book-one.md
 
 - **Present:** more than 200 years after the Lift. No one alive on Mars remembers Earth.
 - **The Stayers' folk memory:** the Lift was when "the sky people took everyone they wanted and left," and the sky people went to **the red star**, Mars as seen in the night sky.
-- **Mission length on Earth:** about five to six weeks from landing to departure.
+- **Mission length on Earth:** about five to six weeks from landing to departure (landing on day 2, lift on day 36).
+- **Day by day:**
+  - Day 0: the storm. Day 1: Tob finds the box and hides it. Day 2: the landing.
+  - Day 7: market day; Kotto's collapse. Day 8: Tenn dies in square G-9-2.
+  - Day 9: first contact at the arch and under the Fingers. Day 13: the captain's second visit.
+  - Day 15: the skirmish in the Cranes' pasture; Marsh dies. Day 16: farm searches; Odo's leg; Tob confesses at dusk.
+  - Day 17: Danek brings the offer. Day 18: Tob refuses; Senn's force order that evening; rain from that night.
+  - Day 21: Allyson dies before dawn and is buried that afternoon. Day 23: Danek sees the box in the cellar.
+  - Night of day 23: the Commonweal votes; Tob reaches the hollow. Day 24, sunset: the raid; the case is opened and the scans sent that night.
+  - Day 25, dawn: Danek tells Tob at the grave and is taken on the road. Day 36: the dropship lifts at 1740 local.
+  - About day 40: Tob tells the town and leaves for Hollin's Ford.
 - **Earth–Mars communication:** light delay of roughly 3–22 minutes each way. No live conversation. Orders go as encrypted packets through a relay satellite the mission places in orbit. Senn's chapters reflect the lag: he sends orders and waits.
 
 ## Earth, Physically
@@ -91,7 +101,7 @@ Read with: `bible/` (world lore, including `03-world.md`), `planning/book-one.md
 - **The signal:** the storm in chapter 1 cracks the case's shielding, though the case stays sealed, and the tags leak a faint signal. That is why the drones come more often in chapter 4, and why two fly over at once in chapter 5. Once Tob hides the box in his root cellar, the earth over it blocks the signal. The drones caught it only while the box lay in the open field, and it was too faint to fix a spot: only somewhere near Prinston. The mission still needs people to find Tob, which is why Seline's surveillance matters in chapter 9.
 - **Size and feel:** longer than a forearm, rounded corners, heavier than a stone twice its size. Dark and ice-cold to the touch. No visible seam, lid or rust. A crack along one edge from the storm.
 - **Danek's recognition (chapter 15):** he knows the type at once, a sealed, shielded case for classified material of the kind the Concordat still uses.
-- **Opening it (chapter 18):** Lasker's imaging in the dropship's systems bay finds a hidden join invisible to the eye, and the ship's equipment opens it. Inside are the printed files and data storage. Danek reads enough to understand. They scan everything; the scans go to Wendell, and Lasker hides a copy in a sealed equipment housing in the ship's systems that only he services. The documents go back in the case.
+- **Opening it (chapter 18):** Lasker's imaging in the dropship's systems bay finds a hidden join invisible to the eye, and the ship's equipment opens it. He traces the join by following the tags' leak with a hand probe, then draws eight internal latches with the bench field coil. The lid reseats and relocks with no visible line, so the case looks unopened. About four hundred pages in gray card folders, and a rack of palm-sized data stores. Inside are the printed files and data storage. Danek reads enough to understand. They scan everything; the scans go to Wendell, and Lasker hides a copy in a sealed equipment housing in the ship's systems that only he services. The documents go back in the case.
 - Exactly what the documents say is open (`bible/06-open-questions.md`, question 13).
 
 ## The Theft Report (Chapter 3)
@@ -111,7 +121,10 @@ Read with: `bible/` (world lore, including `03-world.md`), `planning/book-one.md
 - **Neighbors:**
   - the Cranes, down the road
   - old Petra Hask, now dead, who said the watchers were "counting" the Stayers
-- **Hiding place:** the gap behind the root-cellar shelf, under the kitchen trapdoor.
+- **Hiding place:** the gap behind the root-cellar shelf, under the kitchen trapdoor. The trapdoor is under the kitchen table and lifts by an iron ring; the cellar is six steps down; Corin built the shelf; the gap is where the old wall stones settled.
+- **The low field:** Tob's potato field running down to the creek, upstream of the long wall. The storm cut a trench across it, and the box lay at the bottom against a stone "the size of a hog."
+- **The hollow:** a sunken foundation, shoulder deep, about 250 meters past the end of the long wall, with a fallen slab in one corner. Tob hides there with the box on day 24.
+- **After the raid:** the Wend house is burned to the sills. Tob sleeps in the Lyles' mill loft, then builds a sod hut at the low field.
 
 ## Plot Logic Notes
 

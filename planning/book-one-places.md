@@ -37,7 +37,15 @@ Runs along the creek. The burying ground lies below it.
 - **Within:** Prinston
 - **Search:** the hollow
 
-An old foundation a quarter of a kilometer past the end of the long wall, where the drone finds Tob.
+An old foundation a quarter of a kilometer past the end of the long wall, shoulder deep, with a fallen slab in one corner. Where the drone finds Tob.
+
+## The Low Field
+- **World:** Earth
+- **Kind:** Landmark
+- **Within:** Prinston
+- **Search:** low field
+
+Tob's potato field, running down to the creek upstream of the long wall. Where the storm exposed the box.
 
 ## The Broken Arch
 - **World:** Earth
@@ -45,7 +53,7 @@ An old foundation a quarter of a kilometer past the end of the long wall, where 
 - **Within:** Prinston
 - **Search:** arch
 
-Over the market road.
+Over the market road. The carriers break it going in on the night of the raid.
 
 ## The Shoulder
 - **World:** Earth
@@ -82,6 +90,15 @@ East of Prinston. "Starling" is folk etymology.
 - **Search:** Tolley
 
 A village to the north, in the old Athol and Orange area.
+
+## Wooster
+- **World:** Earth
+- **Kind:** Ruin
+- **Old name:** Worcester
+- **Coords:** 42.263, -71.802
+- **Search:** Wooster
+
+"The great field at Wooster," where the ships went up in Allyson's story of the woman left at the fence.
 
 ## Site Kestrel
 - **World:** Earth

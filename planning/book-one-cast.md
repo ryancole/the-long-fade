@@ -243,3 +243,46 @@ A cold pragmatist who escalates from patience to pricing to force.
 - **Search:** Wendell, Dell
 
 Nerdy, nervous and brilliant. Repairs comms gear. Reaches out to the Homeward in the epilogue.
+
+## Garrow
+- **Side:** Stayers
+- **Role:** Assembly member from Hollin's Ford
+- **Home:** Hollin's Ford
+- **Fate:** Survives; on Seline's list, freed at the well by Danek
+- **Search:** Garrow
+
+A heavy, quiet man. Speaks for the Commonweal in Prinston and urges Tob to hand the box over.
+
+## Lin
+- **Side:** Stayers
+- **Role:** Brannoch's granddaughter
+- **Home:** Prinston
+- **Fate:** Survives
+- **Search:** Lin
+
+Six. Not named in the manuscript; Tob thinks of her as "Brannoch's girl."
+
+## Tam Hesketh
+- **Side:** Stayers
+- **Role:** Villager
+- **Home:** Prinston
+- **Fate:** Killed in the raid (chapter 17)
+- **Search:** Hesketh
+
+Kills Grane with a hay fork and is shot by one of Pell's soldiers.
+
+## Ansel Roe
+- **Side:** Stayers
+- **Role:** Villager, on Seline's list with his wife
+- **Home:** Prinston
+- **Fate:** Killed in the raid with his wife (chapter 17)
+- **Search:** Roe
+
+## Bet Dunmore
+- **Side:** Stayers
+- **Role:** Hal Dunmore's kin
+- **Home:** Prinston
+- **Fate:** Killed in the raid (chapter 17)
+- **Search:** Bet
+
+Nine. Ran back for a kitten.

@@ -93,5 +93,6 @@ Mars. Wendell Ashby at his cluttered bench, decoding what Danek sent. A hint tha
 
 ## Open Points in This Draft
 
-- **The theft report:** what exactly it says (needed for chapter 3).
+- **The theft report:** chapter 3 is drafted without quoting it, apart from its last line ("The material must be presumed intact"). What else it says is still open (`bible/06-open-questions.md`, question 9).
+- **Days 25–36:** the eleven days between Danek's capture and the lift are covered only by a line about questioning (chapters 21 and 22).
 - **Chapter titles** are working titles.
