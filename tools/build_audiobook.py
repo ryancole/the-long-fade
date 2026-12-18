@@ -132,7 +132,7 @@ def ssml(frags, voice):
 
 
 def load_book():
-    files = sorted(SRC.glob("ch*.md")) + [SRC / "epilogue.md"]
+    files = sorted(SRC.glob("ch*.md")) + [f for f in [SRC / "epilogue.md"] if f.exists()]  # no epilogue until it's drafted
     return [parse_chapter(f.read_text(encoding="utf-8")) for f in files]
 
 

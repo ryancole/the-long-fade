@@ -89,3 +89,17 @@ Introduced while tightening scene links in the first draft (the rule is now in `
 - Allyson never saw the box.
 - After the burial, Oswin closed the Wends' tally at the common store.
 - Brannoch banned all talk of the box in front of Lin on day 12.
+
+## Added in the Rewrite
+
+Introduced while drafting the rewrite. Unreviewed lines carry a marker.
+
+**Chapter 1** (approved 2026-12-18)
+- **The low field:** Tob's best ground, a potato field running down to the creek, upstream of the long wall. The storm sends the creek across it and cuts a trench deeper than his waist; the box is in the bottom of the cut. The potatoes were three weeks from lifting.
+- A stone "the size of a hog," rolled by the flood, lay against the box; the crack is on that edge, hair-thin and about a hand long.
+- Storm damage at the Wend farm: eleven glass-house panes broken on the west side, about a dozen shingles gone from the west edge of the roof, the rye laid flat.
+- The storm brings hail and a sharp cold the morning after.
+- Allyson's tincture bottle is about a third full on day 1. Her cough has moved from mornings only to nights as well.
+- Corin once lost the low field to the creek, the year before Tob was born, and hauled the soil back up by barrow over a summer. He also built the root-cellar shelf.
+- The root cellar is six steps down; the trapdoor is under the kitchen table and lifts by an iron ring. The gap behind the shelf is where the old wall stones settled and bowed away.
+- Tob carried the box home in a potato sack and left the sack over it in the gap. Allyson was in the yard when he came back, so he set it behind the woodpile first.

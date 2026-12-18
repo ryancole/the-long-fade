@@ -64,7 +64,7 @@ def chapter(md):
 
 
 def main():
-    files = sorted(SRC.glob("ch*.md")) + [SRC / "epilogue.md"]
+    files = sorted(SRC.glob("ch*.md")) + [f for f in [SRC / "epilogue.md"] if f.exists()]  # no epilogue until it's drafted
     chapters = [chapter(f.read_text(encoding="utf-8")) for f in files]
     ids = [f"c{i:02d}" for i in range(1, len(chapters) + 1)]
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
